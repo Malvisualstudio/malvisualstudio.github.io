@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!-- (c) 2026 malvisualstudio_ & malfpv_. All rights reserved. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedding Frame Template by malfpv_</title>
+<meta name="description" content="Wedding story and short video templates. Add your photos, videos, text and song, then save the video.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Elsie+Swash+Caps&family=Style+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Oooh+Baby&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,500&family=Babylonica&family=Sacramento&family=Allison&family=Cinzel:wght@500&family=Bodoni+Moda:wght@400;500&family=Pinyon+Script&family=Homemade+Apple&family=Italiana&family=Nothing+You+Could+Do&family=Oswald:wght@600;700&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;1,300;1,700&family=Jost:wght@300;500;600&family=Herr+Von+Muellerhoff&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=IBM+Plex+Mono:wght@400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+--bg: #141715; --card: #1f2421; --line: #343b36; --fg: #f4f3ef; --muted: #a9b1aa; --accent: #dcc9a4; --ink: #1c1a15;
+--display: "Great Vibes", "Segoe Script", cursive; --ui: "Inter", system-ui, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.6 var(--ui); padding: 0 max(16px, env(safe-area-inset-right, 0px)) 64px max(16px, env(safe-area-inset-left, 0px)); }
+main { max-width: 1200px; margin: 0 auto; }
+header { padding: clamp(28px, 5vw, 56px) 0 20px; text-align: center; }
+h1 { font-family: var(--display); font-weight: 400; font-size: clamp(54px, 9vw, 92px); line-height: 1; margin: 0; }
+h1 span { display: block; margin-top: 14px; font: 600 clamp(15px, 2.2vw, 19px)/1.3 var(--ui); color: var(--accent); }
+.lead { color: var(--muted); margin: 12px auto 0; max-width: 44ch; text-wrap: balance; }
+nav { position: sticky; top: 0; z-index: 5; padding: 12px 0; background: var(--bg); }
+.switch { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; max-width: 520px; margin: 0 auto; padding: 4px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
+.switch a { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 8px 12px; border-radius: 12px; color: var(--muted); text-decoration: none; line-height: 1.25; transition: background .2s, color .2s; }
+.switch svg { flex: none; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
+.switch b { display: block; font-weight: 600; font-size: 15px; }
+.switch small { display: block; font-size: 12px; }
+.switch a:hover { color: var(--fg); }
+.switch a[aria-current] { background: var(--accent); color: var(--ink); }
+.about { text-align: center; margin: 14px auto 26px; max-width: 52ch; color: var(--muted); text-wrap: balance; }
+h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 44%), 1fr)); gap: 24px 14px; }
+@media (min-width: 700px) { .grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 34px 22px; } }
+.card { display: block; text-decoration: none; color: inherit; border-radius: 16px; }
+.thumb { position: relative; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: var(--card) center / cover no-repeat; transition: transform .25s ease; }
+.thumb canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.meta { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 10px 2px 0; }
+.meta h3 { font-size: 15px; font-weight: 600; margin: 0; line-height: 1.3; }
+.meta span { flex: none; color: var(--muted); font-size: 13px; }
+.card:focus-visible, .switch a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+@media (hover: hover) { .card:hover .thumb { transform: translateY(-5px); } .card:hover h3 { color: var(--accent); } }
+footer { margin-top: 56px; color: var(--muted); font-size: 13px; text-align: center; }
+.copy { margin: 18px 0 0; text-wrap: balance; } .copy b { color: var(--fg); font-weight: 600; white-space: nowrap; }
+@media (max-width: 420px) { .switch a { flex-direction: column; gap: 4px; padding: 10px 6px; text-align: center; } .meta { flex-direction: column; gap: 0; } }
+@media (prefers-reduced-motion: reduce) { .thumb, .switch a { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Wedding Frame <span>Template by malfpv_</span></h1>
+<p class="lead">Pick a template, add your photos or videos, then save it as a video.</p>
+</header>
+<nav aria-label="Template type"><div class="switch">
+<a href="#story"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="11" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="8" rx="1.5"/><rect x="3" y="17" width="8" height="4" rx="1.5"/></svg><span><b>Story templates</b><small>Video &amp; photo boxes</small></span></a>
+<a href="#short"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 9v6l4.5-3z"/></svg><span><b>Short video templates</b><small>One full-screen video</small></span></a>
+</div></nav>
+<section data-kind="story" aria-labelledby="hStory">
+<h2 id="hStory">Story templates, video &amp; photo</h2>
+<p class="about">Boxes for several photos and videos, with your names and date.</p>
+<div class="grid"></div>
+</section>
+<section data-kind="short" aria-labelledby="hShort" hidden>
+<h2 id="hShort">Short video templates</h2>
+<p class="about">Your video fills the screen with the title over it. Made for Reels and TikTok.</p>
+<div class="grid"></div>
+</section>
+<footer>Pictures here are samples. Yours go in their place.<br>Saves as MP4 video (1080 × 1920) or PNG.<p class="copy">© 2026 <b>malvisualstudio_</b> &amp; <b>malfpv_</b>. All rights reserved.</p></footer>
+</main>
+<script src="frames.js?v=105"></script>
+<script src="home.js?v=105"></script>
+</body>
+</html>

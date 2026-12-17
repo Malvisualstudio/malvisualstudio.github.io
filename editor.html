@@ -7,7 +7,7 @@
 <title>Editor · Wedding Frame Template by malfpv_</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Elsie+Swash+Caps&family=Style+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Viaoda+Libre&family=Elsie+Swash+Caps&family=Style+Script&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@400;500;600&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:wght@400;500&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
@@ -1816,6 +1816,156 @@ THIS IS WHERE WE START.</textarea>
 <label>Film grain <span class="val" id="yaGrainV"></span></label><input type="range" id="yaGrain" min="0" max="100" value="20">
 <label class="chk"><input type="checkbox" id="yaHandle"> Also show the @handle (its settings are below)</label>
 </div>
+<div data-for="blush">
+<h2>Photos</h2>
+<label>Photo 1 (top left, large)</label><input type="file" id="ybPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (top right)</label><input type="file" id="ybPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (bottom left)</label><input type="file" id="ybPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 4 (bottom right, large)</label><input type="file" id="ybPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="ybGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Studio name at the bottom</label><input type="text" id="ybText1" value="Your Studio">
+<label>Studio name font</label><select id="ybFont"><option>Oooh Baby</option><option>Mr De Haviland</option><option>Monsieur La Doulaise</option><option>Birthstone</option><option>Sacramento</option><option>WindSong</option><option>Mrs Saint Delafield</option><option>Herr Von Muellerhoff</option><option>Pinyon Script</option><option>Great Vibes</option><option>Allison</option><option>Kristi</option><option>Square Peg</option><option>Homemade Apple</option><option>Nothing You Could Do</option></select>
+<label>Big words size % <span class="val" id="ybTitleV"></span></label><input type="range" id="ybTitle" min="40" max="160" value="100">
+<label>Text colour</label><input type="color" id="ybColor" value="#8a6a58">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="ybSizeV"></span></label><input type="range" id="ybSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="ybXV"></span></label><input type="range" id="ybX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="ybYV"></span></label><input type="range" id="ybY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="ybEdgeV"></span></label><input type="range" id="ybEdge" min="0" max="20" value="0">
+<label>Edge colour</label><input type="color" id="ybEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="ybRoundV"></span></label><input type="range" id="ybRound" min="0" max="60" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="ybBgOn" checked> Blush shapes and green leaves (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="ybDimV"></span></label><input type="range" id="ybDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="ybHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="storybook">
+<h2>Photos</h2>
+<label>Photo 1 (black and white)</label><input type="file" id="ycPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2</label><input type="file" id="ycPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (tall, right)</label><input type="file" id="ycPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 4 (bottom left)</label><input type="file" id="ycPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 5 (bottom, large)</label><input type="file" id="ycPhoto5" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="ycGray"> Black &amp; white photos (all)</label>
+<label class="chk"><input type="checkbox" id="ycMix" checked> Some photos in black &amp; white, some in colour</label>
+<h2>Text</h2>
+<label>Title</label><textarea id="ycText1" rows="3">STORYBOOK
+LOVE</textarea>
+<label>Quote up the side</label><textarea id="ycText2" rows="5">Everyone we love was here.
+We laughed, we danced, we stayed too late,
+and we promised each other every day after this one.
+It was only the first page.</textarea>
+<label>Studio name</label><input type="text" id="ycText3" value="Your Studio">
+<label>Small word under the studio name</label><input type="text" id="ycText4" value="PHOTOGRAPHY">
+<label>Title font</label><select id="ycFont"><option>Viaoda Libre</option><option>Cormorant Garamond</option><option>Cinzel</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Italiana</option><option>Federo</option><option>Elsie</option></select>
+<label>Quote font</label><select id="ycFont2"><option>Tinos</option><option>Playfair Display</option><option>Bodoni Moda</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Cinzel</option><option>Italiana</option></select>
+<label>Studio name font</label><select id="ycFont3"><option>Babylonica</option><option>Mr De Haviland</option><option>Monsieur La Doulaise</option><option>Oooh Baby</option><option>Birthstone</option><option>Sacramento</option><option>WindSong</option><option>Mrs Saint Delafield</option><option>Herr Von Muellerhoff</option><option>Pinyon Script</option><option>Great Vibes</option><option>Allison</option><option>Kristi</option><option>Square Peg</option><option>Homemade Apple</option><option>Nothing You Could Do</option></select>
+<label>Small word font</label><select id="ycFont4"><option>Montserrat</option><option>Open Sans</option><option>Raleway</option><option>Jost</option><option>Arimo</option><option>Quicksand</option></select>
+<label>Big words size % <span class="val" id="ycTitleV"></span></label><input type="range" id="ycTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="ycSmallV"></span></label><input type="range" id="ycSmall" min="60" max="200" value="100">
+<label>Text colour</label><input type="color" id="ycColor" value="#3f4516">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="ycSizeV"></span></label><input type="range" id="ycSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="ycXV"></span></label><input type="range" id="ycX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="ycYV"></span></label><input type="range" id="ycY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="ycEdgeV"></span></label><input type="range" id="ycEdge" min="0" max="20" value="0">
+<label>Edge colour</label><input type="color" id="ycEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="ycRoundV"></span></label><input type="range" id="ycRound" min="0" max="60" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="ycBgOn" checked> Ivory paper and pale leaves (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="ycDimV"></span></label><input type="range" id="ycDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="ycHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="sunday">
+<h2>Photos</h2>
+<label>Photo 1 (top left)</label><input type="file" id="ydPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (top right, large)</label><input type="file" id="ydPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (wide, left)</label><input type="file" id="ydPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 4 (middle)</label><input type="file" id="ydPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 5 (right)</label><input type="file" id="ydPhoto5" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 6 (bottom)</label><input type="file" id="ydPhoto6" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="ydGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Handwritten title</label><input type="text" id="ydText1" value="Sunday Date">
+<label>Quote</label><textarea id="ydText2" rows="3">I wanted every slow day to be with you,
+so I asked you for all of them.</textarea>
+<label>Studio name</label><input type="text" id="ydText3" value="PHOTOS BY YOUR STUDIO">
+<label>Handwriting font</label><select id="ydFont"><option>Babylonica</option><option>Mr De Haviland</option><option>Monsieur La Doulaise</option><option>Oooh Baby</option><option>Birthstone</option><option>Sacramento</option><option>WindSong</option><option>Mrs Saint Delafield</option><option>Herr Von Muellerhoff</option><option>Pinyon Script</option><option>Great Vibes</option><option>Allison</option><option>Kristi</option><option>Square Peg</option><option>Homemade Apple</option><option>Nothing You Could Do</option></select>
+<label>Small words font</label><select id="ydFont2"><option>Arimo</option><option>Open Sans</option><option>Montserrat</option><option>Raleway</option><option>Jost</option><option>Quicksand</option></select>
+<label>Big words size % <span class="val" id="ydTitleV"></span></label><input type="range" id="ydTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="ydSmallV"></span></label><input type="range" id="ydSmall" min="60" max="200" value="100">
+<label>Title colour</label><input type="color" id="ydColor" value="#1d1714">
+<label>Quote colour</label><input type="color" id="ydAccent" value="#6b452c">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="ydSizeV"></span></label><input type="range" id="ydSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="ydXV"></span></label><input type="range" id="ydX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="ydYV"></span></label><input type="range" id="ydY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="ydEdgeV"></span></label><input type="range" id="ydEdge" min="0" max="20" value="0">
+<label>Edge colour</label><input type="color" id="ydEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="ydRoundV"></span></label><input type="range" id="ydRound" min="0" max="60" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="ydBgOn" checked> Cream paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="ydDimV"></span></label><input type="range" id="ydDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="ydHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="details">
+<h2>Photos</h2>
+<label>Photo 1 (top left)</label><input type="file" id="yePhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (top right)</label><input type="file" id="yePhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (bottom left)</label><input type="file" id="yePhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 4 (bottom right)</label><input type="file" id="yePhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="yeGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Title</label><input type="text" id="yeText1" value="Details">
+<label>Handwritten line</label><input type="text" id="yeText2" value="of our day">
+<label>Quiet lines (long lines wrap by themselves)</label><textarea id="yeText3" rows="4">The little things we chose by hand, the chairs, the colours
+and the flowers by the door. Nothing was loud, and every
+piece of it was waiting for the two of us</textarea>
+<label>Title font</label><select id="yeFont"><option>Italiana</option><option>Cormorant Garamond</option><option>Cinzel</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Federo</option><option>Elsie</option></select>
+<label>Handwriting font</label><select id="yeFont2"><option>WindSong</option><option>Mr De Haviland</option><option>Monsieur La Doulaise</option><option>Oooh Baby</option><option>Birthstone</option><option>Sacramento</option><option>Mrs Saint Delafield</option><option>Herr Von Muellerhoff</option><option>Pinyon Script</option><option>Great Vibes</option><option>Allison</option><option>Kristi</option><option>Square Peg</option><option>Homemade Apple</option><option>Nothing You Could Do</option></select>
+<label>Big words size % <span class="val" id="yeTitleV"></span></label><input type="range" id="yeTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="yeSmallV"></span></label><input type="range" id="yeSmall" min="60" max="200" value="100">
+<label>Title colour</label><input type="color" id="yeColor" value="#ffffff">
+<label>Handwriting colour</label><input type="color" id="yeAccent" value="#6f3318">
+<label>Quiet lines colour</label><input type="color" id="yeMuted" value="#2f2f28">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="yeSizeV"></span></label><input type="range" id="yeSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="yeXV"></span></label><input type="range" id="yeX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="yeYV"></span></label><input type="range" id="yeY" min="-700" max="700" value="0">
+<label>Gap between photos <span class="val" id="yeGapV"></span></label><input type="range" id="yeGap" min="0" max="30" value="6">
+<label>Photo edge <span class="val" id="yeEdgeV"></span></label><input type="range" id="yeEdge" min="0" max="20" value="0">
+<label>Edge colour</label><input type="color" id="yeEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="yeRoundV"></span></label><input type="range" id="yeRound" min="0" max="60" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="yeBgOn" checked> Sage paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="yeDimV"></span></label><input type="range" id="yeDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="yeHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="adore">
+<h2>Photos</h2>
+<label>Photo or video</label><input type="file" id="yfPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="yfGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Title</label><input type="text" id="yfText1" value="ADORE">
+<label>Small paragraph (wraps by itself)</label><textarea id="yfText2" rows="2">You are the morning I want to wake up to. Walking beside you feels easy, like a song I already know by heart. With you the smallest day is worth keeping. You are my calm, my laughter and my way home. Whatever comes, I would choose this hand again, every time and in every life.</textarea>
+<label>Title font</label><select id="yfFont"><option>Bellefair</option><option>Cormorant Garamond</option><option>Cinzel</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Italiana</option><option>Federo</option><option>Elsie</option></select>
+<label>Paragraph font</label><select id="yfFont2"><option>Italiana</option><option>Elsie</option><option>Federo</option><option>Playfair Display</option><option>Bodoni Moda</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Cinzel</option></select>
+<label>Big words size % <span class="val" id="yfTitleV"></span></label><input type="range" id="yfTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="yfSmallV"></span></label><input type="range" id="yfSmall" min="60" max="200" value="100">
+<label>Text colour</label><input type="color" id="yfColor" value="#ffffff">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="yfSizeV"></span></label><input type="range" id="yfSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="yfXV"></span></label><input type="range" id="yfX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="yfYV"></span></label><input type="range" id="yfY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="yfEdgeV"></span></label><input type="range" id="yfEdge" min="0" max="20" value="0">
+<label>Edge colour</label><input type="color" id="yfEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="yfRoundV"></span></label><input type="range" id="yfRound" min="0" max="60" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="yfBgOn" checked> Earthy brown paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="yfDimV"></span></label><input type="range" id="yfDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="yfHandle"> Also show the @handle (its settings are below)</label>
+</div>
 <div data-for="calla">
 <h2>Photos</h2>
 <label>Photo 1</label><input type="file" id="clPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
@@ -2602,7 +2752,7 @@ Google fonts need internet.</div>
 </div>
 <div id="saveModal"><img id="saveImg" alt="Frame PNG"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=106"></script>
-<script src="editor.js?v=106"></script>
+<script src="frames.js?v=107"></script>
+<script src="editor.js?v=107"></script>
 </body>
 </html>

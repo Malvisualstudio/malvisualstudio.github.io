@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@300;400;500;600;700&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;0,700;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="ui.css?v=116">
+<link rel="stylesheet" href="ui.css?v=117">
 </head>
 <body>
 <header id="topbar">
@@ -2757,6 +2757,140 @@ Farah</textarea>
 <label>Darken <span class="val" id="zzDimV"></span></label><input type="range" id="zzDim" min="0" max="70" value="0">
 <label class="chk"><input type="checkbox" id="zzHandle"> Also show the @handle (its settings are below)</label>
 </div>
+<div data-for="scattered">
+<h2>Photos</h2>
+<label>Photo 1 (top)</label><input type="file" id="ygPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (right)</label><input type="file" id="ygPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (left)</label><input type="file" id="ygPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 4 (bottom, in front)</label><input type="file" id="ygPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="ygGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Handwritten words</label><input type="text" id="ygText1" value="Love you">
+<label>Handwriting font</label><select id="ygFont"><option>Mr De Haviland</option><option>Monsieur La Doulaise</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Great Vibes</option><option>Allura</option><option>Birthstone</option><option>Oooh Baby</option></select>
+<label>Big words size % <span class="val" id="ygTitleV"></span></label><input type="range" id="ygTitle" min="40" max="160" value="100">
+<label>Handwriting colour</label><input type="color" id="ygColor" value="#3b3a2f">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="ygSizeV"></span></label><input type="range" id="ygSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="ygXV"></span></label><input type="range" id="ygX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="ygYV"></span></label><input type="range" id="ygY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="ygEdgeV"></span></label><input type="range" id="ygEdge" min="0" max="30" value="16">
+<label>Edge colour</label><input type="color" id="ygEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="ygRoundV"></span></label><input type="range" id="ygRound" min="0" max="60" value="0">
+<label>Shadow <span class="val" id="ygShadowV"></span></label><input type="range" id="ygShadow" min="0" max="100" value="30">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="ygBgOn" checked> Soft blurred photo (your own background photo/video replaces it)</label>
+<label class="chk"><input type="checkbox" id="ygMat" checked> Pale border round the picture</label>
+<label>Border colour</label><input type="color" id="ygCard" value="#e9e9e9">
+<label>Darken <span class="val" id="ygDimV"></span></label><input type="range" id="ygDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="ygHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="instantprint">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="yhPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video on the print (empty: the same as the background)</label><input type="file" id="yhPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="yhGray"> Black &amp; white</label>
+<h2>Text</h2>
+<label>Handwritten line on the print (empty: none)</label><input type="text" id="yhText1" value="">
+<label>Handwriting font</label><select id="yhFont"><option>Mr De Haviland</option><option>Monsieur La Doulaise</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Great Vibes</option><option>Allura</option><option>Birthstone</option><option>Oooh Baby</option></select>
+<label>Big words size % <span class="val" id="yhTitleV"></span></label><input type="range" id="yhTitle" min="40" max="160" value="100">
+<label>Handwriting colour</label><input type="color" id="yhColor" value="#2a2a24">
+<label>Print colour</label><input type="color" id="yhCard" value="#f3f2ee">
+<h2>Layout</h2>
+<label>Size of the print % <span class="val" id="yhSizeV"></span></label><input type="range" id="yhSize" min="60" max="115" value="100">
+<label>Move the print left / right <span class="val" id="yhXV"></span></label><input type="range" id="yhX" min="-400" max="400" value="0">
+<label>Move the print up / down <span class="val" id="yhYV"></span></label><input type="range" id="yhY" min="-700" max="700" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="yhBgOn" checked> Quiet room when there is no background photo</label>
+<label>Darken <span class="val" id="yhDimV"></span></label><input type="range" id="yhDim" min="0" max="70" value="0">
+<label>Warm old-photo tint <span class="val" id="yhTintV"></span></label><input type="range" id="yhTint" min="0" max="60" value="12">
+<label>Shadow under the print <span class="val" id="yhShadowV"></span></label><input type="range" id="yhShadow" min="0" max="100" value="35">
+<label>Film grain <span class="val" id="yhGrainV"></span></label><input type="range" id="yhGrain" min="0" max="100" value="25">
+<label class="chk"><input type="checkbox" id="yhHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="reactions">
+<h2>Photos</h2>
+<label>Photo or video</label><input type="file" id="yiPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="yiGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Menu line 1</label><input type="text" id="yiText1" value="Reply">
+<label>Menu line 2</label><input type="text" id="yiText2" value="Add Sticker">
+<label>Menu line 3</label><input type="text" id="yiText3" value="Save">
+<label>Menu line 4</label><input type="text" id="yiText4" value="Undo Send">
+<label>Menu line 5</label><input type="text" id="yiText5" value="Copy">
+<label>Font</label><select id="yiFont"><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Words size % <span class="val" id="yiTitleV"></span></label><input type="range" id="yiTitle" min="40" max="160" value="100">
+<label>Words and menu icons colour</label><input type="color" id="yiColor" value="#f2f2f2">
+<label>Reaction icons colour</label><input type="color" id="yiMuted" value="#d2d2d4">
+<label>Reaction bubble colour</label><input type="color" id="yiCard" value="#59595c">
+<label>Menu colour</label><input type="color" id="yiMenu" value="#2c2c2e">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="yiSizeV"></span></label><input type="range" id="yiSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="yiXV"></span></label><input type="range" id="yiX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="yiYV"></span></label><input type="range" id="yiY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="yiEdgeV"></span></label><input type="range" id="yiEdge" min="0" max="20" value="0">
+<label>Edge colour</label><input type="color" id="yiEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="yiRoundV"></span></label><input type="range" id="yiRound" min="0" max="60" value="26">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="yiBgOn" checked> Blurred night (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="yiDimV"></span></label><input type="range" id="yiDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="yiHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="tiltedit">
+<h2>Photos</h2>
+<label>Photo or video</label><input type="file" id="yjPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="yjGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Word at the top</label><input type="text" id="yjText1" value="RESET">
+<label>Button on the left</label><input type="text" id="yjText2" value="Cancel">
+<label>Button on the right</label><input type="text" id="yjText3" value="Done">
+<label>Gold word down the side</label><input type="text" id="yjText4" value="forever">
+<label>Font</label><select id="yjFont"><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Gold word font</label><select id="yjFont2"><option>Great Vibes</option><option>Allura</option><option>Pinyon Script</option><option>Parisienne</option><option>Alex Brush</option><option>Mrs Saint Delafield</option><option>Sacramento</option></select>
+<label>Big words size % <span class="val" id="yjTitleV"></span></label><input type="range" id="yjTitle" min="40" max="160" value="100">
+<label>Gold word size % <span class="val" id="yjSmallV"></span></label><input type="range" id="yjSmall" min="60" max="200" value="100">
+<label>Frame and words colour</label><input type="color" id="yjColor" value="#ffffff">
+<label>Top icons colour</label><input type="color" id="yjMuted" value="#b9b9b9">
+<label>Top word and right button colour</label><input type="color" id="yjAccent" value="#f7d22f">
+<label>Gold word colour</label><input type="color" id="yjInk" value="#d9b66d">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="yjSizeV"></span></label><input type="range" id="yjSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="yjXV"></span></label><input type="range" id="yjX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="yjYV"></span></label><input type="range" id="yjY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="yjEdgeV"></span></label><input type="range" id="yjEdge" min="0" max="20" value="0">
+<label>Edge colour</label><input type="color" id="yjEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="yjRoundV"></span></label><input type="range" id="yjRound" min="0" max="60" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="yjBgOn" checked> Black paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="yjDimV"></span></label><input type="range" id="yjDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="yjHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="tallcrop">
+<h2>Photos</h2>
+<label>Photo or video</label><input type="file" id="ykPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="ykGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Word at the top</label><input type="text" id="ykText1" value="RESET">
+<label>Button on the left</label><input type="text" id="ykText2" value="Cancel">
+<label>Button on the right</label><input type="text" id="ykText3" value="Done">
+<label>Font</label><select id="ykFont"><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Big words size % <span class="val" id="ykTitleV"></span></label><input type="range" id="ykTitle" min="40" max="160" value="100">
+<label>Frame and words colour</label><input type="color" id="ykColor" value="#ffffff">
+<label>Top icons colour</label><input type="color" id="ykMuted" value="#b9b9b9">
+<label>Top word and right button colour</label><input type="color" id="ykAccent" value="#f7d22f">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="ykSizeV"></span></label><input type="range" id="ykSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="ykXV"></span></label><input type="range" id="ykX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="ykYV"></span></label><input type="range" id="ykY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="ykEdgeV"></span></label><input type="range" id="ykEdge" min="0" max="20" value="0">
+<label>Edge colour</label><input type="color" id="ykEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="ykRoundV"></span></label><input type="range" id="ykRound" min="0" max="60" value="0">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="ykProps" checked> Bunny sticker</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="ykBgOn" checked> Black paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="ykDimV"></span></label><input type="range" id="ykDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="ykHandle"> Also show the @handle (its settings are below)</label>
+</div>
 <div data-for="calla">
 <h2>Photos</h2>
 <label>Photo 1</label><input type="file" id="clPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
@@ -3543,7 +3677,7 @@ Google fonts need internet.</div>
 </div>
 <div id="saveModal"><img id="saveImg" alt="Your photo"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=116"></script>
-<script src="editor.js?v=116"></script>
+<script src="frames.js?v=117"></script>
+<script src="editor.js?v=117"></script>
 </body>
 </html>

@@ -46,6 +46,7 @@ h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
 .fav[aria-pressed=true] svg { fill: #f0808a; stroke: #f0808a; }
 .count { display: inline-block; margin: 18px 0 0; padding: 6px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--muted); font-size: 14px; }
 .count b { color: var(--accent); font-weight: 600; }
+.note { max-width: 620px; margin: -8px auto 26px; padding: 14px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--muted); font-size: 14px; line-height: 1.55; } .note b { color: var(--accent); font-weight: 600; }
 .none { text-align: center; padding: 34px 0; }
 .thumb { position: relative; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: var(--card) center / cover no-repeat; transition: transform .25s ease; }
 .thumb canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
@@ -84,13 +85,14 @@ footer { margin-top: 56px; color: var(--muted); font-size: 13px; text-align: cen
 </section>
 <section data-kind="fav" aria-labelledby="hFav" hidden>
 <h2 id="hFav">Favourites</h2>
-<p class="about">The templates you saved with the heart, on this phone or computer.</p>
+<p class="about">The templates you saved with the heart.</p>
+<p class="note"><b>Note:</b> favourites are saved in this browser only. Always open this site in the same browser on the same phone or computer. A link opened inside WhatsApp or Instagram, a private tab, or clearing your browser data will show an empty list.</p>
 <div class="grid"></div>
 <p class="about none" id="noFav" hidden>No favourites yet. Tap the heart on a template to keep it here.</p>
 </section>
 <footer>Pictures here are samples. Yours go in their place.<br>Saves as MP4 video (1080 × 1920) or PNG.<p class="copy">© 2026 <b>malvisualstudio_</b> &amp; <b>malfpv_</b>. All rights reserved.</p></footer>
 </main>
-<script src="frames.js?v=114"></script>
-<script src="home.js?v=114"></script>
+<script src="frames.js?v=115"></script>
+<script src="home.js?v=115"></script>
 </body>
 </html>

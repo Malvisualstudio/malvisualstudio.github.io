@@ -7,10 +7,10 @@
 <title>Editor · Wedding Frame Template by malfpv_</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Belleza&family=Josefin+Sans:wght@300&family=Urbanist:wght@200;400;700&family=Viaoda+Libre&family=Elsie+Swash+Caps&family=Style+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;700&family=Archivo+Black&family=Belleza&family=Josefin+Sans:wght@300&family=Urbanist:wght@200;400;700&family=Viaoda+Libre&family=Elsie+Swash+Caps&family=Style+Script&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@400;500;600&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:wght@400;500&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@300;400;500;600&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:wght@400;500&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="ui.css?v=99">
 </head>
 <body>
@@ -2127,7 +2127,8 @@ about this one.</textarea>
 <label class="chk"><input type="checkbox" id="zfBgOn" checked> Pale beach when the photo is empty</label>
 <label>Darken <span class="val" id="zfDimV"></span></label><input type="range" id="zfDim" min="0" max="70" value="0">
 <label>Pale colour over the photo behind <span class="val" id="zfWashV"></span></label><input type="range" id="zfWash" min="0" max="100" value="48">
-<label>Played part of the song % <span class="val" id="zfPlayedV"></span></label><input type="range" id="zfPlayed" min="0" max="100" value="22">
+<label class="chk"><input type="checkbox" id="zfMove" checked> Song bar and times move with the video</label>
+<label>Played part of the song when still % <span class="val" id="zfPlayedV"></span></label><input type="range" id="zfPlayed" min="0" max="100" value="22">
 <label>Frame line <span class="val" id="zfLineV"></span></label><input type="range" id="zfLine" min="0" max="10" value="2">
 <label>Round corners of the photo <span class="val" id="zfRoundV"></span></label><input type="range" id="zfRound" min="0" max="80" value="0">
 <label class="chk"><input type="checkbox" id="zfHandle"> Also show the @handle (its settings are below)</label>
@@ -2154,7 +2155,8 @@ about this one.</textarea>
 <label class="chk"><input type="checkbox" id="zgBgOn" checked> Wooden cabin when the photo is empty</label>
 <label>Darken <span class="val" id="zgDimV"></span></label><input type="range" id="zgDim" min="0" max="70" value="0">
 <label>How solid the card is <span class="val" id="zgGlassV"></span></label><input type="range" id="zgGlass" min="20" max="100" value="74">
-<label>Played part of the song % <span class="val" id="zgPlayedV"></span></label><input type="range" id="zgPlayed" min="0" max="100" value="62">
+<label class="chk"><input type="checkbox" id="zgMove" checked> Song bar moves with the video</label>
+<label>Played part of the song when still % <span class="val" id="zgPlayedV"></span></label><input type="range" id="zgPlayed" min="0" max="100" value="62">
 <label>Round corners of the photo <span class="val" id="zgRoundV"></span></label><input type="range" id="zgRound" min="0" max="80" value="20">
 <label class="chk"><input type="checkbox" id="zgHandle"> Also show the @handle (its settings are below)</label>
 </div>
@@ -2261,6 +2263,70 @@ about this one.</textarea>
 <label class="chk"><input type="checkbox" id="zkBgOn" checked> Hazy green leaves (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zkDimV"></span></label><input type="range" id="zkDim" min="0" max="70" value="0">
 <label class="chk"><input type="checkbox" id="zkHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="firstdance">
+<h2>Photos</h2>
+<label>Photo or video behind (fills the screen)</label><input type="file" id="zlPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video in front</label><input type="file" id="zlPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zlGray" checked> Black &amp; white</label>
+<h2>Text</h2>
+<label>Small line</label><input type="text" id="zlText1" value="OUR">
+<label>Title</label><input type="text" id="zlText2" value="FIRST DANCE">
+<label>Time on the left</label><input type="text" id="zlText3" value="00:52">
+<label>Time on the right</label><input type="text" id="zlText4" value="- 03:08">
+<label>Title font</label><select id="zlFont"><option>Playfair Display</option><option>Elsie</option><option>Federo</option><option>Bodoni Moda</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Cinzel</option><option>Italiana</option></select>
+<label>Small words font</label><select id="zlFont2"><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Big words size % <span class="val" id="zlTitleV"></span></label><input type="range" id="zlTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="zlSmallV"></span></label><input type="range" id="zlSmall" min="60" max="200" value="100">
+<label>Words and buttons colour</label><input type="color" id="zlColor" value="#1f1f1f">
+<label>Small round button colour</label><input type="color" id="zlCard" value="#ffffff">
+<h2>Layout</h2>
+<label>Size of words % <span class="val" id="zlSizeV"></span></label><input type="range" id="zlSize" min="60" max="115" value="100">
+<label>Move words left / right <span class="val" id="zlXV"></span></label><input type="range" id="zlX" min="-400" max="400" value="0">
+<label>Move words up / down <span class="val" id="zlYV"></span></label><input type="range" id="zlY" min="-700" max="700" value="0">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="zlMove" checked> Song bar and times move with the video</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zlBgOn" checked> Pale ballroom when the photo is empty</label>
+<label>Darken <span class="val" id="zlDimV"></span></label><input type="range" id="zlDim" min="0" max="70" value="0">
+<label>Pale colour over the photo behind <span class="val" id="zlWashV"></span></label><input type="range" id="zlWash" min="0" max="100" value="72">
+<label>Played part of the song when still % <span class="val" id="zlPlayedV"></span></label><input type="range" id="zlPlayed" min="0" max="100" value="21">
+<label>Round corners of the photo <span class="val" id="zlRoundV"></span></label><input type="range" id="zlRound" min="0" max="80" value="66">
+<label>Shadow around the photo <span class="val" id="zlShadowV"></span></label><input type="range" id="zlShadow" min="0" max="100" value="45">
+<label>Film grain <span class="val" id="zlGrainV"></span></label><input type="range" id="zlGrain" min="0" max="100" value="30">
+<label class="chk"><input type="checkbox" id="zlHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="tornsong">
+<h2>Photos</h2>
+<label>Photo or video (fills the screen)</label><input type="file" id="zmPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video on the card</label><input type="file" id="zmPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zmGray"> Black &amp; white</label>
+<h2>Text</h2>
+<label>Handwritten word</label><input type="text" id="zmText1" value="December">
+<label>Song name</label><input type="text" id="zmText2" value="Walk With Me">
+<label>Names</label><input type="text" id="zmText3" value="Aiman &amp; Farah">
+<label>Time on the left</label><input type="text" id="zmText4" value="02 : 15">
+<label>Time on the right</label><input type="text" id="zmText5" value="- 01 : 20">
+<label>Handwriting font</label><select id="zmFont"><option>Mrs Saint Delafield</option><option>Mr De Haviland</option><option>Monsieur La Doulaise</option><option>Oooh Baby</option><option>Birthstone</option><option>Sacramento</option><option>WindSong</option><option>Mrs Saint Delafield</option><option>Herr Von Muellerhoff</option><option>Pinyon Script</option><option>Great Vibes</option><option>Allison</option><option>Kristi</option><option>Square Peg</option><option>Homemade Apple</option><option>Nothing You Could Do</option></select>
+<label>Card font</label><select id="zmFont2"><option>Abhaya Libre</option><option>Elsie</option><option>Federo</option><option>Playfair Display</option><option>Bodoni Moda</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Cinzel</option><option>Italiana</option></select>
+<label>Big words size % <span class="val" id="zmTitleV"></span></label><input type="range" id="zmTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="zmSmallV"></span></label><input type="range" id="zmSmall" min="60" max="200" value="100">
+<label>Handwriting colour</label><input type="color" id="zmAccent" value="#0b0b0b">
+<label>Card words and buttons colour</label><input type="color" id="zmColor" value="#070707">
+<label>Card colour</label><input type="color" id="zmCard" value="#fffefb">
+<h2>Layout</h2>
+<label>Size of words % <span class="val" id="zmSizeV"></span></label><input type="range" id="zmSize" min="60" max="115" value="100">
+<label>Move words left / right <span class="val" id="zmXV"></span></label><input type="range" id="zmX" min="-400" max="400" value="0">
+<label>Move words up / down <span class="val" id="zmYV"></span></label><input type="range" id="zmY" min="-700" max="700" value="0">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="zmMove" checked> Song bar and times move with the video</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zmBgOn" checked> Golden meadow when the photo is empty</label>
+<label>Darken <span class="val" id="zmDimV"></span></label><input type="range" id="zmDim" min="0" max="70" value="0">
+<label>Pale light behind dark handwriting <span class="val" id="zmHaloV"></span></label><input type="range" id="zmHalo" min="0" max="100" value="70">
+<label>How solid the card is <span class="val" id="zmGlassV"></span></label><input type="range" id="zmGlass" min="20" max="100" value="97">
+<label>Played part of the song when still % <span class="val" id="zmPlayedV"></span></label><input type="range" id="zmPlayed" min="0" max="100" value="68">
+<label class="chk"><input type="checkbox" id="zmHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="calla">
 <h2>Photos</h2>
@@ -3048,7 +3114,7 @@ Google fonts need internet.</div>
 </div>
 <div id="saveModal"><img id="saveImg" alt="Frame PNG"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=108"></script>
-<script src="editor.js?v=108"></script>
+<script src="frames.js?v=109"></script>
+<script src="editor.js?v=109"></script>
 </body>
 </html>

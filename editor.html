@@ -7,7 +7,7 @@
 <title>Editor · Wedding Frame Template by malfpv_</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Viaoda+Libre&family=Elsie+Swash+Caps&family=Style+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Belleza&family=Josefin+Sans:wght@300&family=Urbanist:wght@200;400;700&family=Viaoda+Libre&family=Elsie+Swash+Caps&family=Style+Script&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@400;500;600&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:wght@400;500&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
@@ -1966,6 +1966,302 @@ piece of it was waiting for the two of us</textarea>
 <label>Darken <span class="val" id="yfDimV"></span></label><input type="range" id="yfDim" min="0" max="70" value="0">
 <label class="chk"><input type="checkbox" id="yfHandle"> Also show the @handle (its settings are below)</label>
 </div>
+<div data-for="endless">
+<h2>Photos</h2>
+<label>Photo or video (fills the screen)</label><input type="file" id="zaPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video at the top (a PNG with no background looks best)</label><input type="file" id="zaPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zaGray"> Black &amp; white</label>
+<h2>Text</h2>
+<label>Title</label><input type="text" id="zaText1" value="ENDLESS">
+<label>Lines under the title</label><textarea id="zaText2" rows="3">A QUIET PROMISE KEPT FOR
+ALL THE YEARS AHEAD</textarea>
+<label>Title font</label><select id="zaFont"><option>Viaoda Libre</option><option>Cormorant Garamond</option><option>Cinzel</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Italiana</option><option>Federo</option><option>Elsie</option></select>
+<label>Small words font</label><select id="zaFont2"><option>Josefin Sans</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Inter</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Big words size % <span class="val" id="zaTitleV"></span></label><input type="range" id="zaTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="zaSmallV"></span></label><input type="range" id="zaSmall" min="60" max="200" value="100">
+<label>Text colour</label><input type="color" id="zaColor" value="#ffffff">
+<h2>Layout</h2>
+<label>Size of words % <span class="val" id="zaSizeV"></span></label><input type="range" id="zaSize" min="60" max="115" value="100">
+<label>Move words left / right <span class="val" id="zaXV"></span></label><input type="range" id="zaX" min="-400" max="400" value="0">
+<label>Move words up / down <span class="val" id="zaYV"></span></label><input type="range" id="zaY" min="-700" max="700" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zaBgOn" checked> Lake at dusk when the photo is empty</label>
+<label>Darken <span class="val" id="zaDimV"></span></label><input type="range" id="zaDim" min="0" max="70" value="8">
+<label>Strength of the upper photo <span class="val" id="zaGhostV"></span></label><input type="range" id="zaGhost" min="0" max="100" value="62">
+<label class="chk"><input type="checkbox" id="zaHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="twoweeks">
+<h2>Photos</h2>
+<label>Photo or video (fills the screen)</label><input type="file" id="zbPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video at the top (a dark silhouette on a bright sky looks best)</label><input type="file" id="zbPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zbGray"> Black &amp; white</label>
+<h2>Text</h2>
+<label>Names</label><input type="text" id="zbText1" value="AIMAN &amp; FARAH">
+<label>Wide title</label><input type="text" id="zbText2" value="TWO WEEKS">
+<label>Handwritten line</label><input type="text" id="zbText3" value="until our wedding">
+<label>Studio name at the bottom</label><input type="text" id="zbText4" value="YOUR STUDIO">
+<label>Title font</label><select id="zbFont"><option>Cinzel</option><option>Cormorant Garamond</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Italiana</option><option>Federo</option><option>Elsie</option></select>
+<label>Handwriting font</label><select id="zbFont2"><option>Satisfy</option><option>Mr De Haviland</option><option>Monsieur La Doulaise</option><option>Oooh Baby</option><option>Birthstone</option><option>Sacramento</option><option>WindSong</option><option>Mrs Saint Delafield</option><option>Herr Von Muellerhoff</option><option>Pinyon Script</option><option>Great Vibes</option><option>Allison</option><option>Kristi</option><option>Square Peg</option><option>Homemade Apple</option><option>Nothing You Could Do</option></select>
+<label>Studio name font</label><select id="zbFont3"><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Inter</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Big words size % <span class="val" id="zbTitleV"></span></label><input type="range" id="zbTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="zbSmallV"></span></label><input type="range" id="zbSmall" min="60" max="200" value="100">
+<label>Text colour</label><input type="color" id="zbColor" value="#ffffff">
+<h2>Layout</h2>
+<label>Size of words % <span class="val" id="zbSizeV"></span></label><input type="range" id="zbSize" min="60" max="115" value="100">
+<label>Move words left / right <span class="val" id="zbXV"></span></label><input type="range" id="zbX" min="-400" max="400" value="0">
+<label>Move words up / down <span class="val" id="zbYV"></span></label><input type="range" id="zbY" min="-700" max="700" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zbBgOn" checked> Pine forest when the photo is empty</label>
+<label>Darken <span class="val" id="zbDimV"></span></label><input type="range" id="zbDim" min="0" max="70" value="14">
+<label>Strength of the upper photo <span class="val" id="zbGhostV"></span></label><input type="range" id="zbGhost" min="0" max="100" value="62">
+<label class="chk"><input type="checkbox" id="zbHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="pinned">
+<h2>Photos</h2>
+<label>Photo or video (large)</label><input type="file" id="zcPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video on the polaroid (black and white)</label><input type="file" id="zcPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zcGray"> Black &amp; white photos (all)</label>
+<label class="chk"><input type="checkbox" id="zcMix" checked> Some photos in black &amp; white, some in colour</label>
+<h2>Text</h2>
+<label>Typed lines</label><textarea id="zcText1" rows="3">Still smiling
+about this one.</textarea>
+<label>Text font</label><select id="zcFont"><option>Courier Prime</option><option>Playfair Display</option><option>Bodoni Moda</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Cinzel</option><option>Italiana</option></select>
+<label>Big words size % <span class="val" id="zcTitleV"></span></label><input type="range" id="zcTitle" min="40" max="160" value="100">
+<label>Text colour</label><input type="color" id="zcColor" value="#1b1b1b">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="zcSizeV"></span></label><input type="range" id="zcSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="zcXV"></span></label><input type="range" id="zcX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="zcYV"></span></label><input type="range" id="zcY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="zcEdgeV"></span></label><input type="range" id="zcEdge" min="0" max="20" value="0">
+<label>Edge colour</label><input type="color" id="zcEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="zcRoundV"></span></label><input type="range" id="zcRound" min="0" max="60" value="0">
+<label>Shadow <span class="val" id="zcShadowV"></span></label><input type="range" id="zcShadow" min="0" max="100" value="45">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="zcProps" checked> Dried flowers, pin and paper clip</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zcBgOn" checked> Pale plaster wall (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="zcDimV"></span></label><input type="range" id="zcDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="zcHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="ourpost">
+<h2>Photos</h2>
+<label>Photo or video (fills the screen)</label><input type="file" id="zdPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Small round profile picture or logo</label><input type="file" id="zdPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zdGray"> Black &amp; white</label>
+<h2>Text</h2>
+<label>Account name</label><input type="text" id="zdText1" value="aimanfarah.wedding">
+<label>Number of hearts</label><input type="text" id="zdText2" value="520">
+<label>Number of comments</label><input type="text" id="zdText3" value="48">
+<label>Studio name at the bottom</label><input type="text" id="zdText4" value="YOUR STUDIO">
+<label>Account name font</label><select id="zdFont"><option>Arimo</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Inter</option><option>Open Sans</option><option>Urbanist</option></select>
+<label>Studio name font</label><select id="zdFont2"><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Inter</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Big words size % <span class="val" id="zdTitleV"></span></label><input type="range" id="zdTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="zdSmallV"></span></label><input type="range" id="zdSmall" min="60" max="200" value="100">
+<label>Words and icons colour</label><input type="color" id="zdColor" value="#0d0d0d">
+<label>Bar colour</label><input type="color" id="zdCard" value="#fcfcf6">
+<label>Studio name colour</label><input type="color" id="zdMuted" value="#ffffff">
+<h2>Layout</h2>
+<label>Size of words % <span class="val" id="zdSizeV"></span></label><input type="range" id="zdSize" min="60" max="115" value="100">
+<label>Move words left / right <span class="val" id="zdXV"></span></label><input type="range" id="zdX" min="-400" max="400" value="0">
+<label>Move words up / down <span class="val" id="zdYV"></span></label><input type="range" id="zdY" min="-700" max="700" value="0">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="zdHeart"> Red heart</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zdBgOn" checked> Green garden when the photo is empty</label>
+<label>Darken <span class="val" id="zdDimV"></span></label><input type="range" id="zdDim" min="0" max="70" value="0">
+<label>Shadow under the top bar <span class="val" id="zdShadowV"></span></label><input type="range" id="zdShadow" min="0" max="100" value="42">
+<label class="chk"><input type="checkbox" id="zdHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="daydream">
+<h2>Photos</h2>
+<label>Photo 1 (behind, top left)</label><input type="file" id="zePhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (behind, top right)</label><input type="file" id="zePhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (behind, bottom left)</label><input type="file" id="zePhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 4 (behind, bottom right)</label><input type="file" id="zePhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 5 (in front, black and white)</label><input type="file" id="zePhoto5" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zeGray"> Black &amp; white photos (all)</label>
+<label class="chk"><input type="checkbox" id="zeMix" checked> Some photos in black &amp; white, some in colour</label>
+<h2>Text</h2>
+<label>Quote in the search bar</label><input type="text" id="zeText1" value="&quot; MEET ME WHERE THE SKY IS &quot;">
+<label>Quote font</label><select id="zeFont"><option>Playfair Display</option><option>Bodoni Moda</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Cinzel</option><option>Italiana</option></select>
+<label>Big words size % <span class="val" id="zeTitleV"></span></label><input type="range" id="zeTitle" min="40" max="160" value="100">
+<label>Words and icons colour</label><input type="color" id="zeColor" value="#0a0a0a">
+<label>Bar colour</label><input type="color" id="zeCard" value="#ffffff">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="zeSizeV"></span></label><input type="range" id="zeSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="zeXV"></span></label><input type="range" id="zeX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="zeYV"></span></label><input type="range" id="zeY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="zeEdgeV"></span></label><input type="range" id="zeEdge" min="0" max="20" value="0">
+<label>Edge colour</label><input type="color" id="zeEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="zeRoundV"></span></label><input type="range" id="zeRound" min="0" max="60" value="0">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="zeDoodles" checked> Little clouds and waves on the photo</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zeBgOn" checked> White paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="zeDimV"></span></label><input type="range" id="zeDim" min="0" max="70" value="0">
+<label>How solid the bars are <span class="val" id="zeGlassV"></span></label><input type="range" id="zeGlass" min="20" max="100" value="88">
+<label class="chk"><input type="checkbox" id="zeHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="ourtrack">
+<h2>Photos</h2>
+<label>Photo or video behind (fills the screen)</label><input type="file" id="zfPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video in the frame</label><input type="file" id="zfPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zfGray"> Black &amp; white</label>
+<h2>Text</h2>
+<label>Title</label><input type="text" id="zfText1" value="ON REPEAT: FIVE DAYS TO GO">
+<label>Time on the left</label><input type="text" id="zfText2" value="01.20">
+<label>Time on the right</label><input type="text" id="zfText3" value="04.10">
+<label>Title font</label><select id="zfFont"><option>Archivo Black</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Inter</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Time font</label><select id="zfFont2"><option>Jost</option><option>Montserrat</option><option>Poppins</option><option>Inter</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Big words size % <span class="val" id="zfTitleV"></span></label><input type="range" id="zfTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="zfSmallV"></span></label><input type="range" id="zfSmall" min="60" max="200" value="100">
+<label>Words and buttons colour</label><input type="color" id="zfColor" value="#ffffff">
+<label>Played part colour</label><input type="color" id="zfAccent" value="#2b2528">
+<label>Pause sign colour</label><input type="color" id="zfAccent2" value="#9b9390">
+<label>Frame line colour</label><input type="color" id="zfLineColor" value="#ffffff">
+<h2>Layout</h2>
+<label>Size of words % <span class="val" id="zfSizeV"></span></label><input type="range" id="zfSize" min="60" max="115" value="100">
+<label>Move words left / right <span class="val" id="zfXV"></span></label><input type="range" id="zfX" min="-400" max="400" value="0">
+<label>Move words up / down <span class="val" id="zfYV"></span></label><input type="range" id="zfY" min="-700" max="700" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zfBgOn" checked> Pale beach when the photo is empty</label>
+<label>Darken <span class="val" id="zfDimV"></span></label><input type="range" id="zfDim" min="0" max="70" value="0">
+<label>Pale colour over the photo behind <span class="val" id="zfWashV"></span></label><input type="range" id="zfWash" min="0" max="100" value="48">
+<label>Played part of the song % <span class="val" id="zfPlayedV"></span></label><input type="range" id="zfPlayed" min="0" max="100" value="22">
+<label>Frame line <span class="val" id="zfLineV"></span></label><input type="range" id="zfLine" min="0" max="10" value="2">
+<label>Round corners of the photo <span class="val" id="zfRoundV"></span></label><input type="range" id="zfRound" min="0" max="80" value="0">
+<label class="chk"><input type="checkbox" id="zfHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="playlist">
+<h2>Photos</h2>
+<label>Photo or video (fills the screen)</label><input type="file" id="zgPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video on the card</label><input type="file" id="zgPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zgGray"> Black &amp; white</label>
+<h2>Text</h2>
+<label>Song name</label><input type="text" id="zgText1" value="Slow Mornings, You">
+<label>Names</label><input type="text" id="zgText2" value="Aiman &amp; Farah">
+<label>Name at the top right</label><input type="text" id="zgText3" value="@YOURSTUDIO">
+<label>Studio name at the bottom</label><input type="text" id="zgText4" value="YOUR STUDIO">
+<label>Font</label><select id="zgFont"><option>Poppins</option><option>Montserrat</option><option>Jost</option><option>Inter</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Big words size % <span class="val" id="zgTitleV"></span></label><input type="range" id="zgTitle" min="40" max="160" value="100">
+<label>Words and buttons colour</label><input type="color" id="zgColor" value="#fbf7f2">
+<label>Card colour</label><input type="color" id="zgCard" value="#7c9871">
+<h2>Layout</h2>
+<label>Size of words % <span class="val" id="zgSizeV"></span></label><input type="range" id="zgSize" min="60" max="115" value="100">
+<label>Move words left / right <span class="val" id="zgXV"></span></label><input type="range" id="zgX" min="-400" max="400" value="0">
+<label>Move words up / down <span class="val" id="zgYV"></span></label><input type="range" id="zgY" min="-700" max="700" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zgBgOn" checked> Wooden cabin when the photo is empty</label>
+<label>Darken <span class="val" id="zgDimV"></span></label><input type="range" id="zgDim" min="0" max="70" value="0">
+<label>How solid the card is <span class="val" id="zgGlassV"></span></label><input type="range" id="zgGlass" min="20" max="100" value="74">
+<label>Played part of the song % <span class="val" id="zgPlayedV"></span></label><input type="range" id="zgPlayed" min="0" max="100" value="62">
+<label>Round corners of the photo <span class="val" id="zgRoundV"></span></label><input type="range" id="zgRound" min="0" max="80" value="20">
+<label class="chk"><input type="checkbox" id="zgHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="settled">
+<h2>Photos</h2>
+<label>Photo or video (fills the screen)</label><input type="file" id="zhPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zhGray"> Black &amp; white</label>
+<h2>Text</h2>
+<label>Title (its middle letter is lighter)</label><input type="text" id="zhText1" value="Settled">
+<label>Quiet line</label><input type="text" id="zhText2" value="A slow morning, a long road, and you beside me.">
+<label>Names</label><input type="text" id="zhText3" value="AIMAN &amp; FARAH">
+<label>Studio name at the bottom</label><input type="text" id="zhText4" value="YOUR STUDIO">
+<label>Title font</label><select id="zhFont"><option>Belleza</option><option>Elsie</option><option>Federo</option><option>Playfair Display</option><option>Bodoni Moda</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Cinzel</option><option>Italiana</option></select>
+<label>Small words font</label><select id="zhFont2"><option>Urbanist</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Inter</option><option>Open Sans</option><option>Arimo</option></select>
+<label>Studio name font</label><select id="zhFont3"><option>Poppins</option><option>Montserrat</option><option>Jost</option><option>Inter</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Big words size % <span class="val" id="zhTitleV"></span></label><input type="range" id="zhTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="zhSmallV"></span></label><input type="range" id="zhSmall" min="60" max="200" value="100">
+<label>Text colour</label><input type="color" id="zhColor" value="#4c3733">
+<label>Middle letter colour</label><input type="color" id="zhAccent" value="#92735f">
+<label>Studio name colour</label><input type="color" id="zhMuted" value="#ffffff">
+<h2>Layout</h2>
+<label>Size of words % <span class="val" id="zhSizeV"></span></label><input type="range" id="zhSize" min="60" max="115" value="100">
+<label>Move words left / right <span class="val" id="zhXV"></span></label><input type="range" id="zhX" min="-400" max="400" value="0">
+<label>Move words up / down <span class="val" id="zhYV"></span></label><input type="range" id="zhY" min="-700" max="700" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zhBgOn" checked> Misty river when the photo is empty</label>
+<label>Darken <span class="val" id="zhDimV"></span></label><input type="range" id="zhDim" min="0" max="70" value="0">
+<label>Pale mist behind the words <span class="val" id="zhTopV"></span></label><input type="range" id="zhTop" min="0" max="100" value="78">
+<label>Dark shade at the bottom <span class="val" id="zhLowV"></span></label><input type="range" id="zhLow" min="0" max="100" value="30">
+<label class="chk"><input type="checkbox" id="zhHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="beloved">
+<h2>Photos</h2>
+<label>Photo or video (fills the screen)</label><input type="file" id="ziPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="ziGray"> Black &amp; white</label>
+<h2>Text</h2>
+<label>Thin word</label><input type="text" id="ziText1" value="beloved">
+<label>Quote</label><textarea id="ziText2" rows="2">We never had a grand beginning, only quiet mornings, long walks and your hand in mine. It was always enough for me.</textarea>
+<label>Studio name at the top</label><input type="text" id="ziText3" value="YOUR STUDIO">
+<label>Thin word font</label><select id="ziFont"><option>Urbanist</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Inter</option><option>Open Sans</option><option>Arimo</option></select>
+<label>Quote font</label><select id="ziFont2"><option>Urbanist</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Inter</option><option>Open Sans</option><option>Arimo</option></select>
+<label>Studio name font</label><select id="ziFont3"><option>Poppins</option><option>Montserrat</option><option>Jost</option><option>Inter</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Big words size % <span class="val" id="ziTitleV"></span></label><input type="range" id="ziTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="ziSmallV"></span></label><input type="range" id="ziSmall" min="60" max="200" value="100">
+<label>Text colour</label><input type="color" id="ziColor" value="#45302a">
+<label>Colour the word fades to</label><input type="color" id="ziAccent" value="#aca29b">
+<h2>Layout</h2>
+<label>Size of words % <span class="val" id="ziSizeV"></span></label><input type="range" id="ziSize" min="60" max="115" value="100">
+<label>Move words left / right <span class="val" id="ziXV"></span></label><input type="range" id="ziX" min="-400" max="400" value="0">
+<label>Move words up / down <span class="val" id="ziYV"></span></label><input type="range" id="ziY" min="-700" max="700" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="ziBgOn" checked> Still beach when the photo is empty</label>
+<label>Darken <span class="val" id="ziDimV"></span></label><input type="range" id="ziDim" min="0" max="70" value="0">
+<label>Pale sky behind the words <span class="val" id="ziTopV"></span></label><input type="range" id="ziTop" min="0" max="100" value="78">
+<label>Film grain <span class="val" id="ziGrainV"></span></label><input type="range" id="ziGrain" min="0" max="100" value="30">
+<label class="chk"><input type="checkbox" id="ziHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="alwaysyours">
+<h2>Photos</h2>
+<label>Photo or video behind (fills the screen)</label><input type="file" id="zjPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video in front</label><input type="file" id="zjPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zjGray"> Black &amp; white</label>
+<h2>Text</h2>
+<label>Title</label><input type="text" id="zjText1" value="Always">
+<label>Short text</label><textarea id="zjText2" rows="2">We met without a plan and stayed without a reason. In every crowded room I look for you first, and I will keep looking for you, today and after all the days to come.</textarea>
+<label>Title font</label><select id="zjFont"><option>Elsie</option><option>Federo</option><option>Playfair Display</option><option>Bodoni Moda</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Cinzel</option><option>Italiana</option></select>
+<label>Short text font</label><select id="zjFont2"><option>Open Sans</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Inter</option><option>Arimo</option><option>Urbanist</option></select>
+<label>Big words size % <span class="val" id="zjTitleV"></span></label><input type="range" id="zjTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="zjSmallV"></span></label><input type="range" id="zjSmall" min="60" max="200" value="100">
+<label>Text colour</label><input type="color" id="zjColor" value="#ffffff">
+<label>Line colour</label><input type="color" id="zjLineColor" value="#ffffff">
+<h2>Layout</h2>
+<label>Size of words % <span class="val" id="zjSizeV"></span></label><input type="range" id="zjSize" min="60" max="115" value="100">
+<label>Move words left / right <span class="val" id="zjXV"></span></label><input type="range" id="zjX" min="-400" max="400" value="0">
+<label>Move words up / down <span class="val" id="zjYV"></span></label><input type="range" id="zjY" min="-700" max="700" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zjBgOn" checked> Daisies and sky when the photo is empty</label>
+<label>Darken <span class="val" id="zjDimV"></span></label><input type="range" id="zjDim" min="0" max="70" value="0">
+<label>Line around the photo <span class="val" id="zjLineV"></span></label><input type="range" id="zjLine" min="0" max="10" value="3">
+<label>Round corners of the photo <span class="val" id="zjRoundV"></span></label><input type="range" id="zjRound" min="0" max="80" value="0">
+<label class="chk"><input type="checkbox" id="zjHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="woodland">
+<h2>Photos</h2>
+<label>Photo or video (left)</label><input type="file" id="zkPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video (right)</label><input type="file" id="zkPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="zkGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Title</label><input type="text" id="zkText1" value="WOODLAND">
+<label>Quiet line</label><input type="text" id="zkText2" value="The same hand in every season, growing slowly side by side">
+<label>Title font</label><select id="zkFont"><option>Poiret One</option><option>Cormorant Garamond</option><option>Cinzel</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Italiana</option><option>Federo</option><option>Elsie</option></select>
+<label>Quiet line font</label><select id="zkFont2"><option>Italiana</option><option>Elsie</option><option>Federo</option><option>Playfair Display</option><option>Bodoni Moda</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Cinzel</option></select>
+<label>Big words size % <span class="val" id="zkTitleV"></span></label><input type="range" id="zkTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="zkSmallV"></span></label><input type="range" id="zkSmall" min="60" max="200" value="100">
+<label>Text colour</label><input type="color" id="zkColor" value="#ffffff">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="zkSizeV"></span></label><input type="range" id="zkSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="zkXV"></span></label><input type="range" id="zkX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="zkYV"></span></label><input type="range" id="zkY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="zkEdgeV"></span></label><input type="range" id="zkEdge" min="0" max="20" value="0">
+<label>Edge colour</label><input type="color" id="zkEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="zkRoundV"></span></label><input type="range" id="zkRound" min="0" max="60" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="zkBgOn" checked> Hazy green leaves (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="zkDimV"></span></label><input type="range" id="zkDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="zkHandle"> Also show the @handle (its settings are below)</label>
+</div>
 <div data-for="calla">
 <h2>Photos</h2>
 <label>Photo 1</label><input type="file" id="clPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
@@ -2752,7 +3048,7 @@ Google fonts need internet.</div>
 </div>
 <div id="saveModal"><img id="saveImg" alt="Frame PNG"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=107"></script>
-<script src="editor.js?v=107"></script>
+<script src="frames.js?v=108"></script>
+<script src="editor.js?v=108"></script>
 </body>
 </html>

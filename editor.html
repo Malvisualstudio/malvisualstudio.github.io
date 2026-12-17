@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@300;400;500;600;700&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;0,700;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="ui.css?v=115">
+<link rel="stylesheet" href="ui.css?v=116">
 </head>
 <body>
 <header id="topbar">
@@ -3016,10 +3016,10 @@ ONE</textarea>
 <select id="iAnim"><option value="write">Write on (handwriting, then letters rise)</option><option value="fade">Soft fade up</option><option value="none">No animation</option></select>
 <label>Speed <span class="val" id="iSpeedV"></span>%</label><input type="range" id="iSpeed" min="50" max="200" step="10" value="100">
 <h2>Green screen</h2>
-<label class="chk"><input type="checkbox" id="iPaperOn" checked> Solid background (untick for a transparent PNG)</label>
+<label class="chk"><input type="checkbox" id="iPaperOn" checked> Solid background (untick for a see-through PNG)</label>
 <label>Background colour (green #00B140 keys out best; use blue if your text is green)</label><input type="color" id="iPaper" value="#00b140">
 <button class="primary" id="sigExport" type="button">Export green screen video (1920×1080)</button>
-<button class="primary" id="sigPng" type="button">Download PNG (1920×1080)</button>
+<button class="primary" id="sigPng" type="button">Download photo (1920×1080)</button>
 </div>
 <div data-for="split">
 <h2>Photos</h2>
@@ -3534,16 +3534,16 @@ peace into our hearts</textarea>
 <button class="ghost" id="exportClose" type="button">Close</button>
 </div>
 </div>
-<button class="primary notSig" id="dl">Download PNG (1080×1920)</button>
+<button class="primary notSig" id="dl">Download photo (1080×1920)</button>
 <button class="ghost" id="save">Save settings</button>
 <button class="ghost" id="reset">Reset</button>
 <div class="hint notSig">Export video: frame + background + song in one file, as long as "Video length". Do not close or switch tabs while recording.<br>
-Transparent PNG. Use it as an overlay on your video in CapCut / Premiere / VN.<br>
+Photo: JPG, opens on every device.<br>
 Google fonts need internet.</div>
 </div>
-<div id="saveModal"><img id="saveImg" alt="Frame PNG"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
+<div id="saveModal"><img id="saveImg" alt="Your photo"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=115"></script>
-<script src="editor.js?v=115"></script>
+<script src="frames.js?v=116"></script>
+<script src="editor.js?v=116"></script>
 </body>
 </html>

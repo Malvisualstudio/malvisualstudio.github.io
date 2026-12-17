@@ -1788,6 +1788,34 @@ home to you</textarea>
 <label>Frame shadow <span class="val" id="xeShadowV"></span></label><input type="range" id="xeShadow" min="0" max="100" value="20">
 <label class="chk"><input type="checkbox" id="xeHandle"> Also show the @handle (its settings are below)</label>
 </div>
+<div data-for="evening">
+<h2>Photos</h2>
+<label>Photo or video (fills the screen)</label><input type="file" id="yaPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="yaGray" checked> Black &amp; white</label>
+<h2>Text</h2>
+<label>Name in capitals</label><input type="text" id="yaText1" value="AIMAN">
+<label>Handwritten name</label><input type="text" id="yaText2" value="Farah">
+<label>Big handwritten word</label><input type="text" id="yaText3" value="Happyevening">
+<label>Tiny lines under the big word</label><textarea id="yaText4" rows="4">FOR EVERY QUIET DAY
+AND THE LOUD ONE AFTER IT.
+THIS IS WHERE WE START.</textarea>
+<label>Studio name at the bottom</label><input type="text" id="yaText5" value="@YOUR_STUDIO_NAME">
+<label>Handwriting font</label><select id="yaFont"><option>Oooh Baby</option><option>Mr De Haviland</option><option>Monsieur La Doulaise</option><option>Birthstone</option><option>Sacramento</option><option>WindSong</option><option>Mrs Saint Delafield</option><option>Herr Von Muellerhoff</option><option>Pinyon Script</option><option>Great Vibes</option><option>Allison</option><option>Kristi</option><option>Square Peg</option><option>Homemade Apple</option><option>Nothing You Could Do</option></select>
+<label>Capital name font</label><select id="yaFont2"><option>Bellefair</option><option>Cormorant Garamond</option><option>Cinzel</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Italiana</option><option>Federo</option><option>Elsie</option></select>
+<label>Tiny lines font</label><select id="yaFont3"><option>Montserrat</option><option>Open Sans</option><option>Raleway</option><option>Jost</option><option>Arimo</option><option>Quicksand</option></select>
+<label>Big words size % <span class="val" id="yaTitleV"></span></label><input type="range" id="yaTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="yaSmallV"></span></label><input type="range" id="yaSmall" min="60" max="200" value="100">
+<label>Text colour</label><input type="color" id="yaColor" value="#ffffff">
+<h2>Layout</h2>
+<label>Size of words % <span class="val" id="yaSizeV"></span></label><input type="range" id="yaSize" min="60" max="115" value="100">
+<label>Move words left / right <span class="val" id="yaXV"></span></label><input type="range" id="yaX" min="-400" max="400" value="0">
+<label>Move words up / down <span class="val" id="yaYV"></span></label><input type="range" id="yaY" min="-700" max="700" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="yaBgOn" checked> Old wooden door when the photo is empty</label>
+<label>Darken <span class="val" id="yaDimV"></span></label><input type="range" id="yaDim" min="0" max="70" value="18">
+<label>Film grain <span class="val" id="yaGrainV"></span></label><input type="range" id="yaGrain" min="0" max="100" value="20">
+<label class="chk"><input type="checkbox" id="yaHandle"> Also show the @handle (its settings are below)</label>
+</div>
 <div data-for="calla">
 <h2>Photos</h2>
 <label>Photo 1</label><input type="file" id="clPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
@@ -2574,7 +2602,7 @@ Google fonts need internet.</div>
 </div>
 <div id="saveModal"><img id="saveImg" alt="Frame PNG"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=105"></script>
-<script src="editor.js?v=105"></script>
+<script src="frames.js?v=106"></script>
+<script src="editor.js?v=106"></script>
 </body>
 </html>

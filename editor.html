@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@300;400;500;600;700&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;0,700;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="ui.css?v=99">
+<link rel="stylesheet" href="ui.css?v=112">
 </head>
 <body>
 <header id="topbar">
@@ -357,7 +357,7 @@ Kuala Lumpur</textarea>
 <div data-for="dreamy">
 <h2>Photos</h2>
 <label>Photo 1 (close-up, top, fades down)</label><input type="file" id="dxPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 2 (full scene, whole frame)</label><input type="file" id="dxPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video (whole scene, fills the screen)</label><input type="file" id="dxPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="dxGray"> Black &amp; white photos</label>
 <label>Where photo 1 fades out <span class="val" id="dxFadeV"></span></label><input type="range" id="dxFade" min="40" max="85" value="62">
 <label>Photo 1 strength <span class="val" id="dxMixV"></span></label><input type="range" id="dxMix" min="40" max="100" value="90">
@@ -382,7 +382,7 @@ Kuala Lumpur</textarea>
 <div data-for="lovestory">
 <h2>Photos</h2>
 <label>Photo 1 (close-up, top right, fades down-left)</label><input type="file" id="ksPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 2 (full scene, whole frame)</label><input type="file" id="ksPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video (whole scene, fills the screen)</label><input type="file" id="ksPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="ksGray"> Black &amp; white photos</label>
 <label>Where photo 1 fades out <span class="val" id="ksFadeV"></span></label><input type="range" id="ksFade" min="45" max="95" value="72">
 <label>Photo 1 strength <span class="val" id="ksMixV"></span></label><input type="range" id="ksMix" min="40" max="100" value="88">
@@ -473,13 +473,13 @@ Adam &amp; Hawa</textarea>
 </div>
 <div data-for="happy">
 <h2>Photos</h2>
-<div class="hint" style="margin:0 0 6px">For photos 2, 3 and 4, a PNG with the background removed (for example with Canva's Background Remover) gives the cut-out look. Normal photos and videos work too: they get soft edges.</div>
-<label>Photo 1 (close-up behind, zoom blur)</label><input type="file" id="hwPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 2 (the couple, big)</label><input type="file" id="hwPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 3 (small, bottom left)</label><input type="file" id="hwPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 4 (small, bottom right)</label><input type="file" id="hwPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<div class="hint" style="margin:0 0 6px">For photos 1, 2 and 3, a PNG with the background removed (for example with Canva's Background Remover) gives the cut-out look. Normal photos and videos work too: they get soft edges.</div>
+<label>Photo or video (close-up, with zoom blur)</label><input type="file" id="hwPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 1 (the couple, big)</label><input type="file" id="hwPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (small, bottom left)</label><input type="file" id="hwPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (small, bottom right)</label><input type="file" id="hwPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="hwGray"> Black &amp; white photos</label>
-<label>Zoom blur on photo 1 (0 = off) <span class="val" id="hwZoomV"></span></label><input type="range" id="hwZoom" min="0" max="100" value="45">
+<label>Zoom blur on the close-up behind (0 = off) <span class="val" id="hwZoomV"></span></label><input type="range" id="hwZoom" min="0" max="100" value="45">
 <label class="chk"><input type="checkbox" id="hwBgOn" checked> Garden background (your own background photo/video replaces it)</label>
 <label class="chk"><input type="checkbox" id="hwLeaves" checked> Blurred leaves in the lower left corner</label>
 <label>Dark shade behind header and links <span class="val" id="hwShadeV"></span></label><input type="range" id="hwShade" min="0" max="80" value="40">
@@ -518,11 +518,11 @@ web yourstudio.com</textarea>
 </div>
 <div data-for="thewedding">
 <h2>Photos</h2>
-<label>Photo 1 (big, fills the whole frame)</label><input type="file" id="twPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 2 (bottom left)</label><input type="file" id="twPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 3 (bottom right)</label><input type="file" id="twPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="twPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 1 (bottom left)</label><input type="file" id="twPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (bottom right)</label><input type="file" id="twPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="twGray"> Black &amp; white photos</label>
-<label class="chk"><input type="checkbox" id="twBgOn" checked> Garden picture when photo 1 is empty (your own background photo/video replaces it)</label>
+<label class="chk"><input type="checkbox" id="twBgOn" checked> Garden picture when there is no background photo</label>
 <label class="chk"><input type="checkbox" id="twLeaves" checked> Blurred leaves along the left edge</label>
 <label>Sunlight from the top right (0 = off) <span class="val" id="twSunV"></span></label><input type="range" id="twSun" min="0" max="100" value="45">
 <label>Dark shade behind the words <span class="val" id="twShadeV"></span></label><input type="range" id="twShade" min="0" max="100" value="45">
@@ -558,14 +558,14 @@ and may every ordinary day feel like this one.</textarea>
 </div>
 <div data-for="gallery">
 <h2>Photos</h2>
-<label>Photo 1 (big, behind everything)</label><input type="file" id="gdPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 2 (wide, top)</label><input type="file" id="gdPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 3 (middle left)</label><input type="file" id="gdPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 4 (middle)</label><input type="file" id="gdPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 5 (middle right)</label><input type="file" id="gdPhoto5" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 6 (big, bottom)</label><input type="file" id="gdPhoto6" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="gdPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 1 (wide, top)</label><input type="file" id="gdPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (middle left)</label><input type="file" id="gdPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (middle)</label><input type="file" id="gdPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 4 (middle right)</label><input type="file" id="gdPhoto5" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 5 (big, bottom)</label><input type="file" id="gdPhoto6" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="gdGray"> Black &amp; white photos</label>
-<label class="chk"><input type="checkbox" id="gdBgOn" checked> Garden picture when photo 1 is empty (your own background photo/video replaces it)</label>
+<label class="chk"><input type="checkbox" id="gdBgOn" checked> Garden picture when there is no background photo</label>
 <label>Soft blur toward the bottom (0 = off) <span class="val" id="gdSoftV"></span></label><input type="range" id="gdSoft" min="0" max="100" value="60">
 <label>Mist at the bottom (0 = off) <span class="val" id="gdMistV"></span></label><input type="range" id="gdMist" min="0" max="100" value="22">
 <label>Dark shade behind the words <span class="val" id="gdShadeV"></span></label><input type="range" id="gdShade" min="0" max="100" value="55">
@@ -1038,7 +1038,7 @@ of our steps.</textarea>
 <label>Photo 1 (left)</label><input type="file" id="tcPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo 2 (middle)</label><input type="file" id="tcPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo 3 (right)</label><input type="file" id="tcPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 4 (wide, faded, behind)</label><input type="file" id="tcPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video (wide and faded)</label><input type="file" id="tcPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="tcGray"> Black &amp; white photos (all)</label>
 <h2>Text</h2>
 <label>Title</label><input type="text" id="tcText1" value="JUST MARRIED">
@@ -1163,7 +1163,7 @@ and nothing in me has been dark since.”</textarea>
 <div data-for="countdown">
 <h2>Photos</h2>
 <label>Photo 1 (in front, best as a PNG with no background)</label><input type="file" id="ubPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 2 (big, behind)</label><input type="file" id="ubPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video (big, behind the front photo)</label><input type="file" id="ubPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="ubGray" checked> Black &amp; white</label>
 <h2>Text</h2>
 <label>Big script word</label><input type="text" id="ubText1" value="Ten">
@@ -1181,7 +1181,7 @@ and nothing in me has been dark since.”</textarea>
 <label>Move words left / right <span class="val" id="ubXV"></span></label><input type="range" id="ubX" min="-400" max="400" value="0">
 <label>Move words up / down <span class="val" id="ubYV"></span></label><input type="range" id="ubY" min="-700" max="700" value="0">
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="ubBgOn" checked> White studio paper when the big photo is empty</label>
+<label class="chk"><input type="checkbox" id="ubBgOn" checked> White studio paper when there is no background photo</label>
 <label>Darken <span class="val" id="ubDimV"></span></label><input type="range" id="ubDim" min="0" max="70" value="0">
 <label>Soft edges of the front photo <span class="val" id="ubSoftV"></span></label><input type="range" id="ubSoft" min="0" max="100" value="50">
 <label>Fade the big photo % <span class="val" id="ubWashV"></span></label><input type="range" id="ubWash" min="0" max="90" value="22">
@@ -1314,9 +1314,9 @@ there would be so many more to leave together</textarea>
 </div>
 <div data-for="truly">
 <h2>Photos</h2>
-<label>Photo 1 (fills the screen, behind)</label><input type="file" id="uhPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 2 (left)</label><input type="file" id="uhPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 3 (right)</label><input type="file" id="uhPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="uhPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 1 (left)</label><input type="file" id="uhPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (right)</label><input type="file" id="uhPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="uhGray"> Black &amp; white photos (all)</label>
 <h2>Text</h2>
 <label>Words before the script</label><input type="text" id="uhText1" value="every road goes">
@@ -1337,16 +1337,16 @@ there would be so many more to leave together</textarea>
 <label>Edge colour</label><input type="color" id="uhEdgeColor" value="#ffffff">
 <label>Round corners <span class="val" id="uhRoundV"></span></label><input type="range" id="uhRound" min="0" max="60" value="0">
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="uhBgOn" checked> Misty sea when photo 1 is empty (your own background photo/video replaces it)</label>
+<label class="chk"><input type="checkbox" id="uhBgOn" checked> Misty sea when there is no background photo</label>
 <label>Darken <span class="val" id="uhDimV"></span></label><input type="range" id="uhDim" min="0" max="70" value="0">
 <label>Pale light behind the words <span class="val" id="uhTopV"></span></label><input type="range" id="uhTop" min="0" max="100" value="90">
 <label class="chk"><input type="checkbox" id="uhHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="tonight">
 <h2>Photos</h2>
-<label>Photo 1 (fills the screen, dark)</label><input type="file" id="uiPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 2 (top right)</label><input type="file" id="uiPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 3 (bottom right)</label><input type="file" id="uiPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video (darkened)</label><input type="file" id="uiPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 1 (top right)</label><input type="file" id="uiPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (bottom right)</label><input type="file" id="uiPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="uiGray"> Black &amp; white photos (all)</label>
 <h2>Text</h2>
 <label>Handwritten word</label><input type="text" id="uiText1" value="Tonight">
@@ -1364,7 +1364,7 @@ there would be so many more to leave together</textarea>
 <label>Edge colour</label><input type="color" id="uiEdgeColor" value="#ffffff">
 <label>Round corners <span class="val" id="uiRoundV"></span></label><input type="range" id="uiRound" min="0" max="60" value="0">
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="uiBgOn" checked> Dark park when photo 1 is empty (your own background photo/video replaces it)</label>
+<label class="chk"><input type="checkbox" id="uiBgOn" checked> Dark park when there is no background photo</label>
 <label>Darken <span class="val" id="uiDimV"></span></label><input type="range" id="uiDim" min="0" max="70" value="42">
 <label class="chk"><input type="checkbox" id="uiHandle"> Also show the @handle (its settings are below)</label>
 </div>
@@ -1430,9 +1430,9 @@ and a whole evening with nowhere else to be</textarea>
 </div>
 <div data-for="hands">
 <h2>Photos</h2>
-<label>Photo 1 (fills the screen, black and white)</label><input type="file" id="vcPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 2 (top)</label><input type="file" id="vcPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo 3 (under it)</label><input type="file" id="vcPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video (turned black and white)</label><input type="file" id="vcPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 1 (top)</label><input type="file" id="vcPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (under it)</label><input type="file" id="vcPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="vcGray"> Black &amp; white photos (all)</label>
 <label class="chk"><input type="checkbox" id="vcMix" checked> Some photos in black &amp; white, some in colour</label>
 <h2>Text</h2>
@@ -1452,7 +1452,7 @@ and a whole evening with nowhere else to be</textarea>
 <label>Edge colour</label><input type="color" id="vcEdgeColor" value="#ffffff">
 <label>Round corners <span class="val" id="vcRoundV"></span></label><input type="range" id="vcRound" min="0" max="60" value="0">
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="vcBgOn" checked> Black and white cliff when photo 1 is empty (your own background photo/video replaces it)</label>
+<label class="chk"><input type="checkbox" id="vcBgOn" checked> Black and white cliff when there is no background photo</label>
 <label>Darken <span class="val" id="vcDimV"></span></label><input type="range" id="vcDim" min="0" max="70" value="0">
 <label>Grey light behind the words <span class="val" id="vcTopV"></span></label><input type="range" id="vcTop" min="0" max="100" value="85">
 <label>Film grain <span class="val" id="vcGrainV"></span></label><input type="range" id="vcGrain" min="0" max="100" value="45">
@@ -1656,7 +1656,7 @@ for the wind to bring us home.</textarea>
 </div>
 <div data-for="keepsake">
 <h2>Photos</h2>
-<label>Full-screen photo or video behind</label><input type="file" id="xaPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="xaPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo 1 (left)</label><input type="file" id="xaPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo 2 (middle)</label><input type="file" id="xaPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo 3 (right)</label><input type="file" id="xaPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
@@ -1677,7 +1677,7 @@ for the wind to bring us home.</textarea>
 <label>Move words left / right <span class="val" id="xaXV"></span></label><input type="range" id="xaX" min="-400" max="400" value="0">
 <label>Move words up / down <span class="val" id="xaYV"></span></label><input type="range" id="xaY" min="-700" max="700" value="0">
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="xaBgOn" checked> Dark sea at night when the photo is empty</label>
+<label class="chk"><input type="checkbox" id="xaBgOn" checked> Dark sea at night when there is no background photo</label>
 <label>Darken <span class="val" id="xaDimV"></span></label><input type="range" id="xaDim" min="0" max="70" value="15">
 <label>Card shadow <span class="val" id="xaShadowV"></span></label><input type="range" id="xaShadow" min="0" max="100" value="45">
 <label>Film grain <span class="val" id="xaGrainV"></span></label><input type="range" id="xaGrain" min="0" max="100" value="35">
@@ -1712,7 +1712,7 @@ home to you</textarea>
 </div>
 <div data-for="upside">
 <h2>Photos</h2>
-<label>Photo or video below (fills the screen)</label><input type="file" id="xcPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video (the lower picture)</label><input type="file" id="xcPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo or video at the top (turned upside down)</label><input type="file" id="xcPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="xcGray"> Black &amp; white</label>
 <h2>Text</h2>
@@ -1738,7 +1738,7 @@ home to you</textarea>
 </div>
 <div data-for="snapshot">
 <h2>Photos</h2>
-<label>Full-screen photo or video behind</label><input type="file" id="xdPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="xdPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo or video on the polaroid</label><input type="file" id="xdPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="xdGray"> Black &amp; white</label>
 <h2>Text</h2>
@@ -1755,7 +1755,7 @@ home to you</textarea>
 <label>Move words left / right <span class="val" id="xdXV"></span></label><input type="range" id="xdX" min="-400" max="400" value="0">
 <label>Move words up / down <span class="val" id="xdYV"></span></label><input type="range" id="xdY" min="-700" max="700" value="0">
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="xdBgOn" checked> Misty beach when the photo is empty</label>
+<label class="chk"><input type="checkbox" id="xdBgOn" checked> Misty beach when there is no background photo</label>
 <label>Darken <span class="val" id="xdDimV"></span></label><input type="range" id="xdDim" min="0" max="70" value="0">
 <label>Pale light over the photo behind <span class="val" id="xdWashV"></span></label><input type="range" id="xdWash" min="0" max="100" value="58">
 <label>Tilt of the polaroid <span class="val" id="xdTiltV"></span></label><input type="range" id="xdTilt" min="-13" max="13" value="13">
@@ -1968,7 +1968,7 @@ piece of it was waiting for the two of us</textarea>
 </div>
 <div data-for="endless">
 <h2>Photos</h2>
-<label>Photo or video (fills the screen)</label><input type="file" id="zaPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="zaPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo or video at the top (a PNG with no background looks best)</label><input type="file" id="zaPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="zaGray"> Black &amp; white</label>
 <h2>Text</h2>
@@ -1985,14 +1985,14 @@ ALL THE YEARS AHEAD</textarea>
 <label>Move words left / right <span class="val" id="zaXV"></span></label><input type="range" id="zaX" min="-400" max="400" value="0">
 <label>Move words up / down <span class="val" id="zaYV"></span></label><input type="range" id="zaY" min="-700" max="700" value="0">
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="zaBgOn" checked> Lake at dusk when the photo is empty</label>
+<label class="chk"><input type="checkbox" id="zaBgOn" checked> Lake at dusk when there is no background photo</label>
 <label>Darken <span class="val" id="zaDimV"></span></label><input type="range" id="zaDim" min="0" max="70" value="8">
 <label>Strength of the upper photo <span class="val" id="zaGhostV"></span></label><input type="range" id="zaGhost" min="0" max="100" value="62">
 <label class="chk"><input type="checkbox" id="zaHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="twoweeks">
 <h2>Photos</h2>
-<label>Photo or video (fills the screen)</label><input type="file" id="zbPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="zbPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo or video at the top (a dark silhouette on a bright sky looks best)</label><input type="file" id="zbPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="zbGray"> Black &amp; white</label>
 <h2>Text</h2>
@@ -2011,7 +2011,7 @@ ALL THE YEARS AHEAD</textarea>
 <label>Move words left / right <span class="val" id="zbXV"></span></label><input type="range" id="zbX" min="-400" max="400" value="0">
 <label>Move words up / down <span class="val" id="zbYV"></span></label><input type="range" id="zbY" min="-700" max="700" value="0">
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="zbBgOn" checked> Pine forest when the photo is empty</label>
+<label class="chk"><input type="checkbox" id="zbBgOn" checked> Pine forest when there is no background photo</label>
 <label>Darken <span class="val" id="zbDimV"></span></label><input type="range" id="zbDim" min="0" max="70" value="14">
 <label>Strength of the upper photo <span class="val" id="zbGhostV"></span></label><input type="range" id="zbGhost" min="0" max="100" value="62">
 <label class="chk"><input type="checkbox" id="zbHandle"> Also show the @handle (its settings are below)</label>
@@ -2045,7 +2045,7 @@ about this one.</textarea>
 </div>
 <div data-for="ourpost">
 <h2>Photos</h2>
-<label>Photo or video (fills the screen)</label><input type="file" id="zdPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="zdPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Small round profile picture or logo</label><input type="file" id="zdPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="zdGray"> Black &amp; white</label>
 <h2>Text</h2>
@@ -2067,7 +2067,7 @@ about this one.</textarea>
 <h2>Details</h2>
 <label class="chk"><input type="checkbox" id="zdHeart"> Red heart</label>
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="zdBgOn" checked> Green garden when the photo is empty</label>
+<label class="chk"><input type="checkbox" id="zdBgOn" checked> Green garden when there is no background photo</label>
 <label>Darken <span class="val" id="zdDimV"></span></label><input type="range" id="zdDim" min="0" max="70" value="0">
 <label>Shadow under the top bar <span class="val" id="zdShadowV"></span></label><input type="range" id="zdShadow" min="0" max="100" value="42">
 <label class="chk"><input type="checkbox" id="zdHandle"> Also show the @handle (its settings are below)</label>
@@ -2104,7 +2104,7 @@ about this one.</textarea>
 </div>
 <div data-for="ourtrack">
 <h2>Photos</h2>
-<label>Photo or video behind (fills the screen)</label><input type="file" id="zfPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="zfPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo or video in the frame</label><input type="file" id="zfPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="zfGray"> Black &amp; white</label>
 <h2>Text</h2>
@@ -2124,7 +2124,7 @@ about this one.</textarea>
 <label>Move words left / right <span class="val" id="zfXV"></span></label><input type="range" id="zfX" min="-400" max="400" value="0">
 <label>Move words up / down <span class="val" id="zfYV"></span></label><input type="range" id="zfY" min="-700" max="700" value="0">
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="zfBgOn" checked> Pale beach when the photo is empty</label>
+<label class="chk"><input type="checkbox" id="zfBgOn" checked> Pale beach when there is no background photo</label>
 <label>Darken <span class="val" id="zfDimV"></span></label><input type="range" id="zfDim" min="0" max="70" value="0">
 <label>Pale colour over the photo behind <span class="val" id="zfWashV"></span></label><input type="range" id="zfWash" min="0" max="100" value="48">
 <label class="chk"><input type="checkbox" id="zfMove" checked> Song bar and times move with the video</label>
@@ -2135,7 +2135,7 @@ about this one.</textarea>
 </div>
 <div data-for="playlist">
 <h2>Photos</h2>
-<label>Photo or video (fills the screen)</label><input type="file" id="zgPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="zgPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo or video on the card</label><input type="file" id="zgPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="zgGray"> Black &amp; white</label>
 <h2>Text</h2>
@@ -2152,7 +2152,7 @@ about this one.</textarea>
 <label>Move words left / right <span class="val" id="zgXV"></span></label><input type="range" id="zgX" min="-400" max="400" value="0">
 <label>Move words up / down <span class="val" id="zgYV"></span></label><input type="range" id="zgY" min="-700" max="700" value="0">
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="zgBgOn" checked> Wooden cabin when the photo is empty</label>
+<label class="chk"><input type="checkbox" id="zgBgOn" checked> Wooden cabin when there is no background photo</label>
 <label>Darken <span class="val" id="zgDimV"></span></label><input type="range" id="zgDim" min="0" max="70" value="0">
 <label>How solid the card is <span class="val" id="zgGlassV"></span></label><input type="range" id="zgGlass" min="20" max="100" value="74">
 <label class="chk"><input type="checkbox" id="zgMove" checked> Song bar moves with the video</label>
@@ -2216,7 +2216,7 @@ about this one.</textarea>
 </div>
 <div data-for="alwaysyours">
 <h2>Photos</h2>
-<label>Photo or video behind (fills the screen)</label><input type="file" id="zjPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="zjPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo or video in front</label><input type="file" id="zjPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="zjGray"> Black &amp; white</label>
 <h2>Text</h2>
@@ -2233,7 +2233,7 @@ about this one.</textarea>
 <label>Move words left / right <span class="val" id="zjXV"></span></label><input type="range" id="zjX" min="-400" max="400" value="0">
 <label>Move words up / down <span class="val" id="zjYV"></span></label><input type="range" id="zjY" min="-700" max="700" value="0">
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="zjBgOn" checked> Daisies and sky when the photo is empty</label>
+<label class="chk"><input type="checkbox" id="zjBgOn" checked> Daisies and sky when there is no background photo</label>
 <label>Darken <span class="val" id="zjDimV"></span></label><input type="range" id="zjDim" min="0" max="70" value="0">
 <label>Line around the photo <span class="val" id="zjLineV"></span></label><input type="range" id="zjLine" min="0" max="10" value="3">
 <label>Round corners of the photo <span class="val" id="zjRoundV"></span></label><input type="range" id="zjRound" min="0" max="80" value="0">
@@ -2266,7 +2266,7 @@ about this one.</textarea>
 </div>
 <div data-for="firstdance">
 <h2>Photos</h2>
-<label>Photo or video behind (fills the screen)</label><input type="file" id="zlPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="zlPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo or video in front</label><input type="file" id="zlPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="zlGray" checked> Black &amp; white</label>
 <h2>Text</h2>
@@ -2287,7 +2287,7 @@ about this one.</textarea>
 <h2>Details</h2>
 <label class="chk"><input type="checkbox" id="zlMove" checked> Song bar and times move with the video</label>
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="zlBgOn" checked> Pale ballroom when the photo is empty</label>
+<label class="chk"><input type="checkbox" id="zlBgOn" checked> Pale ballroom when there is no background photo</label>
 <label>Darken <span class="val" id="zlDimV"></span></label><input type="range" id="zlDim" min="0" max="70" value="0">
 <label>Pale colour over the photo behind <span class="val" id="zlWashV"></span></label><input type="range" id="zlWash" min="0" max="100" value="72">
 <label>Played part of the song when still % <span class="val" id="zlPlayedV"></span></label><input type="range" id="zlPlayed" min="0" max="100" value="21">
@@ -2298,7 +2298,7 @@ about this one.</textarea>
 </div>
 <div data-for="tornsong">
 <h2>Photos</h2>
-<label>Photo or video (fills the screen)</label><input type="file" id="zmPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="zmPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Photo or video on the card</label><input type="file" id="zmPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="zmGray"> Black &amp; white</label>
 <h2>Text</h2>
@@ -2321,7 +2321,7 @@ about this one.</textarea>
 <h2>Details</h2>
 <label class="chk"><input type="checkbox" id="zmMove" checked> Song bar and times move with the video</label>
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="zmBgOn" checked> Golden meadow when the photo is empty</label>
+<label class="chk"><input type="checkbox" id="zmBgOn" checked> Golden meadow when there is no background photo</label>
 <label>Darken <span class="val" id="zmDimV"></span></label><input type="range" id="zmDim" min="0" max="70" value="0">
 <label>Pale light behind dark handwriting <span class="val" id="zmHaloV"></span></label><input type="range" id="zmHalo" min="0" max="100" value="70">
 <label>How solid the card is <span class="val" id="zmGlassV"></span></label><input type="range" id="zmGlass" min="20" max="100" value="97">
@@ -2678,8 +2678,8 @@ Aiman &amp; Farah</textarea>
 </div>
 <div data-for="shoreline">
 <h2>Photos</h2>
-<label>Photo or video behind (fills the screen)</label><input type="file" id="zxPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
-<label>Photo or video on the print (empty: the same as behind)</label><input type="file" id="zxPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Background photo or video</label><input type="file" id="zxPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo or video on the print (empty: the same as the background)</label><input type="file" id="zxPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="zxGray" checked> Black &amp; white</label>
 <h2>Text</h2>
 <label>Handwritten line</label><input type="text" id="zxText1" value="You are the calm I was looking for">
@@ -2694,7 +2694,7 @@ Aiman &amp; Farah</textarea>
 <h2>Details</h2>
 <label class="chk"><input type="checkbox" id="zxProps" checked> Strip of tape</label>
 <h2>Background</h2>
-<label class="chk"><input type="checkbox" id="zxBgOn" checked> Empty beach when the photo is empty</label>
+<label class="chk"><input type="checkbox" id="zxBgOn" checked> Empty beach when there is no background photo</label>
 <label>Darken <span class="val" id="zxDimV"></span></label><input type="range" id="zxDim" min="0" max="70" value="0">
 <label>Shadow under the print <span class="val" id="zxShadowV"></span></label><input type="range" id="zxShadow" min="0" max="100" value="35">
 <label>Film grain <span class="val" id="zxGrainV"></span></label><input type="range" id="zxGrain" min="0" max="100" value="45">
@@ -3543,7 +3543,7 @@ Google fonts need internet.</div>
 </div>
 <div id="saveModal"><img id="saveImg" alt="Frame PNG"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=111"></script>
-<script src="editor.js?v=111"></script>
+<script src="frames.js?v=112"></script>
+<script src="editor.js?v=112"></script>
 </body>
 </html>

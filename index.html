@@ -27,7 +27,7 @@ h1 { font-family: var(--display); font-weight: 400; font-size: clamp(54px, 9vw, 
 h1 span { display: block; margin-top: 14px; font: 600 clamp(15px, 2.2vw, 19px)/1.3 var(--ui); color: var(--accent); }
 .lead { color: var(--muted); margin: 12px auto 0; max-width: 44ch; text-wrap: balance; }
 nav { position: sticky; top: 0; z-index: 5; padding: 12px 0; background: var(--bg); }
-.switch { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; max-width: 520px; margin: 0 auto; padding: 4px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
+.switch { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; max-width: 700px; margin: 0 auto; padding: 4px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
 .switch a { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 8px 12px; border-radius: 12px; color: var(--muted); text-decoration: none; line-height: 1.25; transition: background .2s, color .2s; }
 .switch svg { flex: none; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round; }
 .switch b { display: block; font-weight: 600; font-size: 15px; }
@@ -38,18 +38,26 @@ nav { position: sticky; top: 0; z-index: 5; padding: 12px 0; background: var(--b
 h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(150px, 44%), 1fr)); gap: 24px 14px; }
 @media (min-width: 700px) { .grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 34px 22px; } }
+.item { position: relative; min-width: 0; }
 .card { display: block; text-decoration: none; color: inherit; border-radius: 16px; }
+.new { position: absolute; left: 10px; top: 10px; z-index: 1; padding: 5px 10px; border-radius: 999px; background: var(--accent); color: var(--ink); font-weight: 700; font-size: 12px; line-height: 1.2; }
+.fav { position: absolute; right: 4px; top: 4px; z-index: 2; width: 44px; height: 44px; padding: 5px; border: 0; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform .25s ease; }
+.fav svg { display: block; width: 34px; height: 34px; padding: 8px; border-radius: 50%; background: rgba(20, 23, 21, .62); fill: none; stroke: #fff; stroke-width: 2; stroke-linejoin: round; }
+.fav[aria-pressed=true] svg { fill: #f0808a; stroke: #f0808a; }
+.count { display: inline-block; margin: 18px 0 0; padding: 6px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--muted); font-size: 14px; }
+.count b { color: var(--accent); font-weight: 600; }
+.none { text-align: center; padding: 34px 0; }
 .thumb { position: relative; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: var(--card) center / cover no-repeat; transition: transform .25s ease; }
 .thumb canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .meta { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; padding: 10px 2px 0; }
 .meta h3 { font-size: 15px; font-weight: 600; margin: 0; line-height: 1.3; }
 .meta span { flex: none; color: var(--muted); font-size: 13px; }
-.card:focus-visible, .switch a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-@media (hover: hover) { .card:hover .thumb { transform: translateY(-5px); } .card:hover h3 { color: var(--accent); } }
+.card:focus-visible, .fav:focus-visible, .switch a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+@media (hover: hover) { .item:hover .thumb, .item:hover .fav { transform: translateY(-5px); } .card:hover h3 { color: var(--accent); } }
 footer { margin-top: 56px; color: var(--muted); font-size: 13px; text-align: center; }
 .copy { margin: 18px 0 0; text-wrap: balance; } .copy b { color: var(--fg); font-weight: 600; white-space: nowrap; }
-@media (max-width: 420px) { .switch a { flex-direction: column; gap: 4px; padding: 10px 6px; text-align: center; } .meta { flex-direction: column; gap: 0; } }
-@media (prefers-reduced-motion: reduce) { .thumb, .switch a { transition: none; } }
+@media (max-width: 420px) { .switch a { flex-direction: column; justify-content: flex-start; gap: 4px; padding: 10px 4px; text-align: center; } .switch b { font-size: 13px; } .meta { flex-direction: column; gap: 0; } }
+@media (prefers-reduced-motion: reduce) { .thumb, .fav, .switch a { transition: none; } }
 </style>
 </head>
 <body>
@@ -57,10 +65,12 @@ footer { margin-top: 56px; color: var(--muted); font-size: 13px; text-align: cen
 <header>
 <h1>Wedding Frame <span>Template by malfpv_</span></h1>
 <p class="lead">Pick a template, add your photos or videos, then save it as a video.</p>
+<p class="count" id="count"></p>
 </header>
 <nav aria-label="Template type"><div class="switch">
-<a href="#story"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="11" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="8" rx="1.5"/><rect x="3" y="17" width="8" height="4" rx="1.5"/></svg><span><b>Story templates</b><small>Video &amp; photo boxes</small></span></a>
-<a href="#short"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 9v6l4.5-3z"/></svg><span><b>Short video templates</b><small>One full-screen video</small></span></a>
+<a href="#story"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="11" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="8" rx="1.5"/><rect x="3" y="17" width="8" height="4" rx="1.5"/></svg><span><b>Story templates</b><small data-n="story">Video &amp; photo boxes</small></span></a>
+<a href="#short"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 9v6l4.5-3z"/></svg><span><b>Short video templates</b><small data-n="short">One full-screen video</small></span></a>
+<a href="#fav"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.3 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/></svg><span><b>Favourites</b><small data-n="fav"></small></span></a>
 </div></nav>
 <section data-kind="story" aria-labelledby="hStory">
 <h2 id="hStory">Story templates, video &amp; photo</h2>
@@ -72,9 +82,15 @@ footer { margin-top: 56px; color: var(--muted); font-size: 13px; text-align: cen
 <p class="about">Your video fills the screen with the title over it. Made for Reels and TikTok.</p>
 <div class="grid"></div>
 </section>
+<section data-kind="fav" aria-labelledby="hFav" hidden>
+<h2 id="hFav">Favourites</h2>
+<p class="about">The templates you saved with the heart, on this phone or computer.</p>
+<div class="grid"></div>
+<p class="about none" id="noFav" hidden>No favourites yet. Tap the heart on a template to keep it here.</p>
+</section>
 <footer>Pictures here are samples. Yours go in their place.<br>Saves as MP4 video (1080 × 1920) or PNG.<p class="copy">© 2026 <b>malvisualstudio_</b> &amp; <b>malfpv_</b>. All rights reserved.</p></footer>
 </main>
-<script src="frames.js?v=111"></script>
-<script src="home.js?v=111"></script>
+<script src="frames.js?v=112"></script>
+<script src="home.js?v=112"></script>
 </body>
 </html>

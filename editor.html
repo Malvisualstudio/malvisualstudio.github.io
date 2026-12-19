@@ -10,10 +10,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Abhaya+Libre:wght@400;700&family=Archivo+Black&family=Belleza&family=Josefin+Sans:wght@300&family=Urbanist:wght@200;400;700&family=Viaoda+Libre&family=Elsie+Swash+Caps&family=Style+Script&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,900;1,800&family=Kotta+One&family=Marck+Script&family=Send+Flowers&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Pirata+One&family=Waterfall&family=Babylonica&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Abril+Fatface&family=Arimo:wght@400;500;700&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400;1,500&family=Gilda+Display&family=La+Belle+Aurore&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Oranienbaum&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,700&family=Sorts+Mill+Goudy:ital@0;1&family=Source+Sans+3:wght@400;500;600&family=Urbanist:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@300;400;500;600;700&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;0,700;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="ui.css?v=119">
+<link rel="stylesheet" href="ui.css?v=120">
 </head>
 <body>
 <header id="topbar">
@@ -31,6 +32,7 @@
 <input type="range" id="vidDur" min="3" max="60" step="1" value="10">
 <div class="hint" id="vidDurHint" style="margin-top:2px">Every export (video, song, animation) is exactly this long. Longer clips and songs are cut; shorter clips loop.</div>
 <label class="chk"><input type="checkbox" id="finish" checked> Smooth finish (real textures, soft shadows, soft glow behind light text)</label>
+<label>Film grain strength (0 = off) <span class="val" id="filmGrainV"></span></label><input type="range" id="filmGrain" min="0" max="100" value="0">
 <div data-for="momen cascade">
 <h2>Layout</h2>
 <label class="chk"><input type="checkbox" id="editLayout"> ✋ Move &amp; resize (drag in the preview)</label>
@@ -703,7 +705,7 @@ begins with us</textarea>
 <h2>Photo</h2>
 <label>Photo / video</label><input type="file" id="lwPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label class="chk"><input type="checkbox" id="lwGray" checked> Black &amp; white</label>
-<label>Film grain (0 = off) <span class="val" id="lwGrainV"></span></label><input type="range" id="lwGrain" min="0" max="100" value="30">
+<label>Grain of this design (0 = off) <span class="val" id="lwGrainV"></span></label><input type="range" id="lwGrain" min="0" max="100" value="30">
 <label>Photo size <span class="val" id="lwPhotoWV"></span></label><input type="range" id="lwPhotoW" min="300" max="1000" value="607">
 <label>Photo shape</label><select id="lwShape"><option>2:3</option><option>9:16</option><option>4:5</option><option>1:1</option></select>
 <label>Round corners <span class="val" id="lwRoundV"></span></label><input type="range" id="lwRound" min="0" max="120" value="0">
@@ -807,7 +809,7 @@ and for every night still waiting for us.</textarea>
 <label>Darken <span class="val" id="scDimV"></span></label><input type="range" id="scDim" min="0" max="70" value="0">
 <label>Dark shade behind the words <span class="val" id="scTopV"></span></label><input type="range" id="scTop" min="0" max="100" value="45">
 <label>Dark shade at the bottom <span class="val" id="scLowV"></span></label><input type="range" id="scLow" min="0" max="100" value="35">
-<label>Film grain <span class="val" id="scGrainV"></span></label><input type="range" id="scGrain" min="0" max="100" value="30">
+<label>Grain of this design <span class="val" id="scGrainV"></span></label><input type="range" id="scGrain" min="0" max="100" value="30">
 <label class="chk"><input type="checkbox" id="scHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="found">
@@ -1260,7 +1262,7 @@ and nothing in me has been dark since.”</textarea>
 <label class="chk"><input type="checkbox" id="ueBgOn" checked> Green garden path when the photo is empty</label>
 <label>Darken <span class="val" id="ueDimV"></span></label><input type="range" id="ueDim" min="0" max="70" value="20">
 <label>Warm colour over the photo <span class="val" id="ueTintV"></span></label><input type="range" id="ueTint" min="0" max="60" value="12">
-<label>Film grain <span class="val" id="ueGrainV"></span></label><input type="range" id="ueGrain" min="0" max="100" value="35">
+<label>Grain of this design <span class="val" id="ueGrainV"></span></label><input type="range" id="ueGrain" min="0" max="100" value="35">
 <label class="chk"><input type="checkbox" id="ueHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="olive">
@@ -1457,7 +1459,7 @@ and a whole evening with nowhere else to be</textarea>
 <label class="chk"><input type="checkbox" id="vcBgOn" checked> Black and white cliff when there is no background photo</label>
 <label>Darken <span class="val" id="vcDimV"></span></label><input type="range" id="vcDim" min="0" max="70" value="0">
 <label>Grey light behind the words <span class="val" id="vcTopV"></span></label><input type="range" id="vcTop" min="0" max="100" value="85">
-<label>Film grain <span class="val" id="vcGrainV"></span></label><input type="range" id="vcGrain" min="0" max="100" value="45">
+<label>Grain of this design <span class="val" id="vcGrainV"></span></label><input type="range" id="vcGrain" min="0" max="100" value="45">
 <label class="chk"><input type="checkbox" id="vcHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="tidal">
@@ -1536,7 +1538,7 @@ shoes forgotten, laughing louder than the water.”</textarea>
 <label class="chk"><input type="checkbox" id="vfBgOn" checked> Misty forest pond when the photo is empty</label>
 <label>Darken <span class="val" id="vfDimV"></span></label><input type="range" id="vfDim" min="0" max="70" value="8">
 <label>Dark shade behind the words <span class="val" id="vfTopV"></span></label><input type="range" id="vfTop" min="0" max="100" value="35">
-<label>Film grain <span class="val" id="vfGrainV"></span></label><input type="range" id="vfGrain" min="0" max="100" value="20">
+<label>Grain of this design <span class="val" id="vfGrainV"></span></label><input type="range" id="vfGrain" min="0" max="100" value="20">
 <label class="chk"><input type="checkbox" id="vfHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="gentleheart">
@@ -1682,7 +1684,7 @@ for the wind to bring us home.</textarea>
 <label class="chk"><input type="checkbox" id="xaBgOn" checked> Dark sea at night when there is no background photo</label>
 <label>Darken <span class="val" id="xaDimV"></span></label><input type="range" id="xaDim" min="0" max="70" value="15">
 <label>Card shadow <span class="val" id="xaShadowV"></span></label><input type="range" id="xaShadow" min="0" max="100" value="45">
-<label>Film grain <span class="val" id="xaGrainV"></span></label><input type="range" id="xaGrain" min="0" max="100" value="35">
+<label>Grain of this design <span class="val" id="xaGrainV"></span></label><input type="range" id="xaGrain" min="0" max="100" value="35">
 <label class="chk"><input type="checkbox" id="xaHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="betterdays">
@@ -1815,7 +1817,7 @@ THIS IS WHERE WE START.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yaBgOn" checked> Old wooden door when the photo is empty</label>
 <label>Darken <span class="val" id="yaDimV"></span></label><input type="range" id="yaDim" min="0" max="70" value="18">
-<label>Film grain <span class="val" id="yaGrainV"></span></label><input type="range" id="yaGrain" min="0" max="100" value="20">
+<label>Grain of this design <span class="val" id="yaGrainV"></span></label><input type="range" id="yaGrain" min="0" max="100" value="20">
 <label class="chk"><input type="checkbox" id="yaHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="blush">
@@ -2213,7 +2215,7 @@ about this one.</textarea>
 <label class="chk"><input type="checkbox" id="ziBgOn" checked> Still beach when the photo is empty</label>
 <label>Darken <span class="val" id="ziDimV"></span></label><input type="range" id="ziDim" min="0" max="70" value="0">
 <label>Pale sky behind the words <span class="val" id="ziTopV"></span></label><input type="range" id="ziTop" min="0" max="100" value="78">
-<label>Film grain <span class="val" id="ziGrainV"></span></label><input type="range" id="ziGrain" min="0" max="100" value="30">
+<label>Grain of this design <span class="val" id="ziGrainV"></span></label><input type="range" id="ziGrain" min="0" max="100" value="30">
 <label class="chk"><input type="checkbox" id="ziHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="alwaysyours">
@@ -2295,7 +2297,7 @@ about this one.</textarea>
 <label>Played part of the song when still % <span class="val" id="zlPlayedV"></span></label><input type="range" id="zlPlayed" min="0" max="100" value="21">
 <label>Round corners of the photo <span class="val" id="zlRoundV"></span></label><input type="range" id="zlRound" min="0" max="80" value="66">
 <label>Shadow around the photo <span class="val" id="zlShadowV"></span></label><input type="range" id="zlShadow" min="0" max="100" value="45">
-<label>Film grain <span class="val" id="zlGrainV"></span></label><input type="range" id="zlGrain" min="0" max="100" value="30">
+<label>Grain of this design <span class="val" id="zlGrainV"></span></label><input type="range" id="zlGrain" min="0" max="100" value="30">
 <label class="chk"><input type="checkbox" id="zlHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="tornsong">
@@ -2699,7 +2701,7 @@ Aiman &amp; Farah</textarea>
 <label class="chk"><input type="checkbox" id="zxBgOn" checked> Empty beach when there is no background photo</label>
 <label>Darken <span class="val" id="zxDimV"></span></label><input type="range" id="zxDim" min="0" max="70" value="0">
 <label>Shadow under the print <span class="val" id="zxShadowV"></span></label><input type="range" id="zxShadow" min="0" max="100" value="35">
-<label>Film grain <span class="val" id="zxGrainV"></span></label><input type="range" id="zxGrain" min="0" max="100" value="45">
+<label>Grain of this design <span class="val" id="zxGrainV"></span></label><input type="range" id="zxGrain" min="0" max="100" value="45">
 <label class="chk"><input type="checkbox" id="zxHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="lotus">
@@ -2725,7 +2727,7 @@ Aiman &amp; Farah</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="zyBgOn" checked> White lotus on paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zyDimV"></span></label><input type="range" id="zyDim" min="0" max="70" value="0">
-<label>Film grain <span class="val" id="zyGrainV"></span></label><input type="range" id="zyGrain" min="0" max="100" value="30">
+<label>Grain of this design <span class="val" id="zyGrainV"></span></label><input type="range" id="zyGrain" min="0" max="100" value="30">
 <label class="chk"><input type="checkbox" id="zyHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="postagegreen">
@@ -2806,7 +2808,7 @@ Farah</textarea>
 <label>Darken <span class="val" id="yhDimV"></span></label><input type="range" id="yhDim" min="0" max="70" value="0">
 <label>Warm old-photo tint <span class="val" id="yhTintV"></span></label><input type="range" id="yhTint" min="0" max="60" value="12">
 <label>Shadow under the print <span class="val" id="yhShadowV"></span></label><input type="range" id="yhShadow" min="0" max="100" value="35">
-<label>Film grain <span class="val" id="yhGrainV"></span></label><input type="range" id="yhGrain" min="0" max="100" value="25">
+<label>Grain of this design <span class="val" id="yhGrainV"></span></label><input type="range" id="yhGrain" min="0" max="100" value="25">
 <label class="chk"><input type="checkbox" id="yhHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="reactions">
@@ -3558,6 +3560,443 @@ thing I ever did.”</textarea>
 <label class="chk"><input type="checkbox" id="qdBgOn" checked> Pale sea when there is no background photo</label>
 <label>Darken <span class="val" id="qdDimV"></span></label><input type="range" id="qdDim" min="0" max="70" value="0">
 <label class="chk"><input type="checkbox" id="qdHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="favplace">
+<h2>Photos</h2>
+<label>Photo (wide)</label><input type="file" id="qePhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qeGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Words on top</label><textarea id="qeText1" rows="3">THE
+KINDEST
+PLACE</textarea>
+<label>Words below</label><input type="text" id="qeText2" value="IS YOU">
+<label>Font</label><select id="qeFont"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option selected>Outfit</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qeTitleV"></span></label><input type="range" id="qeTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qeSmallV"></span></label><input type="range" id="qeSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qeColor" value="#2f2a27">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qeSizeV"></span></label><input type="range" id="qeSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qeXV"></span></label><input type="range" id="qeX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qeYV"></span></label><input type="range" id="qeY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="qeEdgeV"></span></label><input type="range" id="qeEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="qeEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="qeRoundV"></span></label><input type="range" id="qeRound" min="0" max="60" value="0">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="qeMix" checked> Photo in black &amp; white</label>
+<label class="chk"><input type="checkbox" id="qeTint" checked> Warm tone on the black &amp; white photo</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qeBgOn" checked> Pale paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="qeDimV"></span></label><input type="range" id="qeDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qeHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="quietnames">
+<h2>Photos</h2>
+<label>Photo</label><input type="file" id="qfPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qfGray" checked> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Names</label><input type="text" id="qfText1" value="AIMAN / FARAH.">
+<label>Line under the photo</label><input type="text" id="qfText2" value="Between slow mornings and loud kitchens, between here and there, I kept finding you.">
+<label>Names font</label><select id="qfFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option selected>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option></select>
+<label>Line font</label><select id="qfFont2"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option selected>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option>Outfit</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qfTitleV"></span></label><input type="range" id="qfTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qfSmallV"></span></label><input type="range" id="qfSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qfColor" value="#f4f3f0">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qfSizeV"></span></label><input type="range" id="qfSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qfXV"></span></label><input type="range" id="qfX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qfYV"></span></label><input type="range" id="qfY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="qfEdgeV"></span></label><input type="range" id="qfEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="qfEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="qfRoundV"></span></label><input type="range" id="qfRound" min="0" max="60" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qfBgOn" checked> Charcoal (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="qfDimV"></span></label><input type="range" id="qfDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qfHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="bluedusk">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="qgPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 1 (top)</label><input type="file" id="qgPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (middle)</label><input type="file" id="qgPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (bottom)</label><input type="file" id="qgPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qgGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Word on top</label><input type="text" id="qgText1" value="ENGAGEMENTS">
+<label>First name</label><input type="text" id="qgText2" value="ADAM">
+<label>Small word between</label><input type="text" id="qgText3" value="AND">
+<label>Second name</label><input type="text" id="qgText4" value="HANA">
+<label>Small line</label><input type="text" id="qgText5" value="YOURSTUDIO.COM">
+<label>Names font</label><select id="qgFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Abril Fatface</option><option>Oranienbaum</option><option selected>Aboreto</option></select>
+<label>Small words font</label><select id="qgFont2"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option selected>Outfit</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qgTitleV"></span></label><input type="range" id="qgTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qgSmallV"></span></label><input type="range" id="qgSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qgColor" value="#ffffff">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qgSizeV"></span></label><input type="range" id="qgSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qgXV"></span></label><input type="range" id="qgX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qgYV"></span></label><input type="range" id="qgY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="qgEdgeV"></span></label><input type="range" id="qgEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="qgEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="qgRoundV"></span></label><input type="range" id="qgRound" min="0" max="60" value="0">
+<label>Darker sky behind the words <span class="val" id="qgTopV"></span></label><input type="range" id="qgTop" min="0" max="90" value="12">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qgBgOn" checked> Blue evening sky when there is no background photo</label>
+<label>Darken <span class="val" id="qgDimV"></span></label><input type="range" id="qgDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qgHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="twoprofiles">
+<h2>Photos</h2>
+<label>Photo inside the two people</label><input type="file" id="qhPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qhGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Line on top (*words between stars* are bold)</label><input type="text" id="qhText1" value="A STORY BY *AIMAN FARAH*">
+<label>Review under the stars</label><textarea id="qhText2" rows="3">“THE KINDEST LOVE
+STORY OF
+THE YEAR”</textarea>
+<label>Title, first word</label><input type="text" id="qhText3" value="Waltz">
+<label>Title, small word</label><input type="text" id="qhText4" value="me">
+<label>Title, last word</label><input type="text" id="qhText5" value="Home">
+<label>Small quote on the photo</label><textarea id="qhText6" rows="3">“Two quiet hearts,
+one long road”</textarea>
+<label>Title font</label><select id="qhFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option selected>Libre Caslon Text</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option></select>
+<label>Small words font</label><select id="qhFont2"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option selected>Outfit</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qhTitleV"></span></label><input type="range" id="qhTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qhSmallV"></span></label><input type="range" id="qhSmall" min="60" max="200" value="100">
+<label>Title colour</label><input type="color" id="qhColor" value="#ffffff">
+<label>Words on paper colour</label><input type="color" id="qhInk" value="#26262a">
+<label>Stars colour</label><input type="color" id="qhAccent" value="#f2ae2b">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qhSizeV"></span></label><input type="range" id="qhSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qhXV"></span></label><input type="range" id="qhX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qhYV"></span></label><input type="range" id="qhY" min="-700" max="700" value="0">
+<label>Shade behind the title <span class="val" id="qhFootV"></span></label><input type="range" id="qhFoot" min="0" max="90" value="38">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="qhProps" checked> Five stars</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qhBgOn" checked> Cream paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="qhDimV"></span></label><input type="range" id="qhDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qhHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="sidestill">
+<h2>Photos</h2>
+<label>Photo (full screen)</label><input type="file" id="qiPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qiGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Handwritten word</label><input type="text" id="qiText1" value="Forever">
+<label>Right, top (two lines)</label><textarea id="qiText2" rows="3">Photographed by
+AIMAN STUDIO</textarea>
+<label>Small title</label><input type="text" id="qiText3" value="TWO PEOPLE   (I)">
+<label>Short line (slanted)</label><textarea id="qiText4" rows="3">A long afternoon
+in the tall grass</textarea>
+<label>Story</label><textarea id="qiText5" rows="3">We walked out past the last house, where the road turns into a path and the path turns into nothing at all. You held the flowers, I held your shoes, and the wind did most of the talking. Nobody told us when to stop, so we stayed until the light went home.</textarea>
+<label>Right, middle</label><textarea id="qiText6" rows="3">OPEN FIELD
+A slow day in June
+WEDDING STORY</textarea>
+<label>Right, below</label><textarea id="qiText7" rows="3">06 / 05 / 2026
+THE HILLS</textarea>
+<label>Bottom word</label><input type="text" id="qiText8" value="WELCOME">
+<label>Small caption (two lines)</label><textarea id="qiText9" rows="3">Aiman and Farah
+June 2026, the hills</textarea>
+<label>Handwriting font</label><select id="qiFont"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option>Allura</option><option>Marck Script</option><option selected>Nothing You Could Do</option><option>Waterfall</option><option>Imperial Script</option><option>La Belle Aurore</option><option>Babylonica</option><option>Petit Formal Script</option><option>Pinyon Script</option></select>
+<label>Small words font</label><select id="qiFont2"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option selected>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qiTitleV"></span></label><input type="range" id="qiTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qiSmallV"></span></label><input type="range" id="qiSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qiColor" value="#ffffff">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qiSizeV"></span></label><input type="range" id="qiSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qiXV"></span></label><input type="range" id="qiX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qiYV"></span></label><input type="range" id="qiY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="qiEdgeV"></span></label><input type="range" id="qiEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="qiEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="qiRoundV"></span></label><input type="range" id="qiRound" min="0" max="60" value="0">
+<label>Darken the photo <span class="val" id="qiFootV"></span></label><input type="range" id="qiFoot" min="0" max="80" value="22">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="qiTurn" checked> Photo lies on its side, like the phone</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qiBgOn" checked> Grass (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="qiDimV"></span></label><input type="range" id="qiDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qiHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="saymarried">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="qjPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qjGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Handwriting, line 1</label><input type="text" id="qjText1" value="We’re">
+<label>Handwriting, line 2</label><input type="text" id="qjText2" value="getting">
+<label>Handwriting, line 3</label><input type="text" id="qjText3" value="married!">
+<label>Invitation words</label><textarea id="qjText4" rows="3">ON A DAY MADE OF LOVE AND LAUGHTER,
+COME AND BEGIN THIS NEW LIFE WITH US.</textarea>
+<label>Last line</label><input type="text" id="qjText5" value="IT WOULD MEAN THE WORLD TO HAVE YOU THERE.">
+<label>Handwriting font</label><select id="qjFont"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option>Allura</option><option>Marck Script</option><option>Nothing You Could Do</option><option>Waterfall</option><option>Imperial Script</option><option selected>La Belle Aurore</option><option>Babylonica</option><option>Petit Formal Script</option><option>Pinyon Script</option></select>
+<label>Words font</label><select id="qjFont2"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option selected>Source Sans 3</option><option>Outfit</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qjTitleV"></span></label><input type="range" id="qjTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qjSmallV"></span></label><input type="range" id="qjSmall" min="60" max="200" value="100">
+<label>Handwriting colour</label><input type="color" id="qjColor" value="#fdfcc9">
+<label>Words colour</label><input type="color" id="qjInk" value="#ffffff">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qjSizeV"></span></label><input type="range" id="qjSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qjXV"></span></label><input type="range" id="qjX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qjYV"></span></label><input type="range" id="qjY" min="-700" max="700" value="0">
+<label>Darker at the bottom <span class="val" id="qjLowV"></span></label><input type="range" id="qjLow" min="0" max="90" value="45">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qjBgOn" checked> Evening field when there is no background photo</label>
+<label>Darken <span class="val" id="qjDimV"></span></label><input type="range" id="qjDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qjHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="memoryprints">
+<h2>Photos</h2>
+<label>Photo 1 (top)</label><input type="file" id="qkPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (middle)</label><input type="file" id="qkPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (bottom)</label><input type="file" id="qkPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qkGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Title</label><input type="text" id="qkText1" value="MEMORIES">
+<label>Handwriting under the title</label><textarea id="qkText2" rows="3">live closest to
+the heart</textarea>
+<label>Slanted handwriting</label><textarea id="qkText3" rows="3">Always &amp;
+Forever</textarea>
+<label>Small words on the note</label><input type="text" id="qkText4" value="SO YOU NEVER FORGET">
+<label>Handwriting on the note</label><textarea id="qkText5" rows="3">I love
+you</textarea>
+<label>Studio name</label><input type="text" id="qkText6" value="Your Studio Name">
+<label>Words round the record</label><input type="text" id="qkText7" value="PRESS PLAY  ♪  AND REMEMBER">
+<label>Handwriting font</label><select id="qkFont"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option>Allura</option><option>Marck Script</option><option>Nothing You Could Do</option><option>Waterfall</option><option selected>Imperial Script</option><option>La Belle Aurore</option><option>Babylonica</option><option>Petit Formal Script</option><option>Pinyon Script</option></select>
+<label>Capitals font</label><select id="qkFont2"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option selected>Gilda Display</option><option>Libre Caslon Text</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option></select>
+<label>Note font</label><select id="qkFont3"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option selected>Outfit</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qkTitleV"></span></label><input type="range" id="qkTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qkSmallV"></span></label><input type="range" id="qkSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qkColor" value="#7c434f">
+<label>Studio name colour</label><input type="color" id="qkInk" value="#1d1a1a">
+<label>Note handwriting colour</label><input type="color" id="qkAccent" value="#b5566b">
+<label>Page colour</label><input type="color" id="qkCard" value="#e3dfd3">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qkSizeV"></span></label><input type="range" id="qkSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qkXV"></span></label><input type="range" id="qkX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qkYV"></span></label><input type="range" id="qkY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="qkEdgeV"></span></label><input type="range" id="qkEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="qkEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="qkRoundV"></span></label><input type="range" id="qkRound" min="0" max="60" value="0">
+<label>Shadow <span class="val" id="qkShadowV"></span></label><input type="range" id="qkShadow" min="0" max="100" value="45">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="qkProps" checked> Branch, tape and heart</label>
+<label class="chk"><input type="checkbox" id="qkRecord" checked> Black record</label>
+<label class="chk"><input type="checkbox" id="qkSpin" checked> The record turns while the video plays</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qkBgOn" checked> Soft paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="qkDimV"></span></label><input type="range" id="qkDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qkHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="weddingedition">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="qlPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qlGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Line on top</label><input type="text" id="qlText1" value="THE WEDDING EDITION">
+<label>Names</label><input type="text" id="qlText2" value="AIMAN &amp; FARAH">
+<label>Title</label><textarea id="qlText3" rows="3">FOREVER
+STARTS.</textarea>
+<label>Date and place</label><textarea id="qlText4" rows="3">20.06.2026
+LANGKAWI, MALAYSIA</textarea>
+<label>Title font</label><select id="qlFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option selected>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option></select>
+<label>Small words font</label><select id="qlFont2"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option selected>Urbanist</option><option>Source Sans 3</option><option>Outfit</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qlTitleV"></span></label><input type="range" id="qlTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qlSmallV"></span></label><input type="range" id="qlSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qlColor" value="#ffffff">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qlSizeV"></span></label><input type="range" id="qlSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qlXV"></span></label><input type="range" id="qlX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qlYV"></span></label><input type="range" id="qlY" min="-700" max="700" value="0">
+<label>Darker at the top <span class="val" id="qlTopV"></span></label><input type="range" id="qlTop" min="0" max="90" value="20">
+<label>Darker at the bottom <span class="val" id="qlLowV"></span></label><input type="range" id="qlLow" min="0" max="90" value="62">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qlBgOn" checked> Warm hall when there is no background photo</label>
+<label>Darken <span class="val" id="qlDimV"></span></label><input type="range" id="qlDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qlHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="plaque">
+<h2>Photos</h2>
+<label>Photo</label><input type="file" id="qmPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qmGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Top left</label><textarea id="qmText1" rows="3">SAVE THE DATE</textarea>
+<label>Top right</label><textarea id="qmText2" rows="3">AIMAN
+AND FARAH</textarea>
+<label>Round the bicycle</label><input type="text" id="qmText3" value="A WEDDING · AIMAN &amp; FARAH">
+<label>Under the bicycle</label><input type="text" id="qmText4" value="TWO OF A KIND">
+<label>Title (*letter between stars* is script)</label><input type="text" id="qmText5" value="SAVE THE *D*ATE">
+<label>Small word, left</label><input type="text" id="qmText6" value="SINCE 2018">
+<label>Small word, middle</label><input type="text" id="qmText7" value="WEDDING">
+<label>Small word, right</label><input type="text" id="qmText8" value="2026">
+<label>Date</label><input type="text" id="qmText9" value="19/09/2026">
+<label>Giant letter behind, left</label><input type="text" id="qmBig1" value="D">
+<label>Giant letter behind, right</label><input type="text" id="qmBig2" value="TE">
+<label>Script font</label><select id="qmFont"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option>Allura</option><option>Marck Script</option><option>Nothing You Could Do</option><option>Waterfall</option><option>Imperial Script</option><option>La Belle Aurore</option><option>Babylonica</option><option>Petit Formal Script</option><option selected>Pinyon Script</option></select>
+<label>Title font</label><select id="qmFont2"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Abril Fatface</option><option selected>Oranienbaum</option><option>Aboreto</option></select>
+<label>Small words font</label><select id="qmFont3"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option selected>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option>Outfit</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qmTitleV"></span></label><input type="range" id="qmTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qmSmallV"></span></label><input type="range" id="qmSmall" min="60" max="200" value="100">
+<label>Words and letters colour</label><input type="color" id="qmColor" value="#48472c">
+<label>Page colour</label><input type="color" id="qmCard" value="#e4deca">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qmSizeV"></span></label><input type="range" id="qmSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qmXV"></span></label><input type="range" id="qmX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qmYV"></span></label><input type="range" id="qmY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="qmEdgeV"></span></label><input type="range" id="qmEdge" min="0" max="30" value="3">
+<label>Edge colour</label><input type="color" id="qmEdgeColor" value="#7b8045">
+<label>Round corners <span class="val" id="qmRoundV"></span></label><input type="range" id="qmRound" min="0" max="60" value="0">
+<label>Pencil building at the bottom <span class="val" id="qmArtV"></span></label><input type="range" id="qmArt" min="0" max="100" value="22">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="qmProps" checked> Bicycle</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qmBgOn" checked> Plain page (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="qmDimV"></span></label><input type="range" id="qmDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qmHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="yeswedo">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="qnPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qnGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Line on top</label><input type="text" id="qnText1" value="inspired by a love story of our own">
+<label>Title</label><input type="text" id="qnText2" value="SAY I DO!">
+<label>First name</label><input type="text" id="qnText3" value="Aiman">
+<label>Family name</label><input type="text" id="qnText4" value="HAKIMI">
+<label>Sign between</label><input type="text" id="qnText5" value="&amp;">
+<label>Second name</label><input type="text" id="qnText6" value="Farah">
+<label>Family name 2</label><input type="text" id="qnText7" value="NADHIRAH">
+<label>Review, left</label><textarea id="qnText8" rows="3">“The sweetest
+‘yes’ of all!”</textarea>
+<label>From, left</label><input type="text" id="qnText9" value="- Olivia Tan">
+<label>Review, right</label><textarea id="qnText10" rows="3">“A story worth
+every page!”</textarea>
+<label>From, right</label><input type="text" id="qnText11" value="- Claudia Lim">
+<label>Wreath, left</label><textarea id="qnText12" rows="3">MOST
+LOVED
+COUPLE</textarea>
+<label>Wreath, right</label><textarea id="qnText13" rows="3">BEST
+LOVE
+STORY</textarea>
+<label>Film credits (one line each; ROLE: NAME, divide with •)</label><textarea id="qnText14" rows="3">MAID OF HONOUR: SARAH LIM • BEST MAN: DANIEL TAN, ADAM LEE •
+BRIDESMAIDS: NURUL HUDA, AMIRA ZAIN, JASMINE WONG •
+GROOMSMEN: HAFIZ RAHMAN, ARIF DANISH, RYAN CHONG •
+FLOWER GIRL: MAYA SOFEA • RING BEARER: ISAAC IMRAN •</textarea>
+<label>Save the date (*word between stars* is small)</label><input type="text" id="qnText15" value="Save *the* Date">
+<label>Date</label><input type="text" id="qnText16" value="25.05.2026">
+<label>Title font</label><select id="qnFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option selected>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option></select>
+<label>Serif font</label><select id="qnFont2"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option selected>Libre Caslon Text</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option></select>
+<label>Small words font</label><select id="qnFont3"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option selected>Outfit</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qnTitleV"></span></label><input type="range" id="qnTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qnSmallV"></span></label><input type="range" id="qnSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qnColor" value="#ffffff">
+<label>Stars colour</label><input type="color" id="qnStar" value="#ffe11a">
+<label>Date colour</label><input type="color" id="qnAccent" value="#f3bf3f">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qnSizeV"></span></label><input type="range" id="qnSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qnXV"></span></label><input type="range" id="qnX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qnYV"></span></label><input type="range" id="qnY" min="-700" max="700" value="0">
+<label>Darker at the top <span class="val" id="qnTopV"></span></label><input type="range" id="qnTop" min="0" max="90" value="14">
+<label>Darker at the bottom <span class="val" id="qnLowV"></span></label><input type="range" id="qnLow" min="0" max="90" value="58">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="qnProps" checked> Stars and flower wreaths</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qnBgOn" checked> Pale lake when there is no background photo</label>
+<label>Darken <span class="val" id="qnDimV"></span></label><input type="range" id="qnDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qnHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="dateposter">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="qoPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qoGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Line on top (*words between stars* are bold)</label><input type="text" id="qoText1" value="A film about the endless love of *Aiman &amp; Farah*">
+<label>Review, left</label><textarea id="qoText2" rows="3">“A CLASSIC
+YOU WILL WATCH
+TWICE”</textarea>
+<label>Wreath</label><textarea id="qoText3" rows="3">BEST
+COUPLE
+2026</textarea>
+<label>Review, right</label><textarea id="qoText4" rows="3">“TENDER, BRIGHT
+AND COMPLETELY
+TRUE”</textarea>
+<label>Title, left</label><input type="text" id="qoText5" value="SAVE">
+<label>Title, script word</label><input type="text" id="qoText6" value="the">
+<label>Title, right</label><input type="text" id="qoText7" value="DATE">
+<label>First name</label><input type="text" id="qoText8" value="Aiman Hakimi">
+<label>Sign between</label><input type="text" id="qoText9" value="&amp;">
+<label>Second name</label><input type="text" id="qoText10" value="Farah Nadhirah">
+<label>Film credits (one line each; ROLE: NAME, divide with •)</label><textarea id="qoText11" rows="3">MAID OF HONOUR: SARAH LIM • BEST MAN: DANIEL TAN, ADAM LEE •
+BRIDESMAIDS: NURUL HUDA, AMIRA ZAIN, JASMINE WONG •
+GROOMSMEN: HAFIZ RAHMAN, ARIF DANISH, RYAN CHONG •
+FLOWER GIRL: MAYA SOFEA • RING BEARER: ISAAC IMRAN •</textarea>
+<label>Date</label><input type="text" id="qoText12" value="25.05.2026">
+<label>Title font</label><select id="qoFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Abril Fatface</option><option selected>Oranienbaum</option><option>Aboreto</option></select>
+<label>Serif font</label><select id="qoFont2"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option selected>Libre Caslon Text</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option></select>
+<label>Small words font</label><select id="qoFont3"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option selected>Outfit</option><option>Aboreto</option></select>
+<label>Script font</label><select id="qoFont4"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option>Allura</option><option>Marck Script</option><option>Nothing You Could Do</option><option>Waterfall</option><option>Imperial Script</option><option>La Belle Aurore</option><option>Babylonica</option><option>Petit Formal Script</option><option selected>Pinyon Script</option></select>
+<label>Big words size % <span class="val" id="qoTitleV"></span></label><input type="range" id="qoTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qoSmallV"></span></label><input type="range" id="qoSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qoColor" value="#fdfbf3">
+<label>Stars colour</label><input type="color" id="qoStar" value="#ffcf4d">
+<label>Date colour</label><input type="color" id="qoAccent" value="#ffcf4d">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qoSizeV"></span></label><input type="range" id="qoSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qoXV"></span></label><input type="range" id="qoX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qoYV"></span></label><input type="range" id="qoY" min="-700" max="700" value="0">
+<label>Green shade at the top <span class="val" id="qoTopV"></span></label><input type="range" id="qoTop" min="0" max="100" value="58">
+<label>Green shade at the bottom <span class="val" id="qoLowV"></span></label><input type="range" id="qoLow" min="0" max="100" value="78">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="qoProps" checked> Stars and flower wreath</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qoBgOn" checked> Deep green when there is no background photo</label>
+<label>Darken <span class="val" id="qoDimV"></span></label><input type="range" id="qoDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qoHandle"> Also show the @handle (its settings are below)</label>
+</div>
+<div data-for="nextchapter">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="qpPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qpGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Line on top (**words between two stars** are golden)</label><input type="text" id="qpText1" value="A film about the endless love of **Aiman &amp; Farah**">
+<label>Wreath, left</label><textarea id="qpText2" rows="3">BEST
+COUPLE
+2026</textarea>
+<label>Review</label><textarea id="qpText3" rows="3">“A STORY
+WORTH STAYING
+UP FOR!”</textarea>
+<label>Wreath, right</label><textarea id="qpText4" rows="3">MOST
+LOVED
+PAIR</textarea>
+<label>Title, line 1</label><input type="text" id="qpText5" value="THE NEXT">
+<label>Title, line 2</label><input type="text" id="qpText6" value="CHAPTER">
+<label>Names</label><input type="text" id="qpText7" value="Aiman + Farah">
+<label>Film credits (one line each; ROLE: NAME, divide with •)</label><textarea id="qpText8" rows="3">MAID OF HONOUR: SARAH LIM • BEST MAN: DANIEL TAN, ADAM LEE •
+BRIDESMAIDS: NURUL HUDA, AMIRA ZAIN, JASMINE WONG •
+GROOMSMEN: HAFIZ RAHMAN, ARIF DANISH, RYAN CHONG •
+FLOWER GIRL: MAYA SOFEA • RING BEARER: ISAAC IMRAN •</textarea>
+<label>Save the date (*word between stars* is script)</label><input type="text" id="qpText9" value="SAVE *the* DATE">
+<label>Date</label><input type="text" id="qpText10" value="25.05.2026">
+<label>Title font</label><select id="qpFont"><option>Federo</option><option>Elsie</option><option selected>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option></select>
+<label>Serif font</label><select id="qpFont2"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option selected>Libre Caslon Text</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option></select>
+<label>Small words font</label><select id="qpFont3"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option selected>Outfit</option><option>Aboreto</option></select>
+<label>Handwriting font</label><select id="qpFont4"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option>Allura</option><option>Marck Script</option><option>Nothing You Could Do</option><option>Waterfall</option><option>Imperial Script</option><option>La Belle Aurore</option><option selected>Babylonica</option><option>Petit Formal Script</option><option>Pinyon Script</option></select>
+<label>Big words size % <span class="val" id="qpTitleV"></span></label><input type="range" id="qpTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qpSmallV"></span></label><input type="range" id="qpSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qpColor" value="#fdfaf2">
+<label>Stars colour</label><input type="color" id="qpStar" value="#ffffff">
+<label>Golden colour</label><input type="color" id="qpAccent" value="#ffcf4d">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qpSizeV"></span></label><input type="range" id="qpSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qpXV"></span></label><input type="range" id="qpX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qpYV"></span></label><input type="range" id="qpY" min="-700" max="700" value="0">
+<label>Darker at the top <span class="val" id="qpTopV"></span></label><input type="range" id="qpTop" min="0" max="100" value="45">
+<label>Darker at the bottom <span class="val" id="qpLowV"></span></label><input type="range" id="qpLow" min="0" max="100" value="70">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="qpProps" checked> Stars and flower wreaths</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qpBgOn" checked> Evening hills when there is no background photo</label>
+<label>Darken <span class="val" id="qpDimV"></span></label><input type="range" id="qpDim" min="0" max="70" value="0">
+<label class="chk"><input type="checkbox" id="qpHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="calla">
 <h2>Photos</h2>
@@ -4345,7 +4784,7 @@ Google fonts need internet.</div>
 </div>
 <div id="saveModal"><img id="saveImg" alt="Your photo"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=119"></script>
-<script src="editor.js?v=119"></script>
+<script src="frames.js?v=120"></script>
+<script src="editor.js?v=120"></script>
 </body>
 </html>

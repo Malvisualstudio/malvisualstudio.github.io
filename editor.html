@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@300;400;500;600;700&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;0,700;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="ui.css?v=125">
+<link rel="stylesheet" href="ui.css?v=126">
 </head>
 <body>
 <header id="topbar">
@@ -3882,6 +3882,193 @@ FLOWER GIRL: MAYA SOFEA • RING BEARER: ISAAC IMRAN •</textarea>
 <label class="chk"><input type="checkbox" id="qpBgOn" checked> Evening hills when there is no background photo</label>
 <label>Darken <span class="val" id="qpDimV"></span></label><input type="range" id="qpDim" min="0" max="70" value="0">
 </div>
+<div data-for="within">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="qqPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo on the card (empty = the background photo)</label><input type="file" id="qqPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qqGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Words on the card</label><textarea id="qqText1" rows="3">STORIES BY
+YOUR STUDIOS</textarea>
+<label>Words font</label><select id="qqFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option selected>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option></select>
+<label>Big words size % <span class="val" id="qqTitleV"></span></label><input type="range" id="qqTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qqSmallV"></span></label><input type="range" id="qqSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qqColor" value="#101211">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qqSizeV"></span></label><input type="range" id="qqSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qqXV"></span></label><input type="range" id="qqX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qqYV"></span></label><input type="range" id="qqY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="qqEdgeV"></span></label><input type="range" id="qqEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="qqEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="qqRoundV"></span></label><input type="range" id="qqRound" min="0" max="60" value="0">
+<label>Background photo closer % <span class="val" id="qqNearV"></span></label><input type="range" id="qqNear" min="100" max="300" value="170">
+<label>Pale sky behind the words <span class="val" id="qqMistV"></span></label><input type="range" id="qqMist" min="0" max="100" value="45">
+<label>Grain of this design <span class="val" id="qqGrainV"></span></label><input type="range" id="qqGrain" min="0" max="100" value="35">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qqBgOn" checked> Pale sky when there is no background photo</label>
+<label>Darken <span class="val" id="qqDimV"></span></label><input type="range" id="qqDim" min="0" max="70" value="0">
+</div>
+<div data-for="everystep">
+<h2>Photos</h2>
+<label>Photo (tall)</label><input type="file" id="qrPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qrGray" checked> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Names</label><input type="text" id="qrText1" value="Aiman &amp; Farah">
+<label>Line below the names</label><textarea id="qrText2" rows="3">With you, every road feels short, every
+quiet day feels full, and every tomorrow feels like home.</textarea>
+<label>Studio name (*words between stars* are bold)</label><input type="text" id="qrText3" value="*YOUR STUDIO* PRODUCTION">
+<label>Names font</label><select id="qrFont"><option>Federo</option><option selected>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option></select>
+<label>Line font</label><select id="qrFont2"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option selected>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option>Outfit</option><option>Belleza</option><option>Libre Baskerville</option><option>Aboreto</option></select>
+<label>Studio name font</label><select id="qrFont3"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option selected>Outfit</option><option>Belleza</option><option>Libre Baskerville</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qrTitleV"></span></label><input type="range" id="qrTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qrSmallV"></span></label><input type="range" id="qrSmall" min="60" max="200" value="100">
+<label>Names and line colour</label><input type="color" id="qrColor" value="#4a0f18">
+<label>Studio name colour</label><input type="color" id="qrInk" value="#ffffff">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qrSizeV"></span></label><input type="range" id="qrSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qrXV"></span></label><input type="range" id="qrX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qrYV"></span></label><input type="range" id="qrY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="qrEdgeV"></span></label><input type="range" id="qrEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="qrEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="qrRoundV"></span></label><input type="range" id="qrRound" min="0" max="60" value="0">
+<label>Light behind the names <span class="val" id="qrSoftV"></span></label><input type="range" id="qrSoft" min="0" max="100" value="70">
+<label>Shade behind the studio name <span class="val" id="qrFootV"></span></label><input type="range" id="qrFoot" min="0" max="90" value="45">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qrBgOn" checked> White paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="qrDimV"></span></label><input type="range" id="qrDim" min="0" max="70" value="0">
+</div>
+<div data-for="forevergo">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="qsPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qsGray" checked> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>First name</label><input type="text" id="qsText1" value="Aiman">
+<label>Sign between</label><input type="text" id="qsText2" value="&amp;">
+<label>Second name</label><input type="text" id="qsText3" value="Farah">
+<label>Word above the date</label><input type="text" id="qsText4" value="FOREVER">
+<label>Small word above the date</label><input type="text" id="qsText5" value="TO GO">
+<label>Day</label><input type="text" id="qsText6" value="12">
+<label>Month</label><input type="text" id="qsText7" value="FEBRUARY">
+<label>Year</label><input type="text" id="qsText8" value="2026">
+<label>Small words, left</label><textarea id="qsText9" rows="3">This is where our
+new chapter opens.
+Every day from here we will
+learn each other again.</textarea>
+<label>Small words, right</label><textarea id="qsText10" rows="3">Every good love story has
+a day like this one.
+May the road be long,
+the house be loud
+and the tea always warm.</textarea>
+<label>Names font</label><select id="qsFont"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option selected>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option>Allura</option><option>Marck Script</option><option>Nothing You Could Do</option><option>Waterfall</option><option>Imperial Script</option><option>Pinyon Script</option><option>Herr Von Muellerhoff</option><option>Monsieur La Doulaise</option></select>
+<label>Date font</label><select id="qsFont2"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option selected>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option></select>
+<label>Small words font</label><select id="qsFont3"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option selected>Urbanist</option><option>Source Sans 3</option><option>Outfit</option><option>Belleza</option><option>Libre Baskerville</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="qsTitleV"></span></label><input type="range" id="qsTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qsSmallV"></span></label><input type="range" id="qsSmall" min="60" max="200" value="100">
+<label>Names and words colour</label><input type="color" id="qsColor" value="#0c0c0c">
+<label>Date colour</label><input type="color" id="qsAccent" value="#b01218">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qsSizeV"></span></label><input type="range" id="qsSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qsXV"></span></label><input type="range" id="qsX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qsYV"></span></label><input type="range" id="qsY" min="-700" max="700" value="0">
+<label>Pale sky behind the words <span class="val" id="qsTopV"></span></label><input type="range" id="qsTop" min="0" max="100" value="60">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="qsLines" checked> Thin lines around the day</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qsBgOn" checked> Pale grey when there is no background photo</label>
+<label>Darken <span class="val" id="qsDimV"></span></label><input type="range" id="qsDim" min="0" max="70" value="0">
+</div>
+<div data-for="soulmates">
+<h2>Photos</h2>
+<label>Photo 1 (left)</label><input type="file" id="qtPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (middle)</label><input type="file" id="qtPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (right)</label><input type="file" id="qtPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qtGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Title</label><input type="text" id="qtText1" value="SOULMATES">
+<label>Your letter</label><textarea id="qtText2" rows="3">There is a whole lifetime waiting for us after this day. A lifetime of loud dinners and quiet mornings, of small plans and long drives, of old songs and new rooms. We will change, and learn, and change again, and in every season may we find our way back to the same love that brought us here. Today is one beautiful page, and the best ones are still waiting to be written.</textarea>
+<label>Font</label><select id="qtFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option selected>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option></select>
+<label>Big words size % <span class="val" id="qtTitleV"></span></label><input type="range" id="qtTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qtSmallV"></span></label><input type="range" id="qtSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qtColor" value="#7a1c12">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qtSizeV"></span></label><input type="range" id="qtSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qtXV"></span></label><input type="range" id="qtX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qtYV"></span></label><input type="range" id="qtY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="qtEdgeV"></span></label><input type="range" id="qtEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="qtEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="qtRoundV"></span></label><input type="range" id="qtRound" min="0" max="60" value="0">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="qtProps" checked> Tulips in the corner</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qtBgOn" checked> Soft paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="qtDimV"></span></label><input type="range" id="qtDim" min="0" max="70" value="0">
+</div>
+<div data-for="youandme">
+<h2>Photos</h2>
+<label>Photo (large, on top)</label><input type="file" id="quPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="quGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Title, line 1</label><input type="text" id="quText1" value="YOU">
+<label>Title, line 2</label><input type="text" id="quText2" value="&amp;ME">
+<label>Small title</label><input type="text" id="quText3" value="A letter to you">
+<label>Second line</label><input type="text" id="quText4" value="Yes, for you">
+<label>Your words</label><textarea id="quText5" rows="3">LOVE FEELS LIKE A NEW ROAD EVERY DAY.
+A NEW PAGE IN EVERY MOMENT,
+A NEW PLACE WITH YOUR HAND IN MINE.
+EVEN THE MOST ORDINARY PATHS
+TURN INTO THE LONG WAY HOME.</textarea>
+<label>Studio name (*words between stars* are bold)</label><input type="text" id="quText6" value="*YOUR STUDIO* PRODUCTION">
+<label>Title font</label><select id="quFont"><option>Federo</option><option>Elsie</option><option selected>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option></select>
+<label>Words font</label><select id="quFont2"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option>Outfit</option><option>Belleza</option><option selected>Libre Baskerville</option><option>Aboreto</option></select>
+<label>Studio name font</label><select id="quFont3"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option selected>Outfit</option><option>Belleza</option><option>Libre Baskerville</option><option>Aboreto</option></select>
+<label>Big words size % <span class="val" id="quTitleV"></span></label><input type="range" id="quTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="quSmallV"></span></label><input type="range" id="quSmall" min="60" max="200" value="100">
+<label>Title and studio name colour</label><input type="color" id="quColor" value="#100d0b">
+<label>Words colour</label><input type="color" id="quInk" value="#8a6c5d">
+<label>Heart colour</label><input type="color" id="quAccent" value="#d9b5a6">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="quSizeV"></span></label><input type="range" id="quSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="quXV"></span></label><input type="range" id="quX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="quYV"></span></label><input type="range" id="quY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="quEdgeV"></span></label><input type="range" id="quEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="quEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="quRoundV"></span></label><input type="range" id="quRound" min="0" max="60" value="0">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="quHeart" checked> Heart behind the title</label>
+<label class="chk"><input type="checkbox" id="quProps" checked> Clover leaves</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="quBgOn" checked> Cream paper (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="quDimV"></span></label><input type="range" id="quDim" min="0" max="70" value="0">
+</div>
+<div data-for="together">
+<h2>Photos</h2>
+<label>Photo 1 (left)</label><input type="file" id="qvPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (right)</label><input type="file" id="qvPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="qvGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Small line on top</label><input type="text" id="qvText1" value="A STORY OF TWO, WRITTEN IN EVERY FRAME">
+<label>Title</label><input type="text" id="qvText2" value="TOGETHER">
+<label>Your story</label><textarea id="qvText3" rows="3">Two people, two frames, one slow and lovely story. Out in the quiet green of the garden, everything between them feels easy: a hand on a shoulder, a joke half told, a look that stays a little longer. Dressed for the day and calm as the morning, they are simply themselves, soft, graceful and completely their own</textarea>
+<label>Studio name</label><input type="text" id="qvText4" value="Your Studio">
+<label>Small word under the studio name</label><input type="text" id="qvText5" value="PHOTOGRAPHY">
+<label>Title font</label><select id="qvFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option selected>Aboreto</option><option>Belleza</option></select>
+<label>Story font</label><select id="qvFont2"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option>Outfit</option><option selected>Belleza</option><option>Libre Baskerville</option><option>Aboreto</option></select>
+<label>Studio name font</label><select id="qvFont3"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option>Allura</option><option>Marck Script</option><option>Nothing You Could Do</option><option>Waterfall</option><option>Imperial Script</option><option>Pinyon Script</option><option selected>Herr Von Muellerhoff</option><option>Monsieur La Doulaise</option></select>
+<label>Big words size % <span class="val" id="qvTitleV"></span></label><input type="range" id="qvTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="qvSmallV"></span></label><input type="range" id="qvSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="qvColor" value="#ffffff">
+<label>Page colour</label><input type="color" id="qvCard" value="#728972">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="qvSizeV"></span></label><input type="range" id="qvSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="qvXV"></span></label><input type="range" id="qvX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="qvYV"></span></label><input type="range" id="qvY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="qvEdgeV"></span></label><input type="range" id="qvEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="qvEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="qvRoundV"></span></label><input type="range" id="qvRound" min="0" max="60" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="qvBgOn" checked> Sage green page (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="qvDimV"></span></label><input type="range" id="qvDim" min="0" max="70" value="0">
+</div>
 <div data-for="calla">
 <h2>Photos</h2>
 <label>Photo 1</label><input type="file" id="clPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
@@ -4675,7 +4862,7 @@ Google fonts need internet.</div>
 </div>
 <div id="saveModal"><img id="saveImg" alt="Your photo"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=125"></script>
-<script src="editor.js?v=125"></script>
+<script src="frames.js?v=126"></script>
+<script src="editor.js?v=126"></script>
 </body>
 </html>

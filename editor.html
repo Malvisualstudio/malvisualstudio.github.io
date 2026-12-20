@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@300;400;500;600;700&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;0,700;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="ui.css?v=124">
+<link rel="stylesheet" href="ui.css?v=125">
 </head>
 <body>
 <header id="topbar">
@@ -688,7 +688,6 @@ begins with us</textarea>
 <label>Credit line</label><input type="text" id="enCredit" value="by your studio">
 <label>Credit size <span class="val" id="enCreditSizeV"></span></label><input type="range" id="enCreditSize" min="16" max="60" value="31">
 <label>Move credit up / down <span class="val" id="enCreditYV"></span></label><input type="range" id="enCreditY" min="-250" max="60" value="0">
-<label class="chk"><input type="checkbox" id="enHandle"> Also show the @handle (its settings are below)</label>
 <h2>Photo block</h2>
 <label>Size <span class="val" id="enSizeV"></span></label><input type="range" id="enSize" min="60" max="115" value="100">
 <label>Move left / right <span class="val" id="enXV"></span></label><input type="range" id="enX" min="-200" max="200" value="0">
@@ -722,7 +721,6 @@ begins with us</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="lwPaperOn" checked> Paper (your own background photo/video replaces it)</label>
 <label>Paper colour</label><input type="color" id="lwPaper" value="#f2f1ef">
-<label class="chk"><input type="checkbox" id="lwHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="bridal">
 <h2>Photos</h2>
@@ -752,7 +750,6 @@ begins with us</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="saBgOn" checked> Soft wedding hall with candles and roses (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="saDimV"></span></label><input type="range" id="saDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="saHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="glance">
 <h2>Photos</h2>
@@ -785,7 +782,6 @@ and for every night still waiting for us.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="sbBgOn" checked> Black with a faint bronze glow (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="sbDimV"></span></label><input type="range" id="sbDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="sbHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="always">
 <h2>Photos</h2>
@@ -811,7 +807,6 @@ and for every night still waiting for us.</textarea>
 <label>Dark shade behind the words <span class="val" id="scTopV"></span></label><input type="range" id="scTop" min="0" max="100" value="45">
 <label>Dark shade at the bottom <span class="val" id="scLowV"></span></label><input type="range" id="scLow" min="0" max="100" value="35">
 <label>Grain of this design <span class="val" id="scGrainV"></span></label><input type="range" id="scGrain" min="0" max="100" value="30">
-<label class="chk"><input type="checkbox" id="scHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="found">
 <h2>Photos</h2>
@@ -846,7 +841,6 @@ and so is the rain</textarea>
 <label>Darken <span class="val" id="sdDimV"></span></label><input type="range" id="sdDim" min="0" max="70" value="0">
 <label>Pale light behind the title <span class="val" id="sdTopV"></span></label><input type="range" id="sdTop" min="0" max="100" value="78">
 <label>Dark shade at the bottom <span class="val" id="sdLowV"></span></label><input type="range" id="sdLow" min="0" max="100" value="55">
-<label class="chk"><input type="checkbox" id="sdHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="nine">
 <h2>Photos</h2>
@@ -889,7 +883,6 @@ one window</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="seBgOn" checked> White linen on black (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="seDimV"></span></label><input type="range" id="seDim" min="0" max="70" value="10">
-<label class="chk"><input type="checkbox" id="seHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="emerald">
 <h2>Photos</h2>
@@ -924,7 +917,6 @@ one window</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="sfBgOn" checked> Deep emerald satin (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="sfDimV"></span></label><input type="range" id="sfDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="sfHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="onepath">
 <h2>Photos</h2>
@@ -966,7 +958,6 @@ waiting eyes</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="sgBgOn" checked> White paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="sgDimV"></span></label><input type="range" id="sgDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="sgHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="tiles">
 <h2>Photos</h2>
@@ -998,7 +989,6 @@ waiting eyes</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="taBgOn" checked> Dark green garden (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="taDimV"></span></label><input type="range" id="taDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="taHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="ours">
 <h2>Photos</h2>
@@ -1036,7 +1026,6 @@ of our steps.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="tbBgOn" checked> Cream paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="tbDimV"></span></label><input type="range" id="tbDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="tbHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="newly">
 <h2>Photos</h2>
@@ -1062,7 +1051,6 @@ of our steps.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="tcBgOn" checked> Light grey plaster (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="tcDimV"></span></label><input type="range" id="tcDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="tcHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="magnolia">
 <h2>Photos</h2>
@@ -1103,7 +1091,6 @@ of our steps.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="tdBgOn" checked> Pale magnolias on light grey (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="tdDimV"></span></label><input type="range" id="tdDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="tdHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="reason">
 <h2>Photos</h2>
@@ -1137,7 +1124,6 @@ of our steps.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="teBgOn" checked> White paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="teDimV"></span></label><input type="range" id="teDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="teHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="horizon">
 <h2>Photos</h2>
@@ -1163,7 +1149,6 @@ and nothing in me has been dark since.”</textarea>
 <label class="chk"><input type="checkbox" id="uaBgOn" checked> Misty meadow (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="uaDimV"></span></label><input type="range" id="uaDim" min="0" max="70" value="0">
 <label>Pale light on the top half % <span class="val" id="uaWashV"></span></label><input type="range" id="uaWash" min="0" max="100" value="86">
-<label class="chk"><input type="checkbox" id="uaHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="countdown">
 <h2>Photos</h2>
@@ -1191,7 +1176,6 @@ and nothing in me has been dark since.”</textarea>
 <label>Soft edges of the front photo <span class="val" id="ubSoftV"></span></label><input type="range" id="ubSoft" min="0" max="100" value="50">
 <label>Fade the big photo % <span class="val" id="ubWashV"></span></label><input type="range" id="ubWash" min="0" max="90" value="22">
 <label>White light at the bottom <span class="val" id="ubMistV"></span></label><input type="range" id="ubMist" min="0" max="100" value="100">
-<label class="chk"><input type="checkbox" id="ubHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="hello">
 <h2>Photos</h2>
@@ -1213,7 +1197,6 @@ and nothing in me has been dark since.”</textarea>
 <label class="chk"><input type="checkbox" id="ucBgOn" checked> White studio paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ucDimV"></span></label><input type="range" id="ucDim" min="0" max="70" value="0">
 <label>Soft edges of the photo <span class="val" id="ucSoftV"></span></label><input type="range" id="ucSoft" min="0" max="100" value="50">
-<label class="chk"><input type="checkbox" id="ucHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="forever">
 <h2>Photos</h2>
@@ -1237,7 +1220,6 @@ and nothing in me has been dark since.”</textarea>
 <label>Darken <span class="val" id="udDimV"></span></label><input type="range" id="udDim" min="0" max="70" value="12">
 <label>Dark shade at the bottom <span class="val" id="udLowV"></span></label><input type="range" id="udLow" min="0" max="100" value="25">
 <label>Warm colour over the photo <span class="val" id="udTintV"></span></label><input type="range" id="udTint" min="0" max="60" value="20">
-<label class="chk"><input type="checkbox" id="udHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="holdme">
 <h2>Photos</h2>
@@ -1264,7 +1246,6 @@ and nothing in me has been dark since.”</textarea>
 <label>Darken <span class="val" id="ueDimV"></span></label><input type="range" id="ueDim" min="0" max="70" value="20">
 <label>Warm colour over the photo <span class="val" id="ueTintV"></span></label><input type="range" id="ueTint" min="0" max="60" value="12">
 <label>Grain of this design <span class="val" id="ueGrainV"></span></label><input type="range" id="ueGrain" min="0" max="100" value="35">
-<label class="chk"><input type="checkbox" id="ueHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="olive">
 <h2>Photos</h2>
@@ -1292,7 +1273,6 @@ and nothing in me has been dark since.”</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ufBgOn" checked> Olive paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ufDimV"></span></label><input type="range" id="ufDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ufHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="evermore">
 <h2>Photos</h2>
@@ -1315,7 +1295,6 @@ there would be so many more to leave together</textarea>
 <label class="chk"><input type="checkbox" id="ugBgOn" checked> Pale beach when the photo is empty</label>
 <label>Darken <span class="val" id="ugDimV"></span></label><input type="range" id="ugDim" min="0" max="70" value="0">
 <label>Pale light behind the words <span class="val" id="ugTopV"></span></label><input type="range" id="ugTop" min="0" max="100" value="100">
-<label class="chk"><input type="checkbox" id="ugHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="truly">
 <h2>Photos</h2>
@@ -1345,7 +1324,6 @@ there would be so many more to leave together</textarea>
 <label class="chk"><input type="checkbox" id="uhBgOn" checked> Misty sea when there is no background photo</label>
 <label>Darken <span class="val" id="uhDimV"></span></label><input type="range" id="uhDim" min="0" max="70" value="0">
 <label>Pale light behind the words <span class="val" id="uhTopV"></span></label><input type="range" id="uhTop" min="0" max="100" value="90">
-<label class="chk"><input type="checkbox" id="uhHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="tonight">
 <h2>Photos</h2>
@@ -1371,7 +1349,6 @@ there would be so many more to leave together</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="uiBgOn" checked> Dark park when there is no background photo</label>
 <label>Darken <span class="val" id="uiDimV"></span></label><input type="range" id="uiDim" min="0" max="70" value="42">
-<label class="chk"><input type="checkbox" id="uiHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="giant">
 <h2>Photos</h2>
@@ -1403,7 +1380,6 @@ I will keep the kettle warm, the porch light on and a place beside me that is on
 <label>Darken <span class="val" id="vaDimV"></span></label><input type="range" id="vaDim" min="0" max="70" value="0">
 <label>Huge letters strength <span class="val" id="vaGhostV"></span></label><input type="range" id="vaGhost" min="0" max="100" value="32">
 <label>Dark shade under the quote <span class="val" id="vaFootV"></span></label><input type="range" id="vaFoot" min="0" max="100" value="60">
-<label class="chk"><input type="checkbox" id="vaHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="halves">
 <h2>Photos</h2>
@@ -1431,7 +1407,6 @@ and a whole evening with nowhere else to be</textarea>
 <label class="chk"><input type="checkbox" id="vbBgOn" checked> White paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="vbDimV"></span></label><input type="range" id="vbDim" min="0" max="70" value="0">
 <label>Dark shade under the words <span class="val" id="vbFootV"></span></label><input type="range" id="vbFoot" min="0" max="100" value="55">
-<label class="chk"><input type="checkbox" id="vbHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="hands">
 <h2>Photos</h2>
@@ -1461,7 +1436,6 @@ and a whole evening with nowhere else to be</textarea>
 <label>Darken <span class="val" id="vcDimV"></span></label><input type="range" id="vcDim" min="0" max="70" value="0">
 <label>Grey light behind the words <span class="val" id="vcTopV"></span></label><input type="range" id="vcTop" min="0" max="100" value="85">
 <label>Grain of this design <span class="val" id="vcGrainV"></span></label><input type="range" id="vcGrain" min="0" max="100" value="45">
-<label class="chk"><input type="checkbox" id="vcHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="tidal">
 <h2>Photos</h2>
@@ -1489,7 +1463,6 @@ shoes forgotten, laughing louder than the water.”</textarea>
 <label class="chk"><input type="checkbox" id="vdBgOn" checked> Foggy shore when the photo is empty</label>
 <label>Darken <span class="val" id="vdDimV"></span></label><input type="range" id="vdDim" min="0" max="70" value="0">
 <label>Pale light behind the words <span class="val" id="vdTopV"></span></label><input type="range" id="vdTop" min="0" max="100" value="85">
-<label class="chk"><input type="checkbox" id="vdHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="dreamt">
 <h2>Photos</h2>
@@ -1517,7 +1490,6 @@ shoes forgotten, laughing louder than the water.”</textarea>
 <label>Darken <span class="val" id="veDimV"></span></label><input type="range" id="veDim" min="0" max="70" value="0">
 <label>Grey fog behind the words <span class="val" id="veTopV"></span></label><input type="range" id="veTop" min="0" max="100" value="74">
 <label>Dark shade at the bottom <span class="val" id="veLowV"></span></label><input type="range" id="veLow" min="0" max="100" value="45">
-<label class="chk"><input type="checkbox" id="veHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="hush">
 <h2>Photos</h2>
@@ -1540,7 +1512,6 @@ shoes forgotten, laughing louder than the water.”</textarea>
 <label>Darken <span class="val" id="vfDimV"></span></label><input type="range" id="vfDim" min="0" max="70" value="8">
 <label>Dark shade behind the words <span class="val" id="vfTopV"></span></label><input type="range" id="vfTop" min="0" max="100" value="35">
 <label>Grain of this design <span class="val" id="vfGrainV"></span></label><input type="range" id="vfGrain" min="0" max="100" value="20">
-<label class="chk"><input type="checkbox" id="vfHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="gentleheart">
 <h2>Photos</h2>
@@ -1571,7 +1542,6 @@ and your hand finding mine, every *time*.</textarea>
 <label>Darken <span class="val" id="waDimV"></span></label><input type="range" id="waDim" min="0" max="70" value="0">
 <label>Pale light behind the words <span class="val" id="waTopV"></span></label><input type="range" id="waTop" min="0" max="100" value="78">
 <label>Dark shade at the bottom <span class="val" id="waLowV"></span></label><input type="range" id="waLow" min="0" max="100" value="25">
-<label class="chk"><input type="checkbox" id="waHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="lastlight">
 <h2>Photos</h2>
@@ -1600,7 +1570,6 @@ and your hand finding mine, every *time*.</textarea>
 <label>Darken <span class="val" id="wbDimV"></span></label><input type="range" id="wbDim" min="0" max="70" value="8">
 <label>Dark shade behind the words <span class="val" id="wbTopV"></span></label><input type="range" id="wbTop" min="0" max="100" value="25">
 <label>Dark shade at the bottom <span class="val" id="wbLowV"></span></label><input type="range" id="wbLow" min="0" max="100" value="25">
-<label class="chk"><input type="checkbox" id="wbHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="paperhearts">
 <h2>Photos</h2>
@@ -1633,7 +1602,6 @@ for the wind to bring us home.</textarea>
 <label>Darken <span class="val" id="wcDimV"></span></label><input type="range" id="wcDim" min="0" max="70" value="8">
 <label>Dark shade at the bottom <span class="val" id="wcLowV"></span></label><input type="range" id="wcLow" min="0" max="100" value="50">
 <label>Warm colour over the photo <span class="val" id="wcTintV"></span></label><input type="range" id="wcTint" min="0" max="60" value="14">
-<label class="chk"><input type="checkbox" id="wcHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="graceful">
 <h2>Photos</h2>
@@ -1657,7 +1625,6 @@ for the wind to bring us home.</textarea>
 <label class="chk"><input type="checkbox" id="wdBgOn" checked> Forest lake when the photo is empty</label>
 <label>Darken <span class="val" id="wdDimV"></span></label><input type="range" id="wdDim" min="0" max="70" value="8">
 <label>Dark shade behind the words <span class="val" id="wdTopV"></span></label><input type="range" id="wdTop" min="0" max="100" value="35">
-<label class="chk"><input type="checkbox" id="wdHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="keepsake">
 <h2>Photos</h2>
@@ -1686,7 +1653,6 @@ for the wind to bring us home.</textarea>
 <label>Darken <span class="val" id="xaDimV"></span></label><input type="range" id="xaDim" min="0" max="70" value="15">
 <label>Card shadow <span class="val" id="xaShadowV"></span></label><input type="range" id="xaShadow" min="0" max="100" value="45">
 <label>Grain of this design <span class="val" id="xaGrainV"></span></label><input type="range" id="xaGrain" min="0" max="100" value="35">
-<label class="chk"><input type="checkbox" id="xaHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="betterdays">
 <h2>Photos</h2>
@@ -1713,7 +1679,6 @@ home to you</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="xbBgOn" checked> Off-white paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="xbDimV"></span></label><input type="range" id="xbDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="xbHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="upside">
 <h2>Photos</h2>
@@ -1739,7 +1704,6 @@ home to you</textarea>
 <label class="chk"><input type="checkbox" id="xcBgOn" checked> Pale evening sky when the photos are empty</label>
 <label>Darken <span class="val" id="xcDimV"></span></label><input type="range" id="xcDim" min="0" max="70" value="0">
 <label>Pale light behind the words <span class="val" id="xcTopV"></span></label><input type="range" id="xcTop" min="0" max="100" value="88">
-<label class="chk"><input type="checkbox" id="xcHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="snapshot">
 <h2>Photos</h2>
@@ -1765,7 +1729,6 @@ home to you</textarea>
 <label>Pale light over the photo behind <span class="val" id="xdWashV"></span></label><input type="range" id="xdWash" min="0" max="100" value="58">
 <label>Tilt of the polaroid <span class="val" id="xdTiltV"></span></label><input type="range" id="xdTilt" min="-13" max="13" value="13">
 <label>Polaroid shadow <span class="val" id="xdShadowV"></span></label><input type="range" id="xdShadow" min="0" max="100" value="35">
-<label class="chk"><input type="checkbox" id="xdHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="closer">
 <h2>Photos</h2>
@@ -1791,7 +1754,6 @@ home to you</textarea>
 <label>Pale light behind the title <span class="val" id="xeTopV"></span></label><input type="range" id="xeTop" min="0" max="100" value="85">
 <label>Pale light outside the frame <span class="val" id="xeWashV"></span></label><input type="range" id="xeWash" min="0" max="100" value="55">
 <label>Frame shadow <span class="val" id="xeShadowV"></span></label><input type="range" id="xeShadow" min="0" max="100" value="20">
-<label class="chk"><input type="checkbox" id="xeHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="evening">
 <h2>Photos</h2>
@@ -1819,7 +1781,6 @@ THIS IS WHERE WE START.</textarea>
 <label class="chk"><input type="checkbox" id="yaBgOn" checked> Old wooden door when the photo is empty</label>
 <label>Darken <span class="val" id="yaDimV"></span></label><input type="range" id="yaDim" min="0" max="70" value="18">
 <label>Grain of this design <span class="val" id="yaGrainV"></span></label><input type="range" id="yaGrain" min="0" max="100" value="20">
-<label class="chk"><input type="checkbox" id="yaHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="blush">
 <h2>Photos</h2>
@@ -1843,7 +1804,6 @@ THIS IS WHERE WE START.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ybBgOn" checked> Blush shapes and green leaves (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ybDimV"></span></label><input type="range" id="ybDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ybHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="storybook">
 <h2>Photos</h2>
@@ -1880,7 +1840,6 @@ It was only the first page.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ycBgOn" checked> Ivory paper and pale leaves (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ycDimV"></span></label><input type="range" id="ycDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ycHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="sunday">
 <h2>Photos</h2>
@@ -1912,7 +1871,6 @@ so I asked you for all of them.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ydBgOn" checked> Cream paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ydDimV"></span></label><input type="range" id="ydDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ydHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="details">
 <h2>Photos</h2>
@@ -1945,7 +1903,6 @@ piece of it was waiting for the two of us</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yeBgOn" checked> Sage paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="yeDimV"></span></label><input type="range" id="yeDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="yeHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="adore">
 <h2>Photos</h2>
@@ -1969,7 +1926,6 @@ piece of it was waiting for the two of us</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yfBgOn" checked> Earthy brown paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="yfDimV"></span></label><input type="range" id="yfDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="yfHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="endless">
 <h2>Photos</h2>
@@ -1993,7 +1949,6 @@ ALL THE YEARS AHEAD</textarea>
 <label class="chk"><input type="checkbox" id="zaBgOn" checked> Lake at dusk when there is no background photo</label>
 <label>Darken <span class="val" id="zaDimV"></span></label><input type="range" id="zaDim" min="0" max="70" value="8">
 <label>Strength of the upper photo <span class="val" id="zaGhostV"></span></label><input type="range" id="zaGhost" min="0" max="100" value="62">
-<label class="chk"><input type="checkbox" id="zaHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="twoweeks">
 <h2>Photos</h2>
@@ -2019,7 +1974,6 @@ ALL THE YEARS AHEAD</textarea>
 <label class="chk"><input type="checkbox" id="zbBgOn" checked> Pine forest when there is no background photo</label>
 <label>Darken <span class="val" id="zbDimV"></span></label><input type="range" id="zbDim" min="0" max="70" value="14">
 <label>Strength of the upper photo <span class="val" id="zbGhostV"></span></label><input type="range" id="zbGhost" min="0" max="100" value="62">
-<label class="chk"><input type="checkbox" id="zbHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="pinned">
 <h2>Photos</h2>
@@ -2046,7 +2000,6 @@ about this one.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="zcBgOn" checked> Pale plaster wall (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zcDimV"></span></label><input type="range" id="zcDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="zcHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="ourpost">
 <h2>Photos</h2>
@@ -2075,7 +2028,6 @@ about this one.</textarea>
 <label class="chk"><input type="checkbox" id="zdBgOn" checked> Green garden when there is no background photo</label>
 <label>Darken <span class="val" id="zdDimV"></span></label><input type="range" id="zdDim" min="0" max="70" value="0">
 <label>Shadow under the top bar <span class="val" id="zdShadowV"></span></label><input type="range" id="zdShadow" min="0" max="100" value="42">
-<label class="chk"><input type="checkbox" id="zdHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="daydream">
 <h2>Photos</h2>
@@ -2105,7 +2057,6 @@ about this one.</textarea>
 <label class="chk"><input type="checkbox" id="zeBgOn" checked> White paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zeDimV"></span></label><input type="range" id="zeDim" min="0" max="70" value="0">
 <label>How solid the bars are <span class="val" id="zeGlassV"></span></label><input type="range" id="zeGlass" min="20" max="100" value="88">
-<label class="chk"><input type="checkbox" id="zeHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="ourtrack">
 <h2>Photos</h2>
@@ -2134,7 +2085,6 @@ about this one.</textarea>
 <label>Played part of the song when still % <span class="val" id="zfPlayedV"></span></label><input type="range" id="zfPlayed" min="0" max="100" value="22">
 <label>Frame line <span class="val" id="zfLineV"></span></label><input type="range" id="zfLine" min="0" max="10" value="2">
 <label>Round corners of the photo <span class="val" id="zfRoundV"></span></label><input type="range" id="zfRound" min="0" max="80" value="0">
-<label class="chk"><input type="checkbox" id="zfHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="playlist">
 <h2>Photos</h2>
@@ -2161,7 +2111,6 @@ about this one.</textarea>
 <label class="chk"><input type="checkbox" id="zgMove" checked> Song bar moves with the video</label>
 <label>Played part of the song when still % <span class="val" id="zgPlayedV"></span></label><input type="range" id="zgPlayed" min="0" max="100" value="62">
 <label>Round corners of the photo <span class="val" id="zgRoundV"></span></label><input type="range" id="zgRound" min="0" max="80" value="20">
-<label class="chk"><input type="checkbox" id="zgHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="settled">
 <h2>Photos</h2>
@@ -2189,7 +2138,6 @@ about this one.</textarea>
 <label>Darken <span class="val" id="zhDimV"></span></label><input type="range" id="zhDim" min="0" max="70" value="0">
 <label>Pale mist behind the words <span class="val" id="zhTopV"></span></label><input type="range" id="zhTop" min="0" max="100" value="78">
 <label>Dark shade at the bottom <span class="val" id="zhLowV"></span></label><input type="range" id="zhLow" min="0" max="100" value="30">
-<label class="chk"><input type="checkbox" id="zhHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="beloved">
 <h2>Photos</h2>
@@ -2215,7 +2163,6 @@ about this one.</textarea>
 <label>Darken <span class="val" id="ziDimV"></span></label><input type="range" id="ziDim" min="0" max="70" value="0">
 <label>Pale sky behind the words <span class="val" id="ziTopV"></span></label><input type="range" id="ziTop" min="0" max="100" value="78">
 <label>Grain of this design <span class="val" id="ziGrainV"></span></label><input type="range" id="ziGrain" min="0" max="100" value="30">
-<label class="chk"><input type="checkbox" id="ziHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="alwaysyours">
 <h2>Photos</h2>
@@ -2240,7 +2187,6 @@ about this one.</textarea>
 <label>Darken <span class="val" id="zjDimV"></span></label><input type="range" id="zjDim" min="0" max="70" value="0">
 <label>Line around the photo <span class="val" id="zjLineV"></span></label><input type="range" id="zjLine" min="0" max="10" value="3">
 <label>Round corners of the photo <span class="val" id="zjRoundV"></span></label><input type="range" id="zjRound" min="0" max="80" value="0">
-<label class="chk"><input type="checkbox" id="zjHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="woodland">
 <h2>Photos</h2>
@@ -2265,7 +2211,6 @@ about this one.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="zkBgOn" checked> Hazy green leaves (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zkDimV"></span></label><input type="range" id="zkDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="zkHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="firstdance">
 <h2>Photos</h2>
@@ -2295,7 +2240,6 @@ about this one.</textarea>
 <label>Round corners of the photo <span class="val" id="zlRoundV"></span></label><input type="range" id="zlRound" min="0" max="80" value="66">
 <label>Shadow around the photo <span class="val" id="zlShadowV"></span></label><input type="range" id="zlShadow" min="0" max="100" value="45">
 <label>Grain of this design <span class="val" id="zlGrainV"></span></label><input type="range" id="zlGrain" min="0" max="100" value="30">
-<label class="chk"><input type="checkbox" id="zlHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="tornsong">
 <h2>Photos</h2>
@@ -2325,7 +2269,6 @@ about this one.</textarea>
 <label>Pale light behind dark handwriting <span class="val" id="zmHaloV"></span></label><input type="range" id="zmHalo" min="0" max="100" value="70">
 <label>How solid the card is <span class="val" id="zmGlassV"></span></label><input type="range" id="zmGlass" min="20" max="100" value="97">
 <label>Played part of the song when still % <span class="val" id="zmPlayedV"></span></label><input type="range" id="zmPlayed" min="0" max="100" value="68">
-<label class="chk"><input type="checkbox" id="zmHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="cropframe">
 <h2>Photos</h2>
@@ -2350,7 +2293,6 @@ about this one.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="znBgOn" checked> Black paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="znDimV"></span></label><input type="range" id="znDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="znHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="nowplaying">
 <h2>Photos</h2>
@@ -2396,7 +2338,6 @@ about this one.</textarea>
 <label>Darken <span class="val" id="zoDimV"></span></label><input type="range" id="zoDim" min="0" max="70" value="0">
 <label>Played part of the song when still % <span class="val" id="zoPlayedV"></span></label><input type="range" id="zoPlayed" min="0" max="100" value="25">
 <label>Slate and dust on the card <span class="val" id="zoDustV"></span></label><input type="range" id="zoDust" min="0" max="100" value="100">
-<label class="chk"><input type="checkbox" id="zoHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="memories">
 <h2>Photos</h2>
@@ -2444,7 +2385,6 @@ home with you</textarea>
 <label>Darken <span class="val" id="zpDimV"></span></label><input type="range" id="zpDim" min="0" max="70" value="0">
 <label>Played part of the song when still % <span class="val" id="zpPlayedV"></span></label><input type="range" id="zpPlayed" min="0" max="100" value="95">
 <label>Old film dust and scratches <span class="val" id="zpDustV"></span></label><input type="range" id="zpDust" min="0" max="100" value="70">
-<label class="chk"><input type="checkbox" id="zpHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="safetypin">
 <h2>Photos</h2>
@@ -2476,7 +2416,6 @@ FARAH</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="zqBgOn" checked> White paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zqDimV"></span></label><input type="range" id="zqDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="zqHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="nightsong">
 <h2>Photos</h2>
@@ -2514,7 +2453,6 @@ Than home, with you</textarea>
 <label class="chk"><input type="checkbox" id="zrBgOn" checked> Black paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zrDimV"></span></label><input type="range" id="zrDim" min="0" max="70" value="0">
 <label>Played part of the song when still % <span class="val" id="zrPlayedV"></span></label><input type="range" id="zrPlayed" min="0" max="100" value="35">
-<label class="chk"><input type="checkbox" id="zrHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="daysong">
 <h2>Photos</h2>
@@ -2552,7 +2490,6 @@ Than home, with you</textarea>
 <label class="chk"><input type="checkbox" id="zsBgOn" checked> White paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zsDimV"></span></label><input type="range" id="zsDim" min="0" max="70" value="0">
 <label>Played part of the song when still % <span class="val" id="zsPlayedV"></span></label><input type="range" id="zsPlayed" min="0" max="100" value="35">
-<label class="chk"><input type="checkbox" id="zsHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="fourtrack">
 <h2>Photos</h2>
@@ -2584,7 +2521,6 @@ Than home, with you</textarea>
 <label class="chk"><input type="checkbox" id="ztBgOn" checked> Black paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ztDimV"></span></label><input type="range" id="ztDim" min="0" max="70" value="0">
 <label>Played part of the song when still % <span class="val" id="ztPlayedV"></span></label><input type="range" id="ztPlayed" min="0" max="100" value="35">
-<label class="chk"><input type="checkbox" id="ztHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="sunwall">
 <h2>Photos</h2>
@@ -2613,7 +2549,6 @@ Aiman &amp; Farah</textarea>
 <label>Darken <span class="val" id="zuDimV"></span></label><input type="range" id="zuDim" min="0" max="70" value="0">
 <label>Played part of the song when still % <span class="val" id="zuPlayedV"></span></label><input type="range" id="zuPlayed" min="0" max="100" value="35">
 <label>How solid the panels are <span class="val" id="zuGlassV"></span></label><input type="range" id="zuGlass" min="10" max="100" value="62">
-<label class="chk"><input type="checkbox" id="zuHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="redsong">
 <h2>Photos</h2>
@@ -2638,7 +2573,6 @@ Aiman &amp; Farah</textarea>
 <label class="chk"><input type="checkbox" id="zvBgOn" checked> White paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zvDimV"></span></label><input type="range" id="zvDim" min="0" max="70" value="0">
 <label>Played part of the song when still % <span class="val" id="zvPlayedV"></span></label><input type="range" id="zvPlayed" min="0" max="100" value="60">
-<label class="chk"><input type="checkbox" id="zvHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="quietsong">
 <h2>Photos</h2>
@@ -2668,7 +2602,6 @@ Aiman &amp; Farah</textarea>
 <label class="chk"><input type="checkbox" id="zwBgOn" checked> Warm grey paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zwDimV"></span></label><input type="range" id="zwDim" min="0" max="70" value="0">
 <label>Played part of the song when still % <span class="val" id="zwPlayedV"></span></label><input type="range" id="zwPlayed" min="0" max="100" value="4">
-<label class="chk"><input type="checkbox" id="zwHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="shoreline">
 <h2>Photos</h2>
@@ -2692,7 +2625,6 @@ Aiman &amp; Farah</textarea>
 <label>Darken <span class="val" id="zxDimV"></span></label><input type="range" id="zxDim" min="0" max="70" value="0">
 <label>Shadow under the print <span class="val" id="zxShadowV"></span></label><input type="range" id="zxShadow" min="0" max="100" value="35">
 <label>Grain of this design <span class="val" id="zxGrainV"></span></label><input type="range" id="zxGrain" min="0" max="100" value="45">
-<label class="chk"><input type="checkbox" id="zxHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="lotus">
 <h2>Photos</h2>
@@ -2718,7 +2650,6 @@ Aiman &amp; Farah</textarea>
 <label class="chk"><input type="checkbox" id="zyBgOn" checked> White lotus on paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zyDimV"></span></label><input type="range" id="zyDim" min="0" max="70" value="0">
 <label>Grain of this design <span class="val" id="zyGrainV"></span></label><input type="range" id="zyGrain" min="0" max="100" value="30">
-<label class="chk"><input type="checkbox" id="zyHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="postagegreen">
 <h2>Photos</h2>
@@ -2749,7 +2680,6 @@ Farah</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="zzBgOn" checked> Green paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="zzDimV"></span></label><input type="range" id="zzDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="zzHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="scattered">
 <h2>Photos</h2>
@@ -2776,7 +2706,6 @@ Farah</textarea>
 <label class="chk"><input type="checkbox" id="ygMat" checked> Pale border round the picture</label>
 <label>Border colour</label><input type="color" id="ygCard" value="#e9e9e9">
 <label>Darken <span class="val" id="ygDimV"></span></label><input type="range" id="ygDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ygHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="instantprint">
 <h2>Photos</h2>
@@ -2799,7 +2728,6 @@ Farah</textarea>
 <label>Warm old-photo tint <span class="val" id="yhTintV"></span></label><input type="range" id="yhTint" min="0" max="60" value="12">
 <label>Shadow under the print <span class="val" id="yhShadowV"></span></label><input type="range" id="yhShadow" min="0" max="100" value="35">
 <label>Grain of this design <span class="val" id="yhGrainV"></span></label><input type="range" id="yhGrain" min="0" max="100" value="25">
-<label class="chk"><input type="checkbox" id="yhHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="reactions">
 <h2>Photos</h2>
@@ -2827,7 +2755,6 @@ Farah</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yiBgOn" checked> Blurred night (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="yiDimV"></span></label><input type="range" id="yiDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="yiHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="tiltedit">
 <h2>Photos</h2>
@@ -2856,7 +2783,6 @@ Farah</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yjBgOn" checked> Black paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="yjDimV"></span></label><input type="range" id="yjDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="yjHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="tallcrop">
 <h2>Photos</h2>
@@ -2883,7 +2809,6 @@ Farah</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ykBgOn" checked> Black paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ykDimV"></span></label><input type="range" id="ykDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ykHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="heartwall">
 <h2>Photos</h2>
@@ -2927,7 +2852,6 @@ Farah</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ylBgOn" checked> White with a soft grey heart (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ylDimV"></span></label><input type="range" id="ylDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ylHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="threepanel">
 <h2>Photos</h2>
@@ -2958,7 +2882,6 @@ Farah</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ymBgOn" checked> Grey-green page (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ymDimV"></span></label><input type="range" id="ymDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ymHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="brushday">
 <h2>Photos</h2>
@@ -2994,7 +2917,6 @@ for all the days still to come.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ynBgOn" checked> Misty field (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ynDimV"></span></label><input type="range" id="ynDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ynHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="sidestory">
 <h2>Photos</h2>
@@ -3024,7 +2946,6 @@ for all the days still to come.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yoBgOn" checked> White paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="yoDimV"></span></label><input type="range" id="yoDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="yoHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="bridgequote">
 <h2>Photos</h2>
@@ -3056,7 +2977,6 @@ for all the days still to come.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ypBgOn" checked> Forest path (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ypDimV"></span></label><input type="range" id="ypDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ypHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="serendipity">
 <h2>Photos</h2>
@@ -3087,7 +3007,6 @@ for all the days still to come.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yqBgOn" checked> Blurred garden (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="yqDimV"></span></label><input type="range" id="yqDim" min="0" max="70" value="30">
-<label class="chk"><input type="checkbox" id="yqHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="soultied">
 <h2>Photos</h2>
@@ -3122,7 +3041,6 @@ and today we write our favourite one</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yrBgOn" checked> Blurred river valley (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="yrDimV"></span></label><input type="range" id="yrDim" min="0" max="70" value="12">
-<label class="chk"><input type="checkbox" id="yrHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="lovebook">
 <h2>Photos</h2>
@@ -3158,7 +3076,6 @@ and today we write our favourite one</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ysBgOn" checked> White paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ysDimV"></span></label><input type="range" id="ysDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ysHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="saidyes">
 <h2>Photos</h2>
@@ -3185,7 +3102,6 @@ and today we write our favourite one</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ytBgOn" checked> Dark speckled paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ytDimV"></span></label><input type="range" id="ytDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ytHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="meadownote">
 <h2>Photos</h2>
@@ -3219,7 +3135,6 @@ i am already home with you...”</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yuBgOn" checked> Misty meadow (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="yuDimV"></span></label><input type="range" id="yuDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="yuHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="onemonth">
 <h2>Photos</h2>
@@ -3257,7 +3172,6 @@ i am already home with you...”</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yvBgOn" checked> Soft dark blur when there is no background photo</label>
 <label>Darken <span class="val" id="yvDimV"></span></label><input type="range" id="yvDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="yvHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="weeksongs">
 <h2>Photos</h2>
@@ -3303,7 +3217,6 @@ always</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="ywBgOn" checked> Black paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="ywDimV"></span></label><input type="range" id="ywDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="ywHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="lightedit">
 <h2>Photos</h2>
@@ -3335,7 +3248,6 @@ always</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yxBgOn" checked> Dark screen (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="yxDimV"></span></label><input type="range" id="yxDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="yxHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="toptracks">
 <h2>Photos</h2>
@@ -3393,7 +3305,6 @@ All for You</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yyBgOn" checked> White paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="yyDimV"></span></label><input type="range" id="yyDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="yyHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="endlessly">
 <h2>Photos</h2>
@@ -3423,7 +3334,6 @@ thing I ever did.”</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="yzBgOn" checked> Beige paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="yzDimV"></span></label><input type="range" id="yzDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="yzHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="infinity">
 <h2>Photos</h2>
@@ -3456,7 +3366,6 @@ thing I ever did.”</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qaBgOn" checked> Grey paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="qaDimV"></span></label><input type="range" id="qaDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qaHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="shorewalk">
 <h2>Photos</h2>
@@ -3483,7 +3392,6 @@ thing I ever did.”</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qbBgOn" checked> Quiet beach when there is no background photo</label>
 <label>Darken <span class="val" id="qbDimV"></span></label><input type="range" id="qbDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qbHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="journeylove">
 <h2>Photos</h2>
@@ -3509,7 +3417,6 @@ thing I ever did.”</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qcBgOn" checked> Grey-blue sea when there is no background photo</label>
 <label>Darken <span class="val" id="qcDimV"></span></label><input type="range" id="qcDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qcHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="yearslove">
 <h2>Photos</h2>
@@ -3549,7 +3456,6 @@ thing I ever did.”</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qdBgOn" checked> Pale sea when there is no background photo</label>
 <label>Darken <span class="val" id="qdDimV"></span></label><input type="range" id="qdDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qdHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="favplace">
 <h2>Photos</h2>
@@ -3577,7 +3483,6 @@ PLACE</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qeBgOn" checked> Pale paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="qeDimV"></span></label><input type="range" id="qeDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qeHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="quietnames">
 <h2>Photos</h2>
@@ -3601,7 +3506,6 @@ PLACE</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qfBgOn" checked> Charcoal (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="qfDimV"></span></label><input type="range" id="qfDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qfHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="bluedusk">
 <h2>Photos</h2>
@@ -3632,7 +3536,6 @@ PLACE</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qgBgOn" checked> Blue evening sky when there is no background photo</label>
 <label>Darken <span class="val" id="qgDimV"></span></label><input type="range" id="qgDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qgHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="twoprofiles">
 <h2>Photos</h2>
@@ -3665,7 +3568,6 @@ one long road”</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qhBgOn" checked> Cream paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="qhDimV"></span></label><input type="range" id="qhDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qhHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="sidestill">
 <h2>Photos</h2>
@@ -3705,7 +3607,6 @@ June 2026, the hills</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qiBgOn" checked> Grass (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="qiDimV"></span></label><input type="range" id="qiDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qiHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="saymarried">
 <h2>Photos</h2>
@@ -3732,7 +3633,6 @@ COME AND BEGIN THIS NEW LIFE WITH US.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qjBgOn" checked> Evening field when there is no background photo</label>
 <label>Darken <span class="val" id="qjDimV"></span></label><input type="range" id="qjDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qjHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="memoryprints">
 <h2>Photos</h2>
@@ -3775,7 +3675,6 @@ you</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qkBgOn" checked> Soft paper (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="qkDimV"></span></label><input type="range" id="qkDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qkHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="weddingedition">
 <h2>Photos</h2>
@@ -3802,7 +3701,6 @@ LANGKAWI, MALAYSIA</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qlBgOn" checked> Warm hall when there is no background photo</label>
 <label>Darken <span class="val" id="qlDimV"></span></label><input type="range" id="qlDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qlHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="plaque">
 <h2>Photos</h2>
@@ -3841,7 +3739,6 @@ AND FARAH</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qmBgOn" checked> Plain page (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="qmDimV"></span></label><input type="range" id="qmDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qmHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="yeswedo">
 <h2>Photos</h2>
@@ -3892,7 +3789,6 @@ FLOWER GIRL: MAYA SOFEA • RING BEARER: ISAAC IMRAN •</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qnBgOn" checked> Pale lake when there is no background photo</label>
 <label>Darken <span class="val" id="qnDimV"></span></label><input type="range" id="qnDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qnHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="dateposter">
 <h2>Photos</h2>
@@ -3940,7 +3836,6 @@ FLOWER GIRL: MAYA SOFEA • RING BEARER: ISAAC IMRAN •</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qoBgOn" checked> Deep green when there is no background photo</label>
 <label>Darken <span class="val" id="qoDimV"></span></label><input type="range" id="qoDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qoHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="nextchapter">
 <h2>Photos</h2>
@@ -3986,7 +3881,6 @@ FLOWER GIRL: MAYA SOFEA • RING BEARER: ISAAC IMRAN •</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="qpBgOn" checked> Evening hills when there is no background photo</label>
 <label>Darken <span class="val" id="qpDimV"></span></label><input type="range" id="qpDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="qpHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="calla">
 <h2>Photos</h2>
@@ -4022,7 +3916,6 @@ FLOWER GIRL: MAYA SOFEA • RING BEARER: ISAAC IMRAN •</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="clBgOn" checked> White lily with two rings (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="clDimV"></span></label><input type="range" id="clDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="clHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="velvet">
 <h2>Photos</h2>
@@ -4057,7 +3950,6 @@ frames.</textarea>
 <h2>Background</h2>
 <label class="chk"><input type="checkbox" id="rvBgOn" checked> Burgundy rose velvet (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="rvDimV"></span></label><input type="range" id="rvDim" min="0" max="70" value="0">
-<label class="chk"><input type="checkbox" id="rvHandle"> Also show the @handle (its settings are below)</label>
 </div>
 <div data-for="chapter">
 <h2>Photo</h2>
@@ -4661,7 +4553,7 @@ peace into our hearts</textarea>
 </div>
 <div class="notSig">
 <h2>Handle</h2>
-<label class="chk"><input type="checkbox" id="showHandle" checked> Show handle on this frame</label>
+<label class="chk"><input type="checkbox" id="showHandle" checked> Show my @handle on this design</label>
 <label>Handle text</label><input type="text" id="handle" value="@YOURHANDLE">
 <label>Handle size <span class="val" id="handleSizeV"></span></label>
 <input type="range" id="handleSize" min="12" max="90" value="30">
@@ -4671,6 +4563,7 @@ peace into our hearts</textarea>
 <option value="bottom">Bottom</option><option value="top">Top</option></select></div>
 <div><label>Colour</label><input type="color" id="handleColor" value="#ffffff"></div>
 </div>
+<label class="chk"><input type="checkbox" id="handleAuto" checked> Colour that fits the design</label>
 <label>Distance from edge <span class="val" id="handleEdgeV"></span></label>
 <input type="range" id="handleEdge" min="20" max="400" value="139">
 <label>Slide along the edge <span class="val" id="handleShiftV"></span></label>
@@ -4782,7 +4675,7 @@ Google fonts need internet.</div>
 </div>
 <div id="saveModal"><img id="saveImg" alt="Your photo"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=124"></script>
-<script src="editor.js?v=124"></script>
+<script src="frames.js?v=125"></script>
+<script src="editor.js?v=125"></script>
 </body>
 </html>

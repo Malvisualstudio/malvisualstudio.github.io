@@ -14,7 +14,7 @@
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@300;400;500;600;700&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;0,700;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="ui.css?v=126">
+<link rel="stylesheet" href="ui.css?v=127">
 </head>
 <body>
 <header id="topbar">
@@ -4069,6 +4069,214 @@ TURN INTO THE LONG WAY HOME.</textarea>
 <label class="chk"><input type="checkbox" id="qvBgOn" checked> Sage green page (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="qvDimV"></span></label><input type="range" id="qvDim" min="0" max="70" value="0">
 </div>
+<div data-for="nightglow">
+<h2>Photos</h2>
+<label>Photo 1 (wide, top)</label><input type="file" id="raPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (wide, bottom)</label><input type="file" id="raPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="raGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Words between the photos</label><textarea id="raText1" rows="3">AN EVENING OF SOFT LIGHT, WARM HANDS AND QUIET THANKS, AS WE BEGIN OUR FOREVER WITH HEARTS FULL OF LOVE AND PROMISES MADE TO LAST. HERE IS TO EVERY ROAD WE WILL WALK TOGETHER.</textarea>
+<label>Font</label><select id="raFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option selected>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option><option>Poiret One</option></select>
+<label>Big words size % <span class="val" id="raTitleV"></span></label><input type="range" id="raTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="raSmallV"></span></label><input type="range" id="raSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="raColor" value="#d6d2c6">
+<label>Page colour</label><input type="color" id="raCard" value="#1c1f18">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="raSizeV"></span></label><input type="range" id="raSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="raXV"></span></label><input type="range" id="raX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="raYV"></span></label><input type="range" id="raY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="raEdgeV"></span></label><input type="range" id="raEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="raEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="raRoundV"></span></label><input type="range" id="raRound" min="0" max="60" value="0">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="raBgOn" checked> Dark page (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="raDimV"></span></label><input type="range" id="raDim" min="0" max="70" value="0">
+</div>
+<div data-for="inyourheart">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="rbPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo in front</label><input type="file" id="rbPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="rbGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Small title</label><input type="text" id="rbText1" value="IN YOUR">
+<label>Big title</label><input type="text" id="rbText2" value="Heart">
+<label>Your letter</label><textarea id="rbText3" rows="3">Somewhere between a first hello and a thousand small days, two people learned to find each other. Now they carry a promise meant to last for years. May love stay at home in your hearts, light your way, and remind you every morning why you said yes. Here is to a story written by love itself.</textarea>
+<label>Studio name or @handle</label><input type="text" id="rbText4" value="@yourstudio">
+<label>Small title font</label><select id="rbFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option selected>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option><option>Poiret One</option></select>
+<label>Big title font</label><select id="rbFont2"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option>Allura</option><option>Marck Script</option><option>Nothing You Could Do</option><option>Waterfall</option><option>Imperial Script</option><option selected>Pinyon Script</option><option>Herr Von Muellerhoff</option><option>Monsieur La Doulaise</option><option>Oooh Baby</option></select>
+<label>Letter font</label><select id="rbFont3"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option selected>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option><option>Poiret One</option></select>
+<label>Big words size % <span class="val" id="rbTitleV"></span></label><input type="range" id="rbTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="rbSmallV"></span></label><input type="range" id="rbSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="rbColor" value="#ffffff">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="rbSizeV"></span></label><input type="range" id="rbSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="rbXV"></span></label><input type="range" id="rbX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="rbYV"></span></label><input type="range" id="rbY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="rbEdgeV"></span></label><input type="range" id="rbEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="rbEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="rbRoundV"></span></label><input type="range" id="rbRound" min="0" max="60" value="0">
+<label>Film grain on the background <span class="val" id="rbGrainV"></span></label><input type="range" id="rbGrain" min="0" max="100" value="45">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="rbMix" checked> Background photo in black & white</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="rbBgOn" checked> Soft grey when there is no background photo</label>
+<label>Darken <span class="val" id="rbDimV"></span></label><input type="range" id="rbDim" min="0" max="70" value="0">
+</div>
+<div data-for="loveforever">
+<h2>Photos</h2>
+<label>Photo 1 (wide, on top)</label><input type="file" id="rcPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (left)</label><input type="file" id="rcPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (right)</label><input type="file" id="rcPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="rcGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>First word</label><input type="text" id="rcText1" value="LOVE">
+<label>Small word between</label><input type="text" id="rcText2" value="and">
+<label>Last word</label><input type="text" id="rcText3" value="FOREVER">
+<label>Your letter</label><textarea id="rcText4" rows="3">I KNOW WE WILL BE TOGETHER, TODAY AND ALWAYS. YOU LOVED ME ON MY BEST DAYS AND MY HARDEST ONES, YOU MAKE THE ORDINARY FEEL LIKE A GIFT, AND EVERY MORNING YOUR SMILE TELLS ME I AM HOME. I LOVE YOU, ALWAYS.</textarea>
+<label>Title font</label><select id="rcFont"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option selected>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option><option>Poiret One</option></select>
+<label>Small word font</label><select id="rcFont2"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option selected>Allura</option><option>Marck Script</option><option>Nothing You Could Do</option><option>Waterfall</option><option>Imperial Script</option><option>Pinyon Script</option><option>Herr Von Muellerhoff</option><option>Monsieur La Doulaise</option><option>Oooh Baby</option></select>
+<label>Letter font</label><select id="rcFont3"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option selected>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option><option>Poiret One</option></select>
+<label>Big words size % <span class="val" id="rcTitleV"></span></label><input type="range" id="rcTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="rcSmallV"></span></label><input type="range" id="rcSmall" min="60" max="200" value="100">
+<label>Title colour</label><input type="color" id="rcColor" value="#f7f3ee">
+<label>Letter colour</label><input type="color" id="rcInk" value="#6d655f">
+<label>Lines colour</label><input type="color" id="rcAccent" value="#b3a89f">
+<label>Page colour</label><input type="color" id="rcCard" value="#f7f5f3">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="rcSizeV"></span></label><input type="range" id="rcSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="rcXV"></span></label><input type="range" id="rcX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="rcYV"></span></label><input type="range" id="rcY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="rcEdgeV"></span></label><input type="range" id="rcEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="rcEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="rcRoundV"></span></label><input type="range" id="rcRound" min="0" max="60" value="0">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="rcLines" checked> Short lines above and below</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="rcBgOn" checked> Plain page (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="rcDimV"></span></label><input type="range" id="rcDim" min="0" max="70" value="0">
+</div>
+<div data-for="emotions">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="rdPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (right, top)</label><input type="file" id="rdPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (right, bottom)</label><input type="file" id="rdPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="rdGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Big word</label><input type="text" id="rdText1" value="Emotions">
+<label>Your story</label><textarea id="rdText2" rows="3">Isn't it funny how one afternoon can hold a whole lifetime? A laugh, a hand that finds yours, the light falling just right through the trees. Years from now we will come back to this day and find ourselves here again, a little younger, a little shy, and completely in love.</textarea>
+<label>Big word font</label><select id="rdFont"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option>Mrs Saint Delafield</option><option>WindSong</option><option selected>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option>Allura</option><option>Marck Script</option><option>Nothing You Could Do</option><option>Waterfall</option><option>Imperial Script</option><option>Pinyon Script</option><option>Herr Von Muellerhoff</option><option>Monsieur La Doulaise</option><option>Oooh Baby</option></select>
+<label>Story font</label><select id="rdFont2"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option selected>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option><option>Poiret One</option></select>
+<label>Big words size % <span class="val" id="rdTitleV"></span></label><input type="range" id="rdTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="rdSmallV"></span></label><input type="range" id="rdSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="rdColor" value="#ffffff">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="rdSizeV"></span></label><input type="range" id="rdSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="rdXV"></span></label><input type="range" id="rdX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="rdYV"></span></label><input type="range" id="rdY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="rdEdgeV"></span></label><input type="range" id="rdEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="rdEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="rdRoundV"></span></label><input type="range" id="rdRound" min="0" max="60" value="0">
+<label>Shade behind the words <span class="val" id="rdFootV"></span></label><input type="range" id="rdFoot" min="0" max="90" value="35">
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="rdBgOn" checked> Soft olive when there is no background photo</label>
+<label>Darken <span class="val" id="rdDimV"></span></label><input type="range" id="rdDim" min="0" max="70" value="0">
+</div>
+<div data-for="loveofmylife">
+<h2>Photos</h2>
+<label>Photo 1 (tall, left)</label><input type="file" id="rePhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (framed, right)</label><input type="file" id="rePhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="reGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Title</label><input type="text" id="reText1" value="Love of my life">
+<label>Your quote</label><textarea id="reText2" rows="3">“Before our forever begins, let us hold close the love that carried us here.
+Every smile, every glance, every small moment
+has become part of our story. Two hearts, one road,
+and a lifetime of memories waiting for us.”</textarea>
+<label>Title font</label><select id="reFont"><option>Square Peg</option><option>Kristi</option><option>Inspiration</option><option>Send Flowers</option><option>Mr De Haviland</option><option>Mrs Saint Delafield</option><option>WindSong</option><option>Sacramento</option><option>Alex Brush</option><option>Great Vibes</option><option>Allura</option><option>Marck Script</option><option>Nothing You Could Do</option><option>Waterfall</option><option>Imperial Script</option><option>Pinyon Script</option><option>Herr Von Muellerhoff</option><option>Monsieur La Doulaise</option><option selected>Oooh Baby</option></select>
+<label>Quote font</label><select id="reFont2"><option>Nunito</option><option>Inter</option><option selected>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option>Outfit</option><option>Belleza</option><option>Libre Baskerville</option><option>Aboreto</option><option>Gilda Display</option><option>Old Standard TT</option><option>EB Garamond</option><option>Playfair Display</option><option>Poiret One</option></select>
+<label>Big words size % <span class="val" id="reTitleV"></span></label><input type="range" id="reTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="reSmallV"></span></label><input type="range" id="reSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="reColor" value="#ffffff">
+<label>Panel colour</label><input type="color" id="reCard" value="#3c4733">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="reSizeV"></span></label><input type="range" id="reSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="reXV"></span></label><input type="range" id="reX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="reYV"></span></label><input type="range" id="reY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="reEdgeV"></span></label><input type="range" id="reEdge" min="0" max="30" value="10">
+<label>Edge colour</label><input type="color" id="reEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="reRoundV"></span></label><input type="range" id="reRound" min="0" max="60" value="0">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="reLines" checked> Thin line between photo and panel</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="reBgOn" checked> Olive panel (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="reDimV"></span></label><input type="range" id="reDim" min="0" max="70" value="0">
+</div>
+<div data-for="silverleaves">
+<h2>Photos</h2>
+<label>Photo 1 (top left)</label><input type="file" id="rfPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (top right)</label><input type="file" id="rfPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (wide)</label><input type="file" id="rfPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="rfGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Quote</label><textarea id="rfText1" rows="3">“Every road I ever walked was leading me
+here, to you, to this quiet forever.”</textarea>
+<label>Your names</label><input type="text" id="rfText2" value="AIMAN &amp; FARAH">
+<label>Quote font</label><select id="rfFont"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option selected>Source Sans 3</option><option>Outfit</option><option>Belleza</option><option>Libre Baskerville</option><option>Aboreto</option><option>Gilda Display</option><option>Old Standard TT</option><option>EB Garamond</option><option>Playfair Display</option><option>Poiret One</option></select>
+<label>Names font</label><select id="rfFont2"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option><option selected>Poiret One</option></select>
+<label>Big words size % <span class="val" id="rfTitleV"></span></label><input type="range" id="rfTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="rfSmallV"></span></label><input type="range" id="rfSmall" min="60" max="200" value="100">
+<label>Words colour</label><input type="color" id="rfColor" value="#9a9a97">
+<label>Page colour</label><input type="color" id="rfCard" value="#ebebe9">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="rfSizeV"></span></label><input type="range" id="rfSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="rfXV"></span></label><input type="range" id="rfX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="rfYV"></span></label><input type="range" id="rfY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="rfEdgeV"></span></label><input type="range" id="rfEdge" min="0" max="30" value="0">
+<label>Edge colour</label><input type="color" id="rfEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="rfRoundV"></span></label><input type="range" id="rfRound" min="0" max="60" value="0">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="rfProps" checked> Silver leaves</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="rfBgOn" checked> Pale grey page (your own background photo/video replaces it)</label>
+<label>Darken <span class="val" id="rfDimV"></span></label><input type="range" id="rfDim" min="0" max="70" value="0">
+</div>
+<div data-for="twohearts">
+<h2>Photos</h2>
+<label>Background photo or video</label><input type="file" id="rgPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 2 (big, middle)</label><input type="file" id="rgPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 3 (left)</label><input type="file" id="rgPhoto3" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label>Photo 4 (right)</label><input type="file" id="rgPhoto4" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
+<label class="chk"><input type="checkbox" id="rgGray"> Black &amp; white photos (all)</label>
+<h2>Text</h2>
+<label>Title</label><input type="text" id="rgText1" value="Two Hearts, One Story">
+<label>Your wish</label><textarea id="rgText2" rows="3">“May your days together be patient and kind,
+full of small jokes, long talks and warm tea.
+Love each other gently, and grow side by side
+like two trees sharing the same sky.”</textarea>
+<label>Studio name or @handle</label><input type="text" id="rgText3" value="@yourstudio">
+<label>Title font</label><select id="rgFont"><option>Nunito</option><option>Inter</option><option>Montserrat</option><option>Jost</option><option>Poppins</option><option>Open Sans</option><option>Arimo</option><option>Urbanist</option><option>Source Sans 3</option><option selected>Outfit</option><option>Belleza</option><option>Libre Baskerville</option><option>Aboreto</option><option>Gilda Display</option><option>Old Standard TT</option><option>EB Garamond</option><option>Playfair Display</option><option>Poiret One</option></select>
+<label>Words font</label><select id="rgFont2"><option>Federo</option><option>Elsie</option><option>Bodoni Moda</option><option>Kotta One</option><option>Marcellus</option><option>Italiana</option><option selected>Playfair Display</option><option>Cormorant Garamond</option><option>EB Garamond</option><option>Source Serif 4</option><option>Viaoda Libre</option><option>Cinzel</option><option>Sorts Mill Goudy</option><option>Gilda Display</option><option>Libre Caslon Text</option><option>Libre Baskerville</option><option>Old Standard TT</option><option>Abril Fatface</option><option>Oranienbaum</option><option>Aboreto</option><option>Belleza</option><option>Poiret One</option></select>
+<label>Big words size % <span class="val" id="rgTitleV"></span></label><input type="range" id="rgTitle" min="40" max="160" value="100">
+<label>Small words size % <span class="val" id="rgSmallV"></span></label><input type="range" id="rgSmall" min="60" max="200" value="100">
+<label>Title and rings colour</label><input type="color" id="rgColor" value="#141211">
+<label>Wish colour</label><input type="color" id="rgInk" value="#3a3330">
+<label>Warm glow colour</label><input type="color" id="rgAccent" value="#d6b6a6">
+<h2>Photo block</h2>
+<label>Size of everything % <span class="val" id="rgSizeV"></span></label><input type="range" id="rgSize" min="60" max="115" value="100">
+<label>Move everything left / right <span class="val" id="rgXV"></span></label><input type="range" id="rgX" min="-400" max="400" value="0">
+<label>Move everything up / down <span class="val" id="rgYV"></span></label><input type="range" id="rgY" min="-700" max="700" value="0">
+<label>Photo edge <span class="val" id="rgEdgeV"></span></label><input type="range" id="rgEdge" min="0" max="30" value="5">
+<label>Edge colour</label><input type="color" id="rgEdgeColor" value="#ffffff">
+<label>Round corners <span class="val" id="rgRoundV"></span></label><input type="range" id="rgRound" min="0" max="60" value="0">
+<label>Warm glow <span class="val" id="rgWarmV"></span></label><input type="range" id="rgWarm" min="0" max="100" value="80">
+<label>Film grain on the background <span class="val" id="rgGrainV"></span></label><input type="range" id="rgGrain" min="0" max="100" value="40">
+<h2>Details</h2>
+<label class="chk"><input type="checkbox" id="rgMix" checked> Background photo in black & white</label>
+<label class="chk"><input type="checkbox" id="rgRings" checked> Two rings above the title</label>
+<h2>Background</h2>
+<label class="chk"><input type="checkbox" id="rgBgOn" checked> Soft grey when there is no background photo</label>
+<label>Darken <span class="val" id="rgDimV"></span></label><input type="range" id="rgDim" min="0" max="70" value="0">
+</div>
 <div data-for="calla">
 <h2>Photos</h2>
 <label>Photo 1</label><input type="file" id="clPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
@@ -4862,7 +5070,7 @@ Google fonts need internet.</div>
 </div>
 <div id="saveModal"><img id="saveImg" alt="Your photo"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=126"></script>
-<script src="editor.js?v=126"></script>
+<script src="frames.js?v=127"></script>
+<script src="editor.js?v=127"></script>
 </body>
 </html>

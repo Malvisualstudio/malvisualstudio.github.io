@@ -53,7 +53,7 @@ h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: i
 .none { text-align: center; padding: 34px 0; }
 .thumb { position: relative; aspect-ratio: 9 / 16; border-radius: 16px; overflow: hidden; background: var(--card) center / cover no-repeat; transition: transform .25s ease; }
 .thumb canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
-body.ig .thumb:not(.land) { aspect-ratio: 4 / 5; } body.ig .thumb:not(.land) canvas { left: 50%; right: auto; width: auto; aspect-ratio: 9 / 16; transform: translateX(-50%); }
+body.ig .thumb:not(.land) { aspect-ratio: 4 / 5; }
 .sizes { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 18px auto 0; }
 .sizes p { width: 100%; margin: 0 0 2px; color: var(--muted); font-size: 13px; }
 .sizes button { min-height: 44px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); color: var(--muted); font: 500 14px/1.2 var(--ui); cursor: pointer; }
@@ -77,7 +77,7 @@ footer { margin-top: 56px; color: var(--muted); font-size: 13px; text-align: cen
 <h1>Wedding Frame <span>Template by malfpv_</span></h1>
 <p class="lead">Pick a template, add your photos or videos, then save it as a video.</p>
 <p class="count" id="count"></p>
-<div class="sizes" role="radiogroup" aria-label="Where will you post it?"><p>Where will you post it?</p><button type="button" role="radio" data-s="tiktok">TikTok<small>9:16 · 1080×1920</small></button><button type="button" role="radio" data-s="status">WhatsApp status<small>9:16 · 1080×1920</small></button><button type="button" role="radio" data-s="ig">Instagram<small>4:5 · 1080×1350</small></button></div>
+<div class="sizes" role="radiogroup" aria-label="Where will you post it?"><p>Where will you post it?</p><button type="button" role="radio" data-s="portrait">Portrait<small>9:16 · 1080×1920</small></button><button type="button" role="radio" data-s="ig">Instagram post<small>4:5 · 1080×1350</small></button></div>
 </header>
 <nav aria-label="Template type"><div class="switch">
 <a href="#story"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="11" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="13" width="7" height="8" rx="1.5"/><rect x="3" y="17" width="8" height="4" rx="1.5"/></svg><span><b>Story templates</b><small data-n="story">Video &amp; photo boxes</small></span></a>
@@ -101,9 +101,9 @@ footer { margin-top: 56px; color: var(--muted); font-size: 13px; text-align: cen
 <div class="grid"></div>
 <p class="about none" id="noFav" hidden>No favourites yet. Tap the heart on a template to keep it here.</p>
 </section>
-<footer>Pictures here are samples. Yours go in their place.<br>Saves as MP4 video or JPG photo: 1080 × 1920 for TikTok and WhatsApp status, 1080 × 1350 for Instagram.<p class="copy">© 2026 <b>malvisualstudio_</b> &amp; <b>malfpv_</b>. All rights reserved.</p></footer>
+<footer>Pictures here are samples. Yours go in their place.<br>Saves as MP4 video or JPG photo: portrait 1080 × 1920, or Instagram post 1080 × 1350.<p class="copy">© 2026 <b>malvisualstudio_</b> &amp; <b>malfpv_</b>. All rights reserved.</p></footer>
 </main>
-<script src="frames.js?v=128"></script>
-<script src="home.js?v=128"></script>
+<script src="frames.js?v=129"></script>
+<script src="home.js?v=129"></script>
 </body>
 </html>

@@ -129,7 +129,7 @@ button:disabled { opacity: .45; cursor: default; }
 .dlbtn { display: block; text-align: center; padding: 14px; border-radius: 12px; background: var(--accent); color: var(--ink); font-weight: 600; text-decoration: none; font-size: 15px; }
 #saveModal { position: fixed; inset: 0; background: #000d; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 20px; z-index: 60; text-align: center; }
 #saveModal img { max-height: 75vh; max-width: 90vw; background: conic-gradient(#555 25%, #444 0 50%, #555 0 75%, #444 0) 0 0/24px 24px; }
-body.mont #wrap { height: calc(100vh - 282px); height: calc(100dvh - 282px); }
+body.mont #wrap { height: calc(100vh - 326px); height: calc(100dvh - 326px); }
 #clipLine { flex: none; width: 100%; max-width: 900px; min-width: 0; }
 .clHead { display: flex; align-items: center; gap: 10px; margin: 0 2px 6px; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .clHead b { font-weight: 600; color: var(--fg); }
@@ -140,7 +140,11 @@ body.mont #wrap { height: calc(100vh - 282px); height: calc(100dvh - 282px); }
 .cl b, .cl span { position: relative; white-space: nowrap; font-weight: 600; text-shadow: 0 0 3px #000, 0 1px 2px #000; } .cl span { align-self: flex-end; }
 .cl em { position: absolute; inset: 0; display: grid; place-items: center; font-style: normal; font-size: 20px; font-weight: 400; color: var(--fg); }
 .cl.none, .cl.end { color: var(--muted); } .cl.none b, .cl.none span, .cl.end b, .cl.end span { text-shadow: none; }
-.cl.short span { color: #ffd27a; }
+.cl.own span { background: var(--accent); color: var(--ink); text-shadow: none; border-radius: 5px; padding: 0 4px; margin-right: -2px; }
+#clLen { display: flex; align-items: center; gap: 8px; padding: 0 2px; font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+#clLen b { min-width: 50px; font-weight: 600; } #clLen span { min-width: 42px; text-align: right; font-weight: 600; } #clLen input { flex: 1; min-width: 0; margin: 0; }
+#clLen button { flex: none; width: 40px; min-height: 40px; margin: 0; padding: 0; border-radius: 10px; font-size: 18px; line-height: 1; } #clLen button.auto { width: auto; padding: 0 10px; font-size: 13px; } #clLen button:disabled { opacity: .4; }
+.cl.short span { color: #ffd27a; } .cl.own.short span { color: var(--ink); background: #ffb347; }
 .cl.now::after, .cl.sel::after { content: ''; position: absolute; inset: 0; border: 2px solid var(--accent); border-radius: 10px; pointer-events: none; } .cl.sel::after { border-color: #fff; }
 .cl.now::before { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,.45); transform-origin: left; transform: scaleX(var(--p)); z-index: 1; } .cl.now b, .cl.now span { z-index: 2; }
 @media (max-width: 800px) {
@@ -150,7 +154,7 @@ body { display: block; height: auto; padding-bottom: calc(76px + env(safe-area-i
 #stage { position: sticky; top: 0; z-index: 6; justify-content: flex-start; gap: 8px; padding: 4px 12px 8px; background: var(--bg); }
 #wrap { height: 40vh; height: 40svh; width: auto; }
 body.sig #wrap { height: auto; width: 100%; }
-body.mont #wrap { height: 34vh; height: 34svh; }
+body.mont #wrap { height: 30vh; height: 30svh; }
 .stageBtns button { min-height: 40px; }
 #panel { display: block; border-right: 0; min-height: 75vh; }
 #tabs { position: sticky; top: var(--stageH, 50vh); z-index: 5; padding: 0 6px; }

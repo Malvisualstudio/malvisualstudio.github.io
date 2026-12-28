@@ -14,9 +14,9 @@
 <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bellefair&family=Tinos&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Inter:wght@300;400;500;600;700&family=MonteCarlo&family=Mea+Culpa&family=Open+Sans:ital,wght@0,400;0,700;1,400&family=Courier+Prime&family=Poiret+One&family=Arimo:wght@400;700&family=PT+Sans+Narrow:wght@400;700&family=Imperial+Script&family=WindSong:wght@400;500&family=Libre+Baskerville&family=Monsieur+La+Doulaise&family=Birthstone&family=Inspiration&family=Federo&family=Xanh+Mono&family=Mrs+Saint+Delafield&family=Mr+De+Haviland&family=Elsie&family=EB+Garamond:wght@500&family=Babylonica&family=Sacramento&family=Oooh+Baby&family=Satisfy&family=Kristi&family=Allison&family=Square+Peg&family=Mr+Dafoe&family=Herr+Von+Muellerhoff&family=Italiana&family=Bodoni+Moda:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Nothing+You+Could+Do&family=Reenie+Beanie&family=Homemade+Apple&family=Caveat:wght@500&family=Rock+Salt&family=Kalam:wght@400&family=Oswald:wght@600;700&family=Great+Vibes&family=Pinyon+Script&family=Parisienne&family=Allura&family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Cinzel:wght@400;500&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,700&family=Jost:wght@300;500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,300&family=Josefin+Sans:wght@500;600&family=Raleway:wght@500;600&family=Quicksand:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Beau+Rivage&family=EB+Garamond:ital,wght@0,400;0,500;1,600&family=Forum&family=Prata&family=Fraunces:wght@400&family=Urbanist:ital,wght@1,500;1,700&family=Instrument+Serif:ital@0;1&family=Libre+Caslon+Display&family=Elsie&family=Abhaya+Libre&family=Jost:wght@400&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Beau+Rivage&family=EB+Garamond:ital,wght@0,400;0,500;1,600&family=Forum&family=Prata&family=Fraunces:wght@400&family=Urbanist:ital,wght@1,500;1,700&family=Instrument+Serif:ital@0;1&family=Libre+Caslon+Display&family=Libre+Caslon+Condensed:wght@500&family=Wix+Madefor+Text:ital,wght@1,400&family=Elsie&family=Abhaya+Libre&family=Jost:wght@400&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,500&family=Josefin+Sans:ital,wght@0,400;1,700&family=Cormorant+Garamond:ital,wght@1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="ui.css?v=139">
+<link rel="stylesheet" href="ui.css?v=149">
 </head>
 <body>
 <header id="topbar">
@@ -4213,7 +4213,7 @@ and a lifetime of memories waiting for us.”</textarea>
 <label class="chk"><input type="checkbox" id="reBgOn" checked> Olive panel (your own background photo/video replaces it)</label>
 <label>Darken <span class="val" id="reDimV"></span></label><input type="range" id="reDim" min="0" max="70" value="0">
 </div>
-<div data-for="weddingrecap heirloomfilm grandday glimpse promisereel quietgrace">
+<div data-for="thevow reception weddingrecap heirloomfilm grandday glimpse promisereel quietgrace">
 <h2>Clips</h2>
 <label>Clip 1</label><input type="file" id="mgPhoto1" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
 <label>Clip 2</label><input type="file" id="mgPhoto2" accept="image/*,video/*,.heic,.heif,.hif,.mov,.m4v,.mkv,.avi,.wmv,.asf,.flv,.f4v,.3gp,.3g2,.mts,.m2ts,.ts,.mpg,.mpeg,.vob,.ogv,.dv,.mxf,.hevc,.tif,.tiff,.bmp,.avif,.jxl,.psd,.tga">
@@ -4262,6 +4262,70 @@ and a lifetime of memories waiting for us.”</textarea>
 <label>Bold word</label><input type="text" id="mgText9" value="studio">
 <label>Line under it</label><input type="text" id="mgText10" value="Wedding Content Creator">
 <label>Studio size <span class="val" id="mgStudioSizeV"></span></label><input type="range" id="mgStudioSize" min="60" max="220" value="100">
+</div>
+<div data-for="thevow">
+<h2>Names</h2>
+<div class="hint">Type your own words. Leave a box empty to hide that text.</div>
+<label>Name 1</label><input type="text" id="moText1" value="Hana">
+<label>Name 2</label><input type="text" id="moText2" value="Rayyan">
+<label>Names font</label><select id="moFont"><option>Libre Caslon Condensed</option><option>Beau Rivage</option><option>Forum</option><option>Prata</option><option>Bellefair</option><option>Belleza</option><option>Marcellus</option><option>Italiana</option><option>Gilda Display</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Cinzel</option><option>Aboreto</option><option>Viaoda Libre</option><option>Instrument Serif</option><option>Libre Caslon Display</option><option>Fraunces</option><option>Elsie</option><option>Abhaya Libre</option><option>EB Garamond</option><option>Cormorant Garamond</option><option>Federo</option><option>Poiret One</option><option>Montserrat</option><option>Jost</option><option>Urbanist</option><option>Josefin Sans</option><option>Poppins</option><option>Inter</option><option>Great Vibes</option><option>Pinyon Script</option><option>Alex Brush</option><option>Allura</option><option>Parisienne</option><option>MonteCarlo</option><option>Imperial Script</option><option>Style Script</option></select>
+<label>Small line 1</label><input type="text" id="moText3" value="One promise,">
+<label>Small line 2</label><input type="text" id="moText4" value="Always ours.">
+<label>Size <span class="val" id="moSizeV"></span></label><input type="range" id="moSize" min="60" max="250" value="100">
+<label>Left / right <span class="val" id="moXV"></span></label><input type="range" id="moX" min="-300" max="300" value="0">
+<label>Up / down <span class="val" id="moYV"></span></label><input type="range" id="moY" min="-700" max="300" value="0">
+<label>Text colour (all words)</label><input type="color" id="moColor" value="#ffffff">
+<label>Small words font</label><select id="moFont2"><option>Wix Madefor Text</option><option>Beau Rivage</option><option>Forum</option><option>Prata</option><option>Bellefair</option><option>Belleza</option><option>Marcellus</option><option>Italiana</option><option>Gilda Display</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Cinzel</option><option>Aboreto</option><option>Viaoda Libre</option><option>Instrument Serif</option><option>Libre Caslon Display</option><option>Fraunces</option><option>Elsie</option><option>Abhaya Libre</option><option>EB Garamond</option><option>Cormorant Garamond</option><option>Federo</option><option>Poiret One</option><option>Montserrat</option><option>Jost</option><option>Urbanist</option><option>Josefin Sans</option><option>Poppins</option><option>Inter</option><option>Great Vibes</option><option>Pinyon Script</option><option>Alex Brush</option><option>Allura</option><option>Parisienne</option><option>MonteCarlo</option><option>Imperial Script</option><option>Style Script</option></select>
+<h2>The long shot</h2>
+<div class="hint">One clip stays on screen for 9 seconds, from second 23. Use a video of 9 seconds or more, for example the vow. To hear the words, turn on the original sound in Music.</div>
+<label>Clip for the long shot</label><select id="moVow"><option value="auto">Auto (your longest video)</option><option value="1">Clip 1</option><option value="2">Clip 2</option><option value="3">Clip 3</option><option value="4">Clip 4</option><option value="5">Clip 5</option><option value="6">Clip 6</option><option value="7">Clip 7</option><option value="8">Clip 8</option><option value="9">Clip 9</option><option value="10">Clip 10</option><option value="11">Clip 11</option><option value="12">Clip 12</option><option value="13">Clip 13</option><option value="14">Clip 14</option><option value="15">Clip 15</option><option value="16">Clip 16</option><option value="17">Clip 17</option><option value="18">Clip 18</option><option value="19">Clip 19</option><option value="20">Clip 20</option><option value="21">Clip 21</option><option value="22">Clip 22</option><option value="23">Clip 23</option><option value="24">Clip 24</option></select>
+<h2>Captions</h2>
+<div class="hint">Small words that follow the voice. Press Enter for a second line.</div>
+<label>Caption 1</label><textarea id="moCap1" rows="2">today, in front of our families</textarea>
+<label>Caption 1 starts at second <span class="val" id="moAt1V"></span></label><input type="range" id="moAt1" min="0" max="58" step="0.05" value="3.5">
+<label>Caption 2</label><textarea id="moCap2" rows="2">we stand here together</textarea>
+<label>Caption 2 starts at second <span class="val" id="moAt2V"></span></label><input type="range" id="moAt2" min="0" max="58" step="0.05" value="7.1">
+<label>Caption 3</label><textarea id="moCap3" rows="2">I give you my heart</textarea>
+<label>Caption 3 starts at second <span class="val" id="moAt3V"></span></label><input type="range" id="moAt3" min="0" max="58" step="0.05" value="9.6">
+<label>Caption 4</label><textarea id="moCap4" rows="2">and every day that follows</textarea>
+<label>Caption 4 starts at second <span class="val" id="moAt4V"></span></label><input type="range" id="moAt4" min="0" max="58" step="0.05" value="12.8">
+<label>Caption 5</label><textarea id="moCap5" rows="2">in laughter and in rain,
+I will be yours</textarea>
+<label>Caption 5 starts at second <span class="val" id="moAt5V"></span></label><input type="range" id="moAt5" min="0" max="58" step="0.05" value="16.8">
+<label>Caption 6</label><textarea id="moCap6" rows="2">I take you just as you are</textarea>
+<label>Caption 6 starts at second <span class="val" id="moAt6V"></span></label><input type="range" id="moAt6" min="0" max="58" step="0.05" value="23">
+<label>Caption 7</label><textarea id="moCap7" rows="2">with all that I have
+and all that I will be</textarea>
+<label>Caption 7 starts at second <span class="val" id="moAt7V"></span></label><input type="range" id="moAt7" min="0" max="58" step="0.05" value="24.75">
+<label>Caption 8</label><textarea id="moCap8" rows="2">from this day,
+until forever</textarea>
+<label>Caption 8 starts at second <span class="val" id="moAt8V"></span></label><input type="range" id="moAt8" min="0" max="58" step="0.05" value="28.2">
+<label>Captions size <span class="val" id="moCapSizeV"></span></label><input type="range" id="moCapSize" min="60" max="220" value="100">
+<label>Captions up / down <span class="val" id="moCapYV"></span></label><input type="range" id="moCapY" min="-1100" max="300" value="0">
+<h2>Studio name (all through the video)</h2>
+<label>Name</label><input type="text" id="moText5" value="@yourstudio">
+<label>Studio size <span class="val" id="moMarkSizeV"></span></label><input type="range" id="moMarkSize" min="60" max="250" value="100">
+<label>Studio up / down <span class="val" id="moMarkYV"></span></label><input type="range" id="moMarkY" min="-1500" max="140" value="0">
+</div>
+<div data-for="reception">
+<h2>Studio name (all through the video)</h2>
+<div class="hint">Type your own words. Leave a box empty to hide that text.</div>
+<label>First word</label><input type="text" id="mnText1" value="Your">
+<label>Second word</label><input type="text" id="mnText2" value="Studio">
+<label>Size <span class="val" id="mnMarkSizeV"></span></label><input type="range" id="mnMarkSize" min="50" max="200" value="100">
+<label>Left / right <span class="val" id="mnMarkXV"></span></label><input type="range" id="mnMarkX" min="-300" max="300" value="0">
+<label>Up / down <span class="val" id="mnMarkYV"></span></label><input type="range" id="mnMarkY" min="-1600" max="80" value="0">
+<label>Text colour</label><input type="color" id="mnMark" value="#ffffff">
+<label>Script font</label><select id="mnFont"><option>Beau Rivage</option><option>Forum</option><option>Prata</option><option>Bellefair</option><option>Belleza</option><option>Marcellus</option><option>Italiana</option><option>Gilda Display</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Cinzel</option><option>Aboreto</option><option>Viaoda Libre</option><option>Instrument Serif</option><option>Libre Caslon Display</option><option>Fraunces</option><option>Elsie</option><option>Abhaya Libre</option><option>EB Garamond</option><option>Cormorant Garamond</option><option>Federo</option><option>Poiret One</option><option>Montserrat</option><option>Jost</option><option>Urbanist</option><option>Josefin Sans</option><option>Poppins</option><option>Inter</option><option>Great Vibes</option><option>Pinyon Script</option><option>Alex Brush</option><option>Allura</option><option>Parisienne</option><option>MonteCarlo</option><option>Imperial Script</option><option>Style Script</option></select>
+<label>Capital letters font</label><select id="mnFont2"><option>EB Garamond</option><option>Forum</option><option>Prata</option><option>Bellefair</option><option>Belleza</option><option>Marcellus</option><option>Italiana</option><option>Gilda Display</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Cinzel</option><option>Aboreto</option><option>Viaoda Libre</option><option>Instrument Serif</option><option>Libre Caslon Display</option><option>Fraunces</option><option>Elsie</option><option>Abhaya Libre</option><option>Cormorant Garamond</option><option>Federo</option><option>Poiret One</option><option>Montserrat</option><option>Jost</option><option>Urbanist</option><option>Josefin Sans</option><option>Poppins</option><option>Inter</option><option>Beau Rivage</option><option>Great Vibes</option><option>Pinyon Script</option><option>Alex Brush</option><option>Allura</option><option>Parisienne</option><option>MonteCarlo</option><option>Imperial Script</option><option>Style Script</option></select>
+<h2>Closing card</h2>
+<label>First word</label><input type="text" id="mnText3" value="Your">
+<label>Second word</label><input type="text" id="mnText4" value="Studio">
+<label>Size <span class="val" id="mnSizeV"></span></label><input type="range" id="mnSize" min="50" max="200" value="100">
+<label>Left / right <span class="val" id="mnXV"></span></label><input type="range" id="mnX" min="-300" max="300" value="0">
+<label>Up / down <span class="val" id="mnYV"></span></label><input type="range" id="mnY" min="-600" max="600" value="0">
+<label>Text colour</label><input type="color" id="mnColor" value="#7b2432">
+<label>Card colour</label><input type="color" id="mnPaper" value="#e4e1e4">
 </div>
 <div data-for="heirloomfilm grandday">
 <h2>Closing text</h2>
@@ -4349,11 +4413,11 @@ and a lifetime of memories waiting for us.”</textarea>
 <label>Bold word font</label><select id="mkFont7"><option>Montserrat</option><option>Forum</option><option>Prata</option><option>Bellefair</option><option>Belleza</option><option>Marcellus</option><option>Italiana</option><option>Gilda Display</option><option>Bodoni Moda</option><option>Playfair Display</option><option>Cinzel</option><option>Aboreto</option><option>Viaoda Libre</option><option>Instrument Serif</option><option>Libre Caslon Display</option><option>Fraunces</option><option>Elsie</option><option>Abhaya Libre</option><option>EB Garamond</option><option>Cormorant Garamond</option><option>Federo</option><option>Poiret One</option><option>Jost</option><option>Urbanist</option><option>Josefin Sans</option><option>Poppins</option><option>Inter</option><option>Beau Rivage</option><option>Great Vibes</option><option>Pinyon Script</option><option>Alex Brush</option><option>Allura</option><option>Parisienne</option><option>MonteCarlo</option><option>Imperial Script</option><option>Style Script</option></select>
 <label>Size <span class="val" id="mkStudioSizeV"></span></label><input type="range" id="mkStudioSize" min="60" max="220" value="100">
 </div>
-<div data-for="heirloomfilm grandday glimpse promisereel quietgrace">
+<div data-for="thevow reception heirloomfilm grandday glimpse promisereel quietgrace">
 <h2>Studio logo mark</h2>
 <label>Your logo (instead of the studio words)</label><input type="file" id="mhLogo" accept="image/*,.svg,.heic,.heif,.hif,.avif,.tif,.tiff,.psd">
 </div>
-<div data-for="weddingrecap heirloomfilm grandday glimpse promisereel quietgrace">
+<div data-for="thevow reception weddingrecap heirloomfilm grandday glimpse promisereel quietgrace">
 <h2>Look</h2>
 <label>Darken the clips <span class="val" id="mgShadeV"></span></label><input type="range" id="mgShade" min="0" max="100" value="0">
 </div>
@@ -5248,7 +5312,7 @@ Google fonts need internet.</div>
 </div>
 <div id="saveModal"><img id="saveImg" alt="Your photo"><div>Press and hold the image &rarr; <b>Save to Photos</b></div>
 <button class="primary" type="button" onclick="document.getElementById('saveModal').style.display='none'">Close</button></div>
-<script src="frames.js?v=139"></script>
-<script src="editor.js?v=139"></script>
+<script src="frames.js?v=149"></script>
+<script src="editor.js?v=149"></script>
 </body>
 </html>

@@ -17,6 +17,11 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 #wrap { position: relative; flex: none; height: calc(100vh - 170px); height: calc(100dvh - 170px); aspect-ratio: 9/16; border-radius: 12px; overflow: hidden; background: #4a554a center/cover no-repeat; }
 #wrap.checker { background-image: conic-gradient(#555 25%, #444 0 50%, #555 0 75%, #444 0); background-size: 32px 32px; }
 #wrap.tap #c { cursor: pointer; }
+#veil { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; }
+#mvBox { position: absolute; border: 1.5px dashed #fff; outline: 1px solid rgba(0,0,0,.45); border-radius: 6px; pointer-events: none; }
+#mvBox.bad { border-color: #ff6b5e; } #mvBox.drag { border-style: solid; }
+#owBox { display: grid; gap: 6px; } #owBox[hidden] { display: none !important; }
+#mvLine { position: absolute; top: 0; bottom: 0; left: 50%; width: 0; border-left: 1px solid var(--accent); pointer-events: none; }
 body.ig:not(.sig) #wrap { aspect-ratio: 4/5; }
 .stageBtns { flex: none; display: flex; justify-content: center; gap: 8px; }
 .stageBtns button { min-height: 44px; padding: 0 20px; border-radius: 999px; white-space: nowrap; }

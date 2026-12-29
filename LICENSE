@@ -10,5 +10,5 @@ templates, the layouts or the pictures of this website, in whole or in part,
 without written permission from the owners.
 
 The parts made by others keep their own licences: the files in vendor/
-(mp4-muxer, heic2any, ffmpeg.wasm), the fonts served by Google Fonts, and any
+(mp4-muxer, heic2any, ffmpeg.wasm, MediaPipe), the fonts served by Google Fonts, and any
 licensed artwork used in the backgrounds.

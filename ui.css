@@ -20,6 +20,10 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 #veil { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; }
 #mvBox { position: absolute; border: 1.5px dashed #fff; outline: 1px solid rgba(0,0,0,.45); border-radius: 6px; pointer-events: none; }
 #mvBox.bad { border-color: #ff6b5e; } #mvBox.drag { border-style: solid; }
+#owStyles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+#owStyles button { display: grid; gap: 4px; padding: 6px; min-height: 0; font-size: 12px; color: var(--muted); background: var(--field); border: 1px solid var(--line); border-radius: 10px; }
+#owStyles canvas { display: block; width: 100%; aspect-ratio: 16/9; border-radius: 6px; background: #4a4d45; }
+#owStyles button[aria-pressed=true] { border-color: var(--accent); color: var(--fg); box-shadow: 0 0 0 1px var(--accent); }
 #owBox { display: grid; gap: 6px; } #owBox[hidden] { display: none !important; }
 #mvLine { position: absolute; top: 0; bottom: 0; left: 50%; width: 0; border-left: 1px solid var(--accent); pointer-events: none; }
 body.ig:not(.sig) #wrap { aspect-ratio: 4/5; }

@@ -25,7 +25,8 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round
 body.ig:not(.sig) #wrap { aspect-ratio: 4/5; }
 .stageBtns { flex: none; display: flex; justify-content: center; gap: 8px; }
 .stageBtns button { min-height: 44px; padding: 0 20px; border-radius: 999px; white-space: nowrap; }
-#blurBtn.off { background: transparent; color: var(--muted); }
+#blurBtn.off, #endBtn.off { background: transparent; color: var(--muted); }
+.sec #endBtn { margin-bottom: 14px; }
 #playBtn.on { background: #8e2a2a; border-color: #8e2a2a; color: #fff; }
 body.sig .notSig, body.sig #bgCanvas { display: none !important; }
 body.sig #wrap { height: auto; width: min(100%, calc((100vh - 170px) * 16 / 9)); aspect-ratio: 16/9; background: #222; }

@@ -26,6 +26,8 @@ body.ig:not(.sig) #wrap { aspect-ratio: 4/5; }
 .stageBtns { flex: none; display: flex; justify-content: center; gap: 8px; }
 .stageBtns button { min-height: 44px; padding: 0 20px; border-radius: 999px; white-space: nowrap; }
 #blurBtn.off, #endBtn.off { background: transparent; color: var(--muted); }
+.slowBtn { display: block; width: 100%; margin: 10px 0 4px; color: var(--muted); }
+.slowBtn.on { color: #1d1a14; background: var(--accent); border-color: var(--accent); }
 .sec #endBtn { margin-bottom: 14px; }
 #playBtn.on { background: #8e2a2a; border-color: #8e2a2a; color: #fff; }
 body.sig .notSig, body.sig #bgCanvas { display: none !important; }

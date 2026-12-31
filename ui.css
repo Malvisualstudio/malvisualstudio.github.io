@@ -156,6 +156,10 @@ body.mont #wrap { height: calc(100vh - 326px); height: calc(100dvh - 326px); }
 #clLen { display: flex; align-items: center; gap: 8px; padding: 0 2px; font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 #clLen b { min-width: 50px; font-weight: 600; } #clLen span { min-width: 42px; text-align: right; font-weight: 600; } #clLen input { flex: 1; min-width: 0; margin: 0; }
 #clLen button { flex: none; width: 40px; min-height: 40px; margin: 0; padding: 0; border-radius: 10px; font-size: 18px; line-height: 1; } #clLen button.auto { width: auto; padding: 0 10px; font-size: 13px; } #clLen button:disabled { opacity: .4; }
+#clEdit { position: relative; display: flex; gap: 8px; padding: 6px 2px 0; } #clEdit[hidden], #clEdit [hidden] { display: none; }
+#clFiles { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+#clEdit button { flex: 1 1 0; width: auto; min-width: 0; min-height: 36px; margin: 0; padding: 0 8px; border-radius: 10px; font-size: 13px; line-height: 1; white-space: nowrap; } #clEdit #clBack { flex: 0 0 auto; } #clEdit button:disabled { opacity: .4; }
+.cl.plus { justify-content: center; border: 1px dashed var(--line); background: transparent; } .cl.plus:disabled { opacity: .4; }
 .cl.short span { color: #ffd27a; } .cl.own.short span { color: var(--ink); background: #ffb347; }
 .cl.now::after, .cl.sel::after { content: ''; position: absolute; inset: 0; border: 2px solid var(--accent); border-radius: 10px; pointer-events: none; } .cl.sel::after { border-color: #fff; }
 .cl.now::before { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,.45); transform-origin: left; transform: scaleX(var(--p)); z-index: 1; } .cl.now b, .cl.now span { z-index: 2; }
